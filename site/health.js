@@ -114,7 +114,6 @@ const historicalYellowFever = {
   TG: [42, 'all', '9 months or over', ''],
   TH: [42, 'risk', '9 months or over', 'more than 12 hours'],
   TZ: [42, 'risk', '1 year or over', 'more than 12 hours'],
-  UG: [44, 'all', '1 year or over', ''],
   VC: [37, 'risk', '1 year or over', ''],
   VE: [45, 'risk', '1 year or over', 'more than 12 hours'],
   WF: [45, 'risk', '1 year or over', 'more than 12 hours'],
@@ -130,6 +129,8 @@ const check = 'Check health documents';
 const screening = 'Health screening and temporary restrictions';
 const notice = (heading, text, url) => ({ heading, text, url });
 const yellowFever = {
+  UG: notice(check, 'Uganda Immigration says a yellow fever vaccination certificate is no longer mandatory for entry. Check vaccination advice and any separate requirements for transit or onward travel.',
+    'https://immigration.go.ug/node/254'),
   GH: notice(documents, 'Ghana requires a yellow fever vaccination certificate for covered arrivals aged 9 months or older, regardless of passport or departure country. Check exemptions with Ghana Immigration.',
     'https://evisa.immigration.gov.gh/applicant-guide.html'),
   KE: notice(check, 'Carry a yellow fever vaccination certificate if arriving from a country with a risk of transmission. Check your route with Kenya Port Health.',
