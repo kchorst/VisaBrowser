@@ -823,6 +823,39 @@ export const travelRestrictions = {
       "authority": "European Commission, Special Procedures Guidance, Annex VII item 22; Delegated Regulation (EU) 2015/2446 Article 219",
       "url": "https://taxation-customs.ec.europa.eu/document/download/1bdaa892-93fe-4809-93e7-7ead3ea5ebb0_en?filename=Rev16+Guidance+on+UCC+and+related+act.pdf",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "s2-20261128-c62-ie-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For new personal electronics brought from outside the EU, Irish Revenue applies its general-goods allowance. The allowance is €430 for travelers aged 15 or older and €215 for younger travelers. The allowance cannot be shared or applied in part to one high-value item.",
+      "scope": "Passenger customs on entry from outside the EU; eligible general goods.",
+      "type": "Official guidance",
+      "authority": "Irish Revenue",
+      "url": "https://www.revenue.ie/en/customs/individuals/info-travelling-duty-free/from-outside-eu/allowances.aspx",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-ie-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Include eligible clothing purchases in your general-goods allowance when arriving in Ireland from outside the EU. Check your combined purchases and retain their receipts.",
+      "scope": "Newly purchased general goods in accompanied baggage, not a dress restriction.",
+      "type": "Official guidance",
+      "authority": "Irish Revenue",
+      "url": "https://www.revenue.ie/en/customs/individuals/info-travelling-duty-free/from-outside-eu/allowances.aspx",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-ie-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Irish Revenue lists indecent or obscene goods among baggage that must be declared to a customs officer. Confirm whether the exact media item falls within those rules before carrying it.",
+      "scope": "Restricted-item declaration from outside the EU.",
+      "type": "Official guidance",
+      "authority": "Irish Revenue",
+      "url": "https://www.revenue.ie/en/customs/individuals/info-travelling-duty-free/from-outside-eu/prohibited-restriced.aspx",
+      "checked": "2026-11-28"
     }
   ],
   "CZ": [
@@ -836,6 +869,17 @@ export const travelRestrictions = {
       "authority": "European Commission, Special Procedures Guidance, Annex VII item 22; Delegated Regulation (EU) 2015/2446 Article 219",
       "url": "https://taxation-customs.ec.europa.eu/document/download/1bdaa892-93fe-4809-93e7-7ead3ea5ebb0_en?filename=Rev16+Guidance+on+UCC+and+related+act.pdf",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "s2-20261128-c62-cz-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Czech customs describes limited duty-free treatment for eligible, occasional noncommercial goods brought in personal baggage. Include newly purchased clothing when checking the allowance for your journey.",
+      "scope": "Czech airport customs passenger guidance for occasional noncommercial imports.",
+      "type": "Official guidance",
+      "authority": "Czech Customs Administration",
+      "url": "https://celnisprava.gov.cz/cz/celni-urad-praha-ruzyne/aktuality/Stranky/information-for-passengers.aspx",
+      "checked": "2026-11-28"
     }
   ],
   "BE": [
@@ -849,6 +893,17 @@ export const travelRestrictions = {
       "authority": "European Commission, Special Procedures Guidance, Annex VII item 22; Delegated Regulation (EU) 2015/2446 Article 219",
       "url": "https://taxation-customs.ec.europa.eu/document/download/1bdaa892-93fe-4809-93e7-7ead3ea5ebb0_en?filename=Rev16+Guidance+on+UCC+and+related+act.pdf",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "s2-20261128-c62-be-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Travelers returning with a previously owned camera or similar personal effects may take them abroad and bring them back without paying duty on return. Keep ownership evidence for valuable items.",
+      "scope": "Belgian guidance for personal effects carried abroad and returned. New electronics or commercial imports are separate.",
+      "type": "Official guidance",
+      "authority": "Belgian Federal Public Service Foreign Affairs",
+      "url": "https://diplomatie.belgium.be/nl/reisadviezen/klaar-voor-vertrek/douane",
+      "checked": "2026-11-28"
     }
   ],
   "SE": [
@@ -862,6 +917,28 @@ export const travelRestrictions = {
       "authority": "European Commission, Special Procedures Guidance, Annex VII item 22; Delegated Regulation (EU) 2015/2446 Article 219",
       "url": "https://taxation-customs.ec.europa.eu/document/download/1bdaa892-93fe-4809-93e7-7ead3ea5ebb0_en?filename=Rev16+Guidance+on+UCC+and+related+act.pdf",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "s2-20261128-c62-se-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Swedish Customs applies mode-dependent passenger allowances to qualifying purchases made outside the EU. Count eligible new electronics toward the allowance and check declaration and tax requirements if you exceed it.",
+      "scope": "New private purchases from outside the EU.",
+      "type": "Official guidance",
+      "authority": "Swedish Customs",
+      "url": "https://www.tullverket.se/en/startpage/private/travelling/travelling/questionsandanswersaboutbuyinggoodsinanothercountry.4.311bf4f016e69d6ea0d70d.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-se-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Clothing bought abroad is subject to Sweden’s general traveler purchase rules. For arrivals from outside the EU, check the combined purchase value against the allowance for your means of transport.",
+      "scope": "Private shopping brought into Sweden, rather than clothing worn temporarily.",
+      "type": "Official guidance",
+      "authority": "Swedish Customs",
+      "url": "https://www.tullverket.se/en/startpage/private/travelling/travelling/questionsandanswersaboutbuyinggoodsinanothercountry.4.311bf4f016e69d6ea0d70d.html",
+      "checked": "2026-11-28"
     }
   ],
   "DK": [
@@ -875,6 +952,28 @@ export const travelRestrictions = {
       "authority": "European Commission, Special Procedures Guidance, Annex VII item 22; Delegated Regulation (EU) 2015/2446 Article 219",
       "url": "https://taxation-customs.ec.europa.eu/document/download/1bdaa892-93fe-4809-93e7-7ead3ea5ebb0_en?filename=Rev16+Guidance+on+UCC+and+related+act.pdf",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "s2-20261128-c61-dk-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Check customs allowances for electronics bought outside the EU. Danish Customs lists aggregate thresholds of DKK 3,250 by air or sea and DKK 2,250 by other transport for eligible purchases.",
+      "scope": "Danish entry from outside the EU, noncommercial purchased goods.",
+      "type": "Official guidance",
+      "authority": "Danish Customs Agency",
+      "url": "https://toldst.dk/en-us/individuals/travel/travelling-outside-the-eu",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-dk-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Clothing purchased outside the EU is subject to the Danish traveler rules for outside-EU shopping. Check your aggregate purchases against the allowance for your mode of arrival.",
+      "scope": "New purchases on arrival in Denmark from outside the EU.",
+      "type": "Official guidance",
+      "authority": "Danish Customs Agency",
+      "url": "https://toldst.dk/en-us/individuals/travel/travelling-outside-the-eu",
+      "checked": "2026-11-28"
     }
   ],
   "FI": [
@@ -888,6 +987,17 @@ export const travelRestrictions = {
       "authority": "European Commission, Special Procedures Guidance, Annex VII item 22; Delegated Regulation (EU) 2015/2446 Article 219",
       "url": "https://taxation-customs.ec.europa.eu/document/download/1bdaa892-93fe-4809-93e7-7ead3ea5ebb0_en?filename=Rev16+Guidance+on+UCC+and+related+act.pdf",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "s2-20261128-c63-fi-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Clothing purchased on a trip outside the EU can count toward the traveler allowance for personal imports. Check the value limit that applies to your mode of arrival.",
+      "scope": "Personal purchases brought into Finland from outside the EU customs or fiscal territories.",
+      "type": "Official guidance",
+      "authority": "Finnish Government, Customs guidance",
+      "url": "https://valtioneuvosto.fi/en/-/162752825/travelling-abroad-see-customs-tips-for-returnees",
+      "checked": "2026-11-28"
     }
   ],
   "VN": [
@@ -945,6 +1055,17 @@ export const travelRestrictions = {
       "authority": "Viet Nam Ministry of Agriculture and Environment, Circular 85/2025/TT-BNNMT",
       "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/85signed-1769571088271367033618.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-vn-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Check customs allowances when bringing electronics that are not ordinary personal belongings. Article 6 distinguishes personal effects of a type and quantity appropriate to the trip from other baggage subject to a value allowance.",
+      "scope": "Personal duty-free baggage framework for entrants with accepted passports. The provision does not set device-specific quantities.",
+      "type": "Official guidance",
+      "authority": "Vietnam Trade Information Portal, Decree 134/2016 article 6",
+      "url": "https://www.vietnamtradeportal.gov.vn/index.php?id=941&r=site%2Fdisplay",
+      "checked": "2026-11-28"
     }
   ],
   "ID": [
@@ -991,6 +1112,28 @@ export const travelRestrictions = {
       "authority": "Directorate General of Customs and Excise, export FAQ",
       "url": "https://www.beacukai.go.id/faq-tatalaksana-ekspor",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-id-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Indonesia’s CITES authority says the described personal effects or tourist souvenirs involving Appendix II or III specimens need CITES permits.",
+      "scope": "Applicable protected-species rules depend on specimen, origin and transport arrangement.",
+      "type": "Official guidance",
+      "authority": "Indonesian CITES Management Authority notice hosted by the CITES Secretariat",
+      "url": "https://cites.org/sites/default/files/eng/resources/ref/ID-pers.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-id-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Indonesian Customs lists pornographic objects or publications among baggage items subject to red-channel physical inspection.",
+      "scope": "National passenger and crew baggage inspection categories.",
+      "type": "Official guidance",
+      "authority": "Indonesia Directorate General of Customs and Excise",
+      "url": "https://beacukai.go.id/barang-penumpang",
+      "checked": "2026-11-28"
     }
   ],
   "IN": [
@@ -1070,6 +1213,17 @@ export const travelRestrictions = {
       "authority": "India Central Board of Indirect Taxes and Customs",
       "url": "https://www.cbic.gov.in/resources/htdocs-cbec/Customs_Clearance_of_Passengers_at_a_Glance_2.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c61-in-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "India’s 2026 baggage rules generally allow duty-free clearance of used personal effects needed for daily life or the journey, with listed exceptions. This covers ordinary used personal clothing within the baggage conditions.",
+      "scope": "Noncommercial accompanied goods under India Baggage Rules 2026, rules 2 and 3.",
+      "type": "Official guidance",
+      "authority": "India Central Board of Indirect Taxes and Customs",
+      "url": "https://www.cbic.gov.in/resources/htdocs-cbec/Not_No_14_2026_Cus_n_t.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "KR": [
@@ -1151,6 +1305,39 @@ export const travelRestrictions = {
       "authority": "Philippine Bureau of Customs and National Telecommunications Commission",
       "url": "https://customs.gov.ph/wp-content/uploads/2025/05/2025CMC-94-2025.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-ph-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Obtain the applicable CITES import permit before bringing listed wildlife or covered by-products or derivatives into the Philippines.",
+      "scope": "Inbound listed wildlife and covered by-products and derivatives.",
+      "type": "Official guidance",
+      "authority": "Philippine National Trade Repository and Biodiversity Management Bureau",
+      "url": "https://pntr.gov.ph/BMB-4/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-ph-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "The Philippines restricts importing and exporting obscene material, including covered printed items, photographs and films.",
+      "scope": "The categories of prohibited physical media specified in section 118.",
+      "type": "Official guidance",
+      "authority": "Philippines Bureau of Customs, Customs Modernization and Tariff Act section 118",
+      "url": "https://customs.gov.ph/wp-content/uploads/2023/05/RA-10863-CMTA-Law.docx.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ph-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Reasonable quantities of visitors’ personal travel effects can be admitted conditionally free of duty. Pack clothing for personal use and ask Customs how purchases or commercial quantities must be declared.",
+      "scope": "Passenger personal clothing or travel effects under section 800, subject to Customs conditions.",
+      "type": "Official guidance",
+      "authority": "Philippines Bureau of Customs, CMTA section 800",
+      "url": "https://customs.gov.ph/wp-content/uploads/2023/05/RA-10863-CMTA-Law.docx.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "NZ": [
@@ -1197,6 +1384,17 @@ export const travelRestrictions = {
       "authority": "New Zealand Customs, Prohibitions and restrictions, Objectionable material",
       "url": "https://www.customs.govt.nz/business/import/import-prohibited-and-restricted-imports/prohibitions-and-restrictions",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-nz-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Declare used hiking or outdoor footwear and other used recreational gear where required for New Zealand biosecurity inspection.",
+      "scope": "Passenger biosecurity screening for used outdoor gear.",
+      "type": "Official guidance",
+      "authority": "New Zealand Customs Service",
+      "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/prohibited-and-restricted-items",
+      "checked": "2026-11-28"
     }
   ],
   "LK": [
@@ -1265,6 +1463,39 @@ export const travelRestrictions = {
       "authority": "Airport and Aviation Services Sri Lanka, Department of Motor Traffic service",
       "url": "https://www.airport.lk/services/Driving",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-lk-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Plan to cover visible Buddha tattoos. UK visitor guidance warns that visible Buddha tattoos may result in refusal of entry or deportation.",
+      "scope": "UK consular advice relevant to travelers with visible Buddha tattoos.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/print",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-lk-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Obtain prior Department of Wildlife Conservation approval or a permit for CITES-covered species or products where specified by the tariff guide.",
+      "scope": "Import guidance on covered animals, plants and specified animal products.",
+      "type": "Official guidance",
+      "authority": "Sri Lanka Customs National Imports Tariff Guide",
+      "url": "https://www.customs.gov.lk/wp-content/uploads/2026/05/Preamble%20intergrated.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-lk-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Sri Lanka Customs lists printed material with obscene images or insulting references to religious teachers or teachings among prohibited articles.",
+      "scope": "Border controls on covered printed material under chapter 49.",
+      "type": "Official guidance",
+      "authority": "Sri Lanka Customs National Imports Tariff Guide, chapter 49",
+      "url": "https://www.customs.gov.lk/wp-content/uploads/2026/06/Preamble%20intergrated.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "AR": [
@@ -1322,6 +1553,28 @@ export const travelRestrictions = {
       "authority": "Argentine Customs",
       "url": "https://www.argentina.gob.ar/sites/default/files/afip-infografiaregimenequipaje.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-ar-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Argentina provides a wild-flora certificate process for trade in plants and derived products covered by CITES, including evidence from the exporting country for specified imports.",
+      "scope": "CITES-listed wild flora and derivatives.",
+      "type": "Official guidance",
+      "authority": "Argentina national government, wild flora certification service",
+      "url": "https://www.argentina.gob.ar/servicio/obtener-el-certificado-de-flora-silvestre",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ar-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Argentina Customs lists books and newspapers for a traveler’s own use among baggage items exempt from duties.",
+      "scope": "Traveler baggage, personal reading material.",
+      "type": "Official guidance",
+      "authority": "Argentina Customs and Revenue Agency",
+      "url": "https://servicioscf.afip.gob.ar/publico/abc/consultas_detalle.aspx?id=7656642",
+      "checked": "2026-11-28"
     }
   ],
   "BR": [
@@ -1559,6 +1812,28 @@ export const travelRestrictions = {
       "authority": "Costa Rica National System of Conservation Areas",
       "url": "https://www.sinac.go.cr/ES/ac/aclap/pnch/Paginas/default.aspx",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-cr-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Contact SINAC before bringing wildlife specimens or products into or out of Costa Rica. The wildlife regulation sets application and permit rules for imports, exports and re-exports, including CITES specimens.",
+      "scope": "National wildlife permitting. Species, origin and purpose determine applicability.",
+      "type": "Official guidance",
+      "authority": "Costa Rica wildlife conservation regulation 40548-MINAE, article 169",
+      "url": "https://chmcostarica.go.cr/sites/default/files/content/Reglamento%20a%20la%20Ley%20de%20Conservaci%C3%B3n%20de%20Vida%20Silvestre%20N%2040548%20MINAE.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-cr-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Costa Rican Customs identifies noncommercial clothing reasonably needed for the trip as passenger baggage in its guidance on personal effects.",
+      "scope": "Passenger baggage for noncommercial clothing.",
+      "type": "Official guidance",
+      "authority": "Costa Rica Ministry of Finance",
+      "url": "https://www.hacienda.go.cr/docs/CIR-DGA-DGT-051-2017.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "PE": [
@@ -1897,6 +2172,17 @@ export const travelRestrictions = {
       "authority": "Morocco Ministry of Maritime Fisheries, Law 29-05",
       "url": "https://www.mpm.gov.ma/wps/wcm/connect/e6d816f1-cf12-4476-828e-96387522e211/loi%2Bfran%C3%A7ais%2Bf%C3%A9vrier%2B2023.pdf?MOD=AJPERES",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-ma-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "UK authorities report that Morocco’s land and sea crossings with Algeria are closed and crossing without authorization is illegal. Plan a route that respects the closure.",
+      "scope": "Morocco-Algeria land and sea boundary. UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/regional-risks",
+      "checked": "2026-11-28"
     }
   ],
   "QA": [
@@ -2156,6 +2442,17 @@ export const travelRestrictions = {
       "authority": "South African Government",
       "url": "https://www.gov.za/faq/travel-tourism/what-goods-may-i-bring-south-africa",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-za-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "South African law prohibits knowingly possessing specified films, games or publications containing child sexual abuse material. This applies to travelers carrying affected media.",
+      "scope": "Possession of the prohibited material in South Africa.",
+      "type": "Official guidance",
+      "authority": "South African Police Service, Films and Publications Act section 24B",
+      "url": "https://www.saps.gov.za/resource_centre/acts/downloads/films_publications_act_child_pornography.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "NO": [
@@ -2246,6 +2543,17 @@ export const travelRestrictions = {
       "authority": "Norwegian Environment Agency",
       "url": "https://www.miljodirektoratet.no/sharepoint/downloaditem?id=01FM3LD2TQBAFXJMWTXBEKVWY6JQYEUDYU",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c61-no-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Norwegian law restricts import of material meeting its legal definition of pornography when brought in for distribution.",
+      "scope": "The penal provision concerns distribution intent. It does not establish a blanket passenger ban on adult media.",
+      "type": "Official guidance",
+      "authority": "Norwegian Penal Code section 317, Lovdata translation",
+      "url": "https://lovdata.no/dokument/NLE/lov/2005-05-20-28/%C2%A7301",
+      "checked": "2026-11-28"
     }
   ],
   "KE": [
@@ -2437,6 +2745,17 @@ export const travelRestrictions = {
       "authority": "Iceland Environment Agency",
       "url": "https://umhverfisstofnun.is/english/visiting-iceland/protected-areas/south/surtsey/protection",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c61-is-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Iceland prohibits importing or possessing child sexual abuse material in photos, films or comparable media.",
+      "scope": "Covered media under the General Penal Code.",
+      "type": "Official guidance",
+      "authority": "Iceland Parliament, General Penal Code article 210a",
+      "url": "https://www.althingi.is/altext/lagasofn/nuna/1940019.html",
+      "checked": "2026-11-28"
     }
   ],
   "SG": [
@@ -2472,6 +2791,17 @@ export const travelRestrictions = {
       "authority": "Singapore Customs, Traveller Guide, Prohibited Goods and Controlled Goods",
       "url": "https://www.customs.gov.sg/files/individuals/guide-to-travellers-english-2022.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c61-sg-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Singapore Customs generally grants GST relief without an import permit for traveler personal belongings in reasonable quantities. Use this distinction for ordinary clothing packed for your own use.",
+      "scope": "Personal baggage for consumption or use, rather than professional temporary import or resale.",
+      "type": "Official guidance",
+      "authority": "Singapore Customs",
+      "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/hand-carried-temporary-imported-goods/",
+      "checked": "2026-11-28"
     }
   ],
   "AD": [
@@ -2542,6 +2872,28 @@ export const travelRestrictions = {
       "authority": "Albanian Customs, Passenger Customs Manual, Barnat dhe Medikamentet",
       "url": "https://dogana.gov.al/manuali_pasagjeret.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-al-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "At entry or exit, Albania Customs requires a declaration starting at €10,000 or the equivalent for listed cash, instruments and valuables, together with the purpose and supporting documents.",
+      "scope": "Albania border reporting under amended law 9917 as summarized by Customs.",
+      "type": "Official guidance",
+      "authority": "Albania General Directorate of Customs",
+      "url": "https://dogana.gov.al/english/c/168/174/195/cash-declaration",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-al-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK guidance says proof of yellow fever vaccination is required for travelers coming from a listed transmission-risk country.",
+      "scope": "Albania health-entry rule conditional on origin.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/albania/entry-requirements",
+      "checked": "2026-11-28"
     }
   ],
   "MC": [
@@ -2566,6 +2918,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c62-mc-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Monaco’s Environment Directorate issues documents for CITES-regulated imports, exports and re-exports. Keep the paperwork substantiating legal possession of protected specimens.",
+      "scope": "Monaco, specified protected wildlife specimens including products.",
+      "type": "Official guidance",
+      "authority": "Monaco Environment Directorate",
+      "url": "https://monentreprise.gouv.mc/content/download/48040/file/DIRECTION%20DE%20L%27ENVIRONNEMENT_Brochure%20CITES_01-09-2023.pdf?inLanguage=fre-FR&version=32",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-mc-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC lists no yellow fever vaccination requirement for entry to Monaco.",
+      "scope": "Latest cited CDC destination guidance is specific to yellow fever.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/monaco",
+      "checked": "2026-11-28"
     }
   ],
   "MK": [
@@ -2684,6 +3058,17 @@ export const travelRestrictions = {
       "authority": "Kosovo Customs, Untaxable luggage allowance",
       "url": "https://dogana.rks-gov.net/Individs/Index?individId=1075",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-xk-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Kosovo Customs says travelers must declare monetary instruments of €10,000 or more, or equivalent, in writing at entry or exit and provide their verifiable source.",
+      "scope": "Traveler movements into and out of Kosovo, under law No. 05/L-096 as cited by Kosovo Customs.",
+      "type": "Official guidance",
+      "authority": "Kosovo Customs",
+      "url": "https://dogana.rks-gov.net/Individs/Index?individId=1077",
+      "checked": "2026-11-28"
     }
   ],
   "AI": [
@@ -2719,6 +3104,17 @@ export const travelRestrictions = {
       "authority": "Anguilla Department of Natural Resources, application for plant imports",
       "url": "https://www.gov.ai/document/nationalresources/Application%20for%20Plant%20Imports%202022%20%28updated%29.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-ai-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "UK consular guidance says some marine and animal specimens cannot be taken from Anguilla. Check a specimen’s export status with Anguilla Customs.",
+      "scope": "Anguilla wildlife and marine specimen exports.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/anguilla/entry-requirements",
+      "checked": "2026-11-28"
     }
   ],
   "CW": [
@@ -2813,6 +3209,28 @@ export const travelRestrictions = {
       "authority": "Haiti Administration Générale des Douanes, Code des douanes art. 182(4)",
       "url": "https://www.douane.gouv.ht/wp-content/uploads/2025/01/decret_portant_code_des_douanes-2023.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-ht-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK consular guidance says travelers arriving from a yellow fever transmission-risk country need a vaccination certificate.",
+      "scope": "Entry to Haiti from risk destinations, as described in UK visitor guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/haiti/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-ht-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "The UK FCDO says a UK photocard licence can be used for up to 90 days. After that, carry an international driving permit. The visitor guidance warns that road travel is highly dangerous.",
+      "scope": "UK driving licence holders in Haiti.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/haiti/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "PM": [
@@ -2920,6 +3338,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Vaccine requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c61-cd-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Arrange relevant local filming or interview permits for journalistic work.",
+      "scope": "DR Congo, field reporting; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-cd-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK visitors planning to drive should obtain the 1968 international driving permit before traveling.",
+      "scope": "DR Congo, UK licence holders.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "CG": [
@@ -2994,6 +3434,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Vaccine requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-mr-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "UK consular guidance says importing pork products into Mauritania is illegal and that authorities can confiscate items at the border.",
+      "scope": "Mauritania passenger baggage, pork products.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-mr-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not take Mauritanian ouguiyas out of the country. UK guidance warns that authorities may confiscate them.",
+      "scope": "Mauritania outbound local currency; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "SS": [
@@ -3077,6 +3539,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-af-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Kam Air allows at most two power banks, each rated up to 100 Wh. Keep them in cabin baggage, protect each against short circuits and do not recharge them on board.",
+      "scope": "Kam Air-operated flights only.",
+      "type": "Carrier guidance",
+      "authority": "Kam Air",
+      "url": "https://www.kamair.com/power-bank-lithium-battery-carriage-policy/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-af-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "UK consular guidance warns that pork products cannot be brought into Afghanistan.",
+      "scope": "Afghanistan baggage; pork products only.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "BD": [
@@ -3125,6 +3609,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-iq-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "The UK FCDO says drivers using a UK licence should carry it alongside a 1968 international driving permit.",
+      "scope": "UK licence holders driving in Iraq.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-iq-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "The UK FCDO identifies antiquities smuggling as a serious criminal offence in Iraq. Check official export clearance before buying or packing any potentially historic item.",
+      "scope": "Iraq, export of antiquities.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "IR": [
@@ -3149,6 +3655,50 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/iran/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-ir-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "UK consular guidance says importing a satellite phone requires permission from Iranian authorities.",
+      "scope": "Iran border entry with satellite phones.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ir-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "The Australian Embassy says Australian drivers should carry both a valid Australian licence and a valid International Driving Permit issued in the same state or territory.",
+      "scope": "Australian licence holders in Iran.",
+      "type": "Official guidance",
+      "authority": "Australian Embassy in Iran",
+      "url": "https://iran.embassy.gov.au/tran/DrivingPermits.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ir-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "UK consular guidance says importing alcoholic drinks is illegal in Iran. Its cited exceptions concern certain recognized Iranian religious minorities.",
+      "scope": "Alcohol import only. National rule in consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ir-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Australian consular guidance advises declaring foreign currency at arrival because undeclared currency can be confiscated.",
+      "scope": "Cash declaration on entry to Iran.",
+      "type": "Official guidance",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/middle-east/iran",
+      "checked": "2026-11-28"
     }
   ],
   "KG": [
@@ -3173,6 +3723,28 @@ export const travelRestrictions = {
       "authority": "Kyrgyzstan AIP GEN 1.3, effective 2026-09-03",
       "url": "https://ais.ansp.kg/eaip/2026-09-03-AIRAC/html/eAIP/UC-GEN-1.3-en-GB.html",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-kg-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "The UK FCDO advises carrying a prescription and declaring prescription medicines on arrival. Some products sold over the counter in the UK may require a prescription in Kyrgyzstan.",
+      "scope": "Visitor customs declarations for medicine entering Kyrgyzstan.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-kg-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK photocard licences can be used for up to 30 days according to the UK FCDO. For a longer stay, carry a 1968 international driving permit and the UK licence.",
+      "scope": "UK licence holders driving in Kyrgyzstan.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "KZ": [
@@ -3293,6 +3865,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Vaccine requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-cf-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "CEMAC rules require declaration of amounts exceeding CFA francs 5 million or the equivalent in foreign currency, and covered negotiable instruments or securities at the relevant threshold.",
+      "scope": "Regional CEMAC external border crossings, including applicable Central African Republic crossings.",
+      "type": "Official guidance",
+      "authority": "Bank of Central African States, CEMAC foreign-exchange regulation, Article 78",
+      "url": "https://www.beac.int/wp-content/uploads/2020/06/REGULATION_compressed.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-cf-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders should carry their UK licence together with a 1968 international driving permit.",
+      "scope": "Central African Republic, UK licence holders.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "DJ": [
@@ -3306,6 +3900,17 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Vaccine requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/djibouti/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-dj-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK photocard licence holders may drive for up to 12 months; holders of paper licences should verify whether a local licence is needed.",
+      "scope": "Djibouti, UK licence holders.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "ER": [
@@ -3319,6 +3924,17 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State, Vaccinations",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/eritrea.html",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c62-er-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders should bring their driving licence and 1949 International Driving Permit to Eritrea’s Ministry of Transportation and Communication to obtain a local driving permit.",
+      "scope": "UK-licensed visitors driving in Eritrea.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "ML": [
@@ -3332,6 +3948,17 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State, Vaccinations",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/mali.html",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-ml-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Mali Customs lists authorization or documentary conditions for specified animal imports. Check veterinary restrictions and supporting documents before carrying animals or animal products.",
+      "scope": "Covered animal imports described by Mali Customs.",
+      "type": "Official guidance",
+      "authority": "Mali Customs",
+      "url": "https://douanes.gouv.ml/produits-prohibes-limportation",
+      "checked": "2026-11-28"
     }
   ],
   "NE": [
@@ -3590,6 +4217,28 @@ export const travelRestrictions = {
       "authority": "Tuvalu Biosecurity Act 2017, Sections 26, 28 and passenger declaration provisions, hosted by FAOLEX",
       "url": "https://faolex.fao.org/docs/pdf/tuv202480.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-tv-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC lists no entry certificate requirement under the International Health Regulations for Tuvalu. Medical recommendations are separate.",
+      "scope": "IHR certificates for Tuvalu as summarized by NaTHNaC.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/country/230/tuvalu",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tv-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance advises bringing prescription medicines to Tuvalu in original packaging with the doctor’s prescription and contacting Tuvalu’s Health Ministry to confirm legality.",
+      "scope": "Visitor medicines and ingredient-specific confirmation.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/tuvalu.html",
+      "checked": "2026-11-28"
     }
   ],
   "AQ": [
@@ -3603,6 +4252,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office, Visiting Antarctica",
       "url": "https://www.gov.uk/guidance/visits-to-antarctica-how-to-apply-for-a-permit",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-aq-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Clean boots, clothes, bags and equipment before bringing them to Antarctica. Prevent transfers between sites by cleaning clothing and gear before moving on.",
+      "scope": "Antarctic Treaty area visitor biosecurity guidance.",
+      "type": "Official guidance",
+      "authority": "Antarctic Treaty Consultative Meeting, Resolution 2 (2024) annex",
+      "url": "https://documents.ats.aq/recatt/att771_e.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "WF": [
@@ -3662,6 +4322,17 @@ export const travelRestrictions = {
       "authority": "Union of the Comoros General Directorate of Customs, Produits biologiques",
       "url": "https://douane.gov.km/douane-comorienne/pages/voyageurs.php",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-km-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "The UK FCDO says a UK photocard licence can be used for up to three months and directs travelers needing an extension to the foreign affairs ministry.",
+      "scope": "UK licence holders in Comoros.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "LY": [
@@ -3699,6 +4370,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Taking money into and out of Somalia",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-so-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The civil aviation publication describes oral customs declarations for many disembarking air passengers and crew, with inspection selection and a separate exception for returning citizens.",
+      "scope": "Procedures described in Somalia’s aeronautical publication; confirm locally administered airports separately.",
+      "type": "Official guidance",
+      "authority": "Somali Civil Aviation Authority, AIP GEN 1.3",
+      "url": "https://aip.scaa.gov.so/pdf/HC_amdt_2025_03_en.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-so-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "U.S. travel guidance says travelers staying longer than four weeks may be asked for proof of polio vaccination when departing Somalia.",
+      "scope": "Potential departure proof after extended stays.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/somalia.html",
+      "checked": "2026-11-28"
     }
   ],
   "ST": [
@@ -3723,6 +4416,39 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Customs rules",
       "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-st-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "The U.S. advisory lists a reporting requirement for departing with EUR 10,000 or more and says travelers must show documents establishing they entered with more than they plan to take out.",
+      "scope": "Outbound currency reporting as stated by U.S. consular guidance.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/sao-tome-and-principe.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-st-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders should carry both their driving licence and the appropriate International Driving Permit.",
+      "scope": "UK driving licence holders visiting São Tomé and Príncipe.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-st-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance advises carrying medications in original packaging with a doctor’s prescription and bringing enough for the stay. Confirm separately if your medication is allowed for import.",
+      "scope": "Prescribed medicines carried by travelers to São Tomé and Príncipe.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.stp.html",
+      "checked": "2026-11-28"
     }
   ],
   "TD": [
@@ -3736,6 +4462,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Customs rules",
       "url": "https://www.gov.uk/foreign-travel-advice/chad/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-td-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders must convert their licences to a Chadian licence before driving, according to UK travel guidance.",
+      "scope": "UK-licensed visitors driving in Chad.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-td-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Chad’s plant protection law requires a phytosanitary certificate from the origin authority for regulated articles entering the country.",
+      "scope": "Regulated plant-health articles rather than all personal goods.",
+      "type": "Official guidance",
+      "authority": "Republic of Chad plant protection law, reproduced by FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/cha4040.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "KP": [
@@ -3773,6 +4521,17 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State, Gaza currency on entry and exit",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/gaza.html",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-ps-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Some passengers at Ben Gurion Airport have been asked to sign a restriction on entering areas administered by the Palestinian Authority without prior authorization.",
+      "scope": "Travelers subject to a specific border-issued restriction described by FCDO.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements",
+      "checked": "2026-11-28"
     }
   ],
   "TJ": [
@@ -3797,6 +4556,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Tajikistan customs and declarations",
       "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-tj-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The CDC lists no yellow fever vaccination requirement for entry into Tajikistan.",
+      "scope": "Yellow fever only, according to U.S. public health travel guidance.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Tajikistan",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tj-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance advises bringing prescription medicine in the original packaging with the doctor’s prescription and checking legality with Tajik health authorities.",
+      "scope": "Personal prescription medicines in Tajikistan.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.tjk.html",
+      "checked": "2026-11-28"
     }
   ],
   "TM": [
@@ -3810,6 +4591,39 @@ export const travelRestrictions = {
       "authority": "State Customs Service of Turkmenistan, passenger customs regulations",
       "url": "https://customs.gov.tm/en/customs-info/for-individuals",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-tm-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Australian guidance says travelers should declare prescription medicines on arrival. Some sleeping tablets and medicines containing codeine are controlled.",
+      "scope": "Travelers entering Turkmenistan with medication.",
+      "type": "Official guidance",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/turkmenistan",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Turkmenistan Customs subjects animals and plants to veterinary and phytosanitary controls. Coordinate clearance with the relevant authorities before carrying a regulated item.",
+      "scope": "Turkmenistan passenger customs clearance of plants and animals.",
+      "type": "Official guidance",
+      "authority": "State Customs Service of Turkmenistan",
+      "url": "https://www.customs.gov.tm/en/customs-info/for-individuals",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tm-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Turkmenistan Customs directs passengers with items that require a mandatory declaration to the red channel. Travelers with only personal-use items may be asked to declare them verbally.",
+      "scope": "Turkmenistan passenger baggage and declaration channels.",
+      "type": "Official guidance",
+      "authority": "State Customs Service of Turkmenistan",
+      "url": "https://www.customs.gov.tm/en/customs-info/for-individuals",
+      "checked": "2026-11-28"
     }
   ],
   "YE": [
@@ -3817,12 +4631,12 @@ export const travelRestrictions = {
       "id": "s2-20261127-c54-ye-before_go-currency",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "UK consular guidance reports that amounts over US$3,000 in foreign currency must be declared on arrival. Foreign currency taken out cannot exceed what was brought in. Bringing Yemeni currency in or taking it out is prohibited.",
-      "scope": "Yemeni border currency controls, as reported by UK consular guidance.",
+      "text": "Confirm currency declaration requirements with customs at your specific crossing before travel. Published guidance differs on declaration thresholds. Check both arrival and departure rules.",
+      "scope": "Yemen border cash declarations. Published guidance differs by source and procedure.",
       "type": "Official guidance",
-      "authority": "UK FCDO, Yemen currency rules",
+      "authority": "UK Foreign, Commonwealth & Development Office. Compare current customs guidance.",
       "url": "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements",
-      "checked": "2026-11-27"
+      "checked": "2026-11-28"
     }
   ],
   "AG": [
@@ -3941,6 +4755,61 @@ export const travelRestrictions = {
       "authority": "French Public Health Code, Article L3111-6",
       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033834208/2026-06-04",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-gf-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Arrange park authorization before entering parts of the core zone outside the areas designated for high naturalness and public access. The park identifies the director as the application authority.",
+      "scope": "Amazonian Park core zones in French Guiana; separate permits can still apply.",
+      "type": "Official guidance",
+      "authority": "Parc amazonien de Guyane",
+      "url": "https://parc-amazonien-guyane.fr/sites/guyane/files/2025-04/01_note_information_demandeurs_zdc.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gf-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "French Guiana lists invasive animal and plant species whose live specimens are subject to restrictions on introduction and other activities.",
+      "scope": "Listed non-native live specimens in French Guiana.",
+      "type": "Official guidance",
+      "authority": "French Guiana Prefecture",
+      "url": "https://www.guyane.gouv.fr/Actions-de-l-Etat/Environnement-Energie-et-Amenagement/Especes-exotiques-envahissantes/La-reglementation",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gf-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "French Customs limits carried medicine to personal-use quantities based on the prescription or, absent a prescription, normally up to three months of treatment. Controlled medicines have specific documentation and route rules.",
+      "scope": "French customs personal medication rules as applied to relevant French Guiana routes.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-gf-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "A UK photocard driving licence is accepted under UK travel guidance. A paper licence holder may need a photocard replacement or an international permit.",
+      "scope": "UK licence holders visiting French Guiana.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/french-guiana/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-gf-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "French Customs requires declarations for international carriage of covered cash and equivalent instruments at EUR 10,000 or more.",
+      "scope": "International cash crossings between French Guiana and foreign jurisdictions, including non-EU origins or destinations.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/en/fiche/cash-reporting-obligation",
+      "checked": "2026-11-28"
     }
   ],
   "GP": [
@@ -3954,6 +4823,50 @@ export const travelRestrictions = {
       "authority": "French Customs travel guide, local prefectural order",
       "url": "https://www.douane.gouv.fr/sites/default/files/uploads/files/Documentations-Brochures/Langues-etrangeres/Trouble-free-travel-with-french-customs.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-gp-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Travelers aged one year or older arriving from a yellow-fever risk country need proof of vaccination. U.S. CDC guidance includes airport transit of more than 12 hours in a risk country.",
+      "scope": "Yellow-fever certificate requirement for relevant origins or airport transit.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guadeloupe",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gp-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "French Customs allows personal-use amounts of medicine. Limits usually follow the prescription or up to three months of treatment without a prescription; controlled substances are subject to separate requirements.",
+      "scope": "French customs personal medication rules as applied to relevant Guadeloupe routes.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-gp-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "French Customs describes documentation, identification, rabies vaccination and customs presentation for accompanied dogs, cats and ferrets arriving from third countries.",
+      "scope": "Pets arriving from third countries under applicable French rules.",
+      "type": "Official guidance",
+      "authority": "French Customs, guidance hosted by Guadeloupe Prefecture",
+      "url": "https://www.guadeloupe.gouv.fr/content/download/9364/66794/file/voyagez-tranquille.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-gp-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declaring covered cash and equivalent instruments is mandatory for qualifying cross-border travel at an amount of EUR 10,000 or more. UK Guadeloupe advice directs travelers to French Customs for these declaration rules.",
+      "scope": "International cross-border cash movement for relevant Guadeloupe itineraries.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/en/fiche/cash-reporting-obligation",
+      "checked": "2026-11-28"
     }
   ],
   "MQ": [
@@ -3967,6 +4880,39 @@ export const travelRestrictions = {
       "authority": "French Customs travel guide, local prefectural order",
       "url": "https://www.douane.gouv.fr/sites/default/files/uploads/files/Documentations-Brochures/Langues-etrangeres/Trouble-free-travel-with-french-customs.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c63-mq-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Use the Martinique agriculture authority’s destination guidance for pets. Procedures differ by origin and include separate instructions for arrivals from outside the EU, and for restricted dog categories.",
+      "scope": "Martinique, noncommercial companion animals.",
+      "type": "Official guidance",
+      "authority": "DAAF Martinique",
+      "url": "https://daaf.martinique.agriculture.gouv.fr/voyager-avec-son-animal-de-compagnie-a195.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-mq-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "U.S. travel guidance says a yellow fever certificate is required when arriving in Martinique from certain African or South American countries.",
+      "scope": "Origin-dependent vaccination documentation.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/martinique.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-mq-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Keep documentation for prescription medicines and check the rules for personally carried controlled medicines. French Customs provides separate quantity and documentation conditions by drug category.",
+      "scope": "French traveler medicine guidance. Verify any Martinique-specific implementation and itinerary exceptions.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/en/demarche/you-are-traveling-medicines",
+      "checked": "2026-11-28"
     }
   ],
   "AO": [
@@ -3980,6 +4926,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/angola/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-ao-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK photocard licence holders may drive for up to 30 days. The UK advises carrying vehicle ownership and insurance papers and recommends a 1949 IDP as well.",
+      "scope": "Angola, UK driving licence holders.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security",
+      "checked": "2026-11-28"
     }
   ],
   "BW": [
@@ -4004,6 +4961,83 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-bw-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare all goods you are bringing into Botswana to customs, including items carried for other people.",
+      "scope": "Botswana Revenue Service, national inbound traveler baggage.",
+      "type": "Official guidance",
+      "authority": "Botswana Unified Revenue Service",
+      "url": "https://ecustoms.burs.org.bw/TFBSEW/cusLogin/travellers.jsp",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-bw-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK visitors may use a UK photocard licence. Paper-licence holders may need a photocard or the 1949 international driving permit. Check rental terms separately.",
+      "scope": "UK driving licence holders in Botswana.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-bw-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Get advice and permits as applicable from Botswana’s wildlife department before importing or exporting CITES-controlled species.",
+      "scope": "Botswana land and air, CITES-controlled species.",
+      "type": "Official guidance",
+      "authority": "Government of Botswana, Department of Wildlife and National Parks",
+      "url": "https://www.gov.bw/natural-resources/animalwildlife-import-permit?page=2",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-bw-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Domestic pet imports are subject to animal health restrictions. Check species-specific requirements and documents with veterinary authorities before departure.",
+      "scope": "Botswana traveler imports of domestic animals.",
+      "type": "Official guidance",
+      "authority": "Botswana Tourism Organisation",
+      "url": "https://botswanatourism.co.bw/index.php/travel-info/importation-goods",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-bw-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Import controls for meat and dairy change in response to animal disease outbreaks. Botswana Tourism advises tourists to avoid importing these products and to verify current rules with customs.",
+      "scope": "Botswana passenger meat and dairy imports.",
+      "type": "Official guidance",
+      "authority": "Botswana Tourism Organisation",
+      "url": "https://botswanatourism.co.bw/index.php/travel-info/importation-goods",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-bw-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Botswana’s customs tariff lists relief for personal effects brought in by nonresidents for their own use during their stay.",
+      "scope": "Botswana, accompanied or unaccompanied nonresident baggage.",
+      "type": "Official guidance",
+      "authority": "Botswana Unified Revenue Service, rebate item 407.01",
+      "url": "https://www.burs.org.bw/index.php/customsexcisemain/customs-and-exercise-downloads?download=930%3Atariff-volume-ii-july-2025",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-bw-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Check Botswana’s wildlife and environmental filming permission process when planning a professional shoot. The published ministry guidelines exempt amateur photography for principally personal or hobby use.",
+      "scope": "Botswana environmental and wildlife filming guidelines.",
+      "type": "Official guidance",
+      "authority": "Botswana Ministry of Environment, Natural Resources Conservation and Tourism",
+      "url": "https://www.gov.bw/sites/default/files/2020-03/Filming_Guidelines_2019_Final_%282%29%5B1%5D.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "BY": [
@@ -4017,6 +5051,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-by-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Carry original vehicle ownership documents and insurance. UK guidance says a driver who is not the owner must be able to produce a letter showing authority.",
+      "scope": "Visitors entering Belarus by motor vehicle.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-by-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For pets from the United States, obtain an APHIS-endorsed health certificate issued by an accredited veterinarian. USDA describes issuance and endorsement within five days of travel and a limit of five cats or dogs before additional permissions apply.",
+      "scope": "US-origin cats and dogs traveling to Belarus.",
+      "type": "Official guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-belarus",
+      "checked": "2026-11-28"
     }
   ],
   "CM": [
@@ -4030,6 +5086,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-cm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Cameroon’s plant protection rules require a phytosanitary certificate for regulated imports of plants, plant products, soil and growing media. Obtain confirmation before carrying such items.",
+      "scope": "Cameroon plant-health controls. Product-specific exclusions and passenger conditions may vary.",
+      "type": "Official guidance",
+      "authority": "Cameroon Ministry of Environment, plant protection legal compilation",
+      "url": "https://minepded.gov.cm/wp-content/uploads/2025/12/LEGAL-TEXTS-COMPILATION-OF-12-12-18.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "DZ": [
@@ -4054,6 +5121,28 @@ export const travelRestrictions = {
       "authority": "Algerian Ministry of Finance, order of 12 May 2026, article 4",
       "url": "https://douane.gov.dz/IMG/pdf/jo51_declaration_devises_fr.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-dz-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Algeria requires an official origin-country phytosanitary certificate for specified plants, plant products and materials covered by its border-control decree.",
+      "scope": "Regulated categories listed in Annex II; specified transit exception.",
+      "type": "Official guidance",
+      "authority": "Algerian Customs, Executive Decree 93-286 article 5",
+      "url": "https://douane.gov.dz/IMG/pdf/decret_executif_no_93-286_du_23_novembre_1993_reglement_le_controle_phytosanitaire_aux_frontieres.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-dz-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Canadian government advice says to verify medication legality and carry prescriptions in original packaging with a copy of the prescription.",
+      "scope": "Algeria personal prescription medicines; Canadian official guidance.",
+      "type": "Official guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://voyage.gc.ca/destinations/algerie",
+      "checked": "2026-11-28"
     }
   ],
   "GA": [
@@ -4067,6 +5156,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-ga-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders should carry their UK driving licence and the correct International Driving Permit while driving.",
+      "scope": "UK-licensed drivers in Gabon.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-ga-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The Gabonese export decree requires a CITES permit and specified downstream processing for covered Kévazingo wood products destined for export.",
+      "scope": "Covered Kévazingo wood products under the October 2024 decree.",
+      "type": "Official guidance",
+      "authority": "Gabon Official Gazette, decree 0409/PR/MEF, article 6",
+      "url": "https://journal-officiel.ga/21424-0409-pr-mef-/",
+      "checked": "2026-11-28"
     }
   ],
   "GD": [
@@ -4080,6 +5191,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/grenada/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-gd-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Grenada Customs’ declaration asks passengers to disclose fruit, plants, soil, meat, live animals and other listed food or wildlife items.",
+      "scope": "Grenada customs questionnaire, product-specific restrictions may apply separately.",
+      "type": "Official guidance",
+      "authority": "Grenada Customs and Excise Division",
+      "url": "https://asycuda.customs.gov.gd/pdf/Grenada%20Customs%20ED%20Card.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-gd-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The Grenada Customs ED card includes a goods declaration. Check the current declaration channel and separately verify any allowances before travel.",
+      "scope": "Grenada passenger customs declaration.",
+      "type": "Official guidance",
+      "authority": "Grenada Customs and Excise Division",
+      "url": "https://asycuda.customs.gov.gd/pdf/Grenada%20Customs%20ED%20Card.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "IL": [
@@ -4106,6 +5239,50 @@ export const travelRestrictions = {
       "authority": "Kiribati Biosecurity and Plant Health",
       "url": "https://www.melad.gov.ki/index.php?Itemid=380&id=43&option=com_quix&view=page",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-ki-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare items that may be prohibited or subject to tax or duty when entering or leaving Kiribati.",
+      "scope": "Passenger customs declaration guidance for Kiribati.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ki-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "The UK FCDO says a UK photocard licence can be used in Kiribati. Drivers with a paper licence may need a photocard or the appropriate international permit.",
+      "scope": "UK licence holders in Kiribati.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ki-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Canadian consular guidance identifies pornography as prohibited for import into Kiribati.",
+      "scope": "Passenger imports of the listed material.",
+      "type": "Official guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/kiribati",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ki-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Canada’s guidance says visitors may not export certain artifacts and traditional objects, including artifacts aged 30 years or more.",
+      "scope": "Kiribati export of cultural material according to Canada’s traveler guidance.",
+      "type": "Official guidance",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/kiribati",
+      "checked": "2026-11-28"
     }
   ],
   "KN": [
@@ -4143,6 +5320,39 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/lesotho/safety-and-security",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c60-ls-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Lesotho Revenue Services publishes a list of prohibited and restricted goods and directs travelers to check uncertain items with the authority before crossing.",
+      "scope": "Lesotho baggage and goods imports and exports.",
+      "type": "Official guidance",
+      "authority": "Revenue Services Lesotho",
+      "url": "https://www.rsl.org.ls/sites/default/files/2024-11/PROHIBITED%20N%20RESTRICTED%20GOODS.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-ls-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "The Lesotho trade portal lists veterinary import permits for live animals and regulated animal products. Check the product requirements before travel.",
+      "scope": "Lesotho veterinary import rules, with product-specific conditions.",
+      "type": "Official guidance",
+      "authority": "Lesotho Ministry of Agriculture, Food Security and Nutrition",
+      "url": "https://www.lesothotradeportal.com/index.php?id=38&r=searchProcedure/view1",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-ls-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Bring prescription medicine in its original packaging with a copy of the prescription. Check whether the specific medicine requires permission.",
+      "scope": "U.S. consular traveler guidance for personal medicines.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/lesotho.html",
+      "checked": "2026-11-28"
     }
   ],
   "MH": [
@@ -4270,6 +5480,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/myanmar/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-mm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Myanmar inspects regulated plant and plant-product imports. Check import approval and phytosanitary documentation before carrying plants or seeds.",
+      "scope": "Regulated plant material. The trade procedure does not define all personal-baggage exceptions.",
+      "type": "Official guidance",
+      "authority": "Myanmar National Trade Portal, Plant Protection Division",
+      "url": "https://www.myanmartradeportal.gov.mm/en/procedure/46",
+      "checked": "2026-11-28"
     }
   ],
   "MN": [
@@ -4283,6 +5504,50 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-mn-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC’s Mongolia destination guidance lists no yellow fever vaccination certificate requirement.",
+      "scope": "Yellow fever documentation as reported by public health travel guidance, not a finding on all health controls.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mongolia/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-mn-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Mongolia’s airport guidance distinguishes medicines for personal use from regulated goods requiring declaration. Carry documentation and confirm drug-specific restrictions before travel.",
+      "scope": "Personal medicines under airport passenger customs guidance.",
+      "type": "Official guidance",
+      "authority": "Mongolia Aeronautical Information Service, AIP GEN 1.3",
+      "url": "https://ais.mn/files/aip/eAIP/2025-03-06/html/eAIP/ZM-GEN-1.3-en-MN.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-mn-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Select the customs channel that matches your luggage. Declare goods requiring permits, restrictions checks or duty rather than using the green channel.",
+      "scope": "Passenger customs at designated points of entry.",
+      "type": "Official guidance",
+      "authority": "Mongolia Legal Information System, Customs Law",
+      "url": "https://legalinfo.mn/en/edtl/16147365525871",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-mn-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Cross-border movements of covered animals, plants and derived materials may require quarantine certification and inspection. Confirm what is allowed before packing them.",
+      "scope": "Regulated animals, plants and products at the Mongolian border.",
+      "type": "Official guidance",
+      "authority": "Mongolia Legal Information System, Border Quarantine Law",
+      "url": "https://legalinfo.mn/en/edtl/16959948545251",
+      "checked": "2026-11-28"
     }
   ],
   "MW": [
@@ -4307,6 +5572,28 @@ export const travelRestrictions = {
       "authority": "Malawi Revenue Authority",
       "url": "https://www.mra.mw/assets/upload/downloads/CUSTOMS_DECLARACTION_FORM-_FORM_47.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-mw-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Malawi restricts importing certain plants and requires a permit for specified categories. Check with the plant protection authority before traveling with plants, seeds, or propagation material.",
+      "scope": "Restricted plant import categories. Passenger exemptions require item-specific confirmation.",
+      "type": "Official guidance",
+      "authority": "Malawi Trade Portal, Plant Protection import permit procedure",
+      "url": "https://portal.trade.gov.mw/en-gb/search-procedure/view/23",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-mw-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Under Malawi’s November 2026 import regulations, genuine visitors and returning residents may generally carry up to six months of medically required drugs, unless the prescription specifies otherwise. Carry a prescription from an authorized prescriber and a letter explaining the import.",
+      "scope": "Personal-use medicines and allied substances under regulation 13.",
+      "type": "Official guidance",
+      "authority": "Malawi Pharmacy and Medicines Regulatory Authority, 2026 import regulations regulation 13",
+      "url": "https://www.pmra.mw/wp-content/uploads/2026/11/Pharmacy-and-Medicines-Regulatory-Authority-Import-Regulations-2026.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "MZ": [
@@ -4320,6 +5607,39 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-mz-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Mozambique’s ANAC visitor guidance lists medicines for personal use as duty exempt. Confirm the active ingredient and whether separate health authorization or documentation is required.",
+      "scope": "Duties on personal-use medicines in passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Mozambique National Administration for Conservation Areas",
+      "url": "https://www.anac.gov.mz/turismo/informacao-util/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-mz-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare potentially prohibited or dutiable goods in Mozambique. The revenue authority’s traveler portal distinguishes personal effects from items exceeding the allowance.",
+      "scope": "Inbound passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Mozambique Revenue Authority",
+      "url": "https://e-viajante.at.gov.mz/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-mz-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Mozambique’s visitor customs guidance identifies some foods, plants and seeds, and animal products as restricted categories. Confirm the exact item before travel.",
+      "scope": "Inbound traveler biosecurity categories.",
+      "type": "Official guidance",
+      "authority": "Mozambique eVisa traveler portal",
+      "url": "https://evisa.gov.mz/mozambique-custom-and-health-rules.html",
+      "checked": "2026-11-28"
     }
   ],
   "NC": [
@@ -4355,6 +5675,28 @@ export const travelRestrictions = {
       "authority": "France Directorate-General of Customs and Indirect Taxes",
       "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-en-nouvelle-caledonie",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-nc-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC lists a yellow fever vaccination certificate requirement for travelers over one year old arriving from risk countries, including transit over 12 hours through an airport in such a country.",
+      "scope": "New Caledonia route- and age-specific yellow fever certificate requirement.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/pdfs/generate/country.php?slug=new-caledonia",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-nc-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "New Caledonia Customs lists separate tobacco, alcohol, perfume and other-goods allowances, with age-related thresholds. It lists XPF 30,000 for general goods for travelers age 15 or older and XPF 15,000 for younger travelers.",
+      "scope": "Inbound New Caledonia passenger customs allowances.",
+      "type": "Official guidance",
+      "authority": "New Caledonia Customs Directorate",
+      "url": "https://douane.gouv.nc/particuliers/les-voyageurs",
+      "checked": "2026-11-28"
     }
   ],
   "NI": [
@@ -4414,6 +5756,39 @@ export const travelRestrictions = {
       "authority": "French Polynesia Direction de la Biosécurité",
       "url": "https://www.service-public.pf/biosecurite/accueil/particuliers/exporter-des-produits-dorigine-vegetale-ou-animale-a-letranger/exporter-son-animal-de-compagnie-en-dehors-de-la-pf/",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-pf-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Carry proof of yellow fever vaccination if you were in a country designated high-risk in the preceding 15 days, as required by territorial health guidance.",
+      "scope": "Route-dependent French Polynesia health documentation.",
+      "type": "Official guidance",
+      "authority": "French Polynesia Health Directorate",
+      "url": "https://www.service-public.pf/dsp/conseils-voyageurs/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-pf-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry a prescription when bringing medicine for personal treatment and check separate rules for controlled medicines. Sending medicine separately can require an import authorization.",
+      "scope": "Personal medicine carried by or sent to an individual in French Polynesia.",
+      "type": "Official guidance",
+      "authority": "French Polynesia Agency for Regulation of Health and Social Action",
+      "url": "https://www.service-public.pf/arass/importation-des-medicaments/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-pf-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods brought into French Polynesia when required and pay applicable duties and taxes. Ordinary personal-use belongings can qualify under separate allowances.",
+      "scope": "French Polynesia passenger customs, distinct from metropolitan France allowances.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-en-polynesie-francaise",
+      "checked": "2026-11-28"
     }
   ],
   "PG": [
@@ -4462,6 +5837,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/el-salvador/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-sv-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The traveler baggage law provides exemptions for eligible personal goods intended for noncommercial use. At the named international airport, Customs requires travelers to choose the appropriate declaration channel and declare unaccompanied baggage.",
+      "scope": "Personal goods and customs declarations for El Salvador arrivals.",
+      "type": "Official guidance",
+      "authority": "El Salvador General Directorate of Customs",
+      "url": "https://sitio.aduana.gob.sv/wp-content/uploads/download-manager-files/BOLET%C3%8DN-INFORMATIVO-No.-006-2026.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-sv-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "The Ministry of Agriculture describes document and physical inspections of imported animal-origin products at designated entry points. El Salvador Customs separately directs travelers with live animals through the declaration process.",
+      "scope": "Animal products and live animals at designated Salvadoran points of entry.",
+      "type": "Official guidance",
+      "authority": "El Salvador Ministry of Agriculture and Livestock",
+      "url": "https://www.mag.gob.sv/pago-de-inspecciones-por-autorizaciones-de-importacion-origen-animal/",
+      "checked": "2026-11-28"
     }
   ],
   "SZ": [
@@ -4499,6 +5896,39 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-zm-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The Zambia Revenue Authority’s passenger leaflet describes an arrival declaration on form CE6 for goods in the traveler’s possession, including purchased goods where applicable.",
+      "scope": "Zambian Customs passenger clearance.",
+      "type": "Official guidance",
+      "authority": "Zambia Revenue Authority",
+      "url": "https://www.zra.org.zm/wp-content/uploads/2025/08/Passenger-Clearance.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-zm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Zambia’s Plant Health Act provides for permits and phytosanitary certification for imports of plants, plant products and regulated articles.",
+      "scope": "Zambia Plant Health Act No. 1 of 2025, import regime.",
+      "type": "Official guidance",
+      "authority": "National Assembly of Zambia",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Acts%20No.%201%20of%202025%2C%20The%20Plant%20Health.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-zm-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Zambia’s drug law allows a narrowly scoped traveler exception for a reasonably required medicinal preparation lawfully supplied by or on the prescription of a doctor abroad. Declare the preparation to an officer as soon as practicable on arrival.",
+      "scope": "Zambia Narcotic Drugs and Psychotropic Substances Act No. 35 of 2021, section 47.",
+      "type": "Official guidance",
+      "authority": "National Assembly of Zambia",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Act%20No.%2035%20OF%202021%2C%20THE%20NARCOTIC%20DRUGS%20AND%20PSYCHOTROPIC%20SUBSTANCE%20ACT%2C%202021.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "AZ": [
@@ -4512,6 +5942,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-az-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The Foreign Ministry lists a copy of a medical insurance certificate among documents for visa issuance when a host does not undertake to pay for medical services.",
+      "scope": "Document checklist for the consular visa process, with conditional host exception.",
+      "type": "Official guidance",
+      "authority": "Azerbaijan Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.az/en/category/viza/documents-required-for-visa-issuance",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-az-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Azerbaijan Customs lists personal-use duty relief and quantity and value limits for specified passenger goods. Check allowances and declare applicable items before clearing Customs.",
+      "scope": "Passenger baggage and personal-use goods at the Azerbaijani customs border.",
+      "type": "Official guidance",
+      "authority": "Azerbaijan State Customs Committee",
+      "url": "https://customs.gov.az/en/ferdler-ucun/fiziki-sexsler-ucun-melumat",
+      "checked": "2026-11-28"
     }
   ],
   "BO": [
@@ -4573,6 +6025,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/belize/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-bz-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Belize customs regulations require authorization from the Director of Health Services for medicines legally classified as dangerous drugs.",
+      "scope": "Belize, medicines covered by the Misuse of Drugs Act.",
+      "type": "Official guidance",
+      "authority": "Belize Customs and Excise Department",
+      "url": "https://www.customs.gov.bz/added_files/RestrictedandProhibitedGoods.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-bz-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Written quarantine permission is required for the regulated plants and other articles covered by Belize’s restricted-goods rules.",
+      "scope": "Belize, specified regulated plant and related imports.",
+      "type": "Official guidance",
+      "authority": "Belize Customs and Excise Department",
+      "url": "https://www.customs.gov.bz/added_files/RestrictedandProhibitedGoods.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "DM": [
@@ -4586,6 +6060,72 @@ export const travelRestrictions = {
       "authority": "Dominica Customs and Excise Division",
       "url": "https://customs.gov.dm/customs-procedures/information-for-travellers",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c59-dm-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK travel advice says travelers arriving from a yellow-fever transmission risk country need proof of vaccination.",
+      "scope": "Yellow-fever entry condition described by UK travel guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-dm-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders must show their UK licence to obtain a temporary Dominican driving licence. Rental companies can usually assist.",
+      "scope": "UK-licensed drivers visiting Dominica.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-dm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Arrange an import permit and phytosanitary certificate for covered plants or agricultural produce and make them available for inspection on arrival.",
+      "scope": "Imports of plants and agricultural produce into Dominica.",
+      "type": "Official guidance",
+      "authority": "Dominica Ministry of Agriculture",
+      "url": "https://agriculture.gov.dm/services/application-import-permit.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-dm-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Dominica’s 2019 order prohibits import of listed non-biodegradable single-use plastic items, including certain Styrofoam or plastic food containers, bowls and plates.",
+      "scope": "Listed non-biodegradable products under the order.",
+      "type": "Official guidance",
+      "authority": "Dominica Gazette, S.R.O. No. 2 of 2019",
+      "url": "https://printery.dominica.gov.dm/Uploads/Preview4970faee-760f-4fa7-88fd-ed0cf9e49569.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-dm-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Exporting live or dead wildlife from Dominica or exporting wildlife parts, including cooked, frozen or processed parts, requires a permit from the Director.",
+      "scope": "Wildlife export under section 32 as amended in 2021.",
+      "type": "Official guidance",
+      "authority": "Commonwealth of Dominica, Forestry and Wildlife (Amendment) Act 2021",
+      "url": "https://dominica.gov.dm/laws/2021/forestry_and_wildlife_amendment_act_2021_4_of_2021.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-dm-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Dominica Customs lists indecent or obscene items, including pornography, among common prohibited imports.",
+      "scope": "Inbound goods under Dominica’s Customs Act guidance.",
+      "type": "Official guidance",
+      "authority": "Dominica Customs",
+      "url": "https://customs.gov.dm/trade/prohibited-and-restricted-items",
+      "checked": "2026-11-28"
     }
   ],
   "EC": [
@@ -4599,6 +6139,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/ecuador/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-ec-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "US consular guidance advises carrying prescriptions in original packaging with the doctor’s prescription and checking that the medication is legal with Ecuador’s Ministry of Public Health.",
+      "scope": "Ecuador traveler medications, US official advice.",
+      "type": "Official guidance",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-ec-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Animal and plant products carried to the Galapagos can be subject to biosecurity inspection even when they fall below the guide requirement threshold.",
+      "scope": "Galapagos archipelago only.",
+      "type": "Official guidance",
+      "authority": "Government of Ecuador, Galapagos introduced-species control regulation",
+      "url": "https://www.gob.ec/sites/default/files/regulations/2024-09/RCTEI.pdf",
+      "checked": "2026-11-28"
     }
   ],
   "JM": [
@@ -4612,6 +6174,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/jamaica/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-jm-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Jamaica’s foreign ministry provides a prescription-drug permit process. The application calls for a physician letter and a prescription listing the drug, strength and quantity.",
+      "scope": "Jamaica border, prescription imports covered by the permit procedure.",
+      "type": "Official guidance",
+      "authority": "Jamaica Ministry of Foreign Affairs and Foreign Trade",
+      "url": "https://mfaft.gov.jm/site/importation-of-prescription-drugs/",
+      "checked": "2026-11-28"
     }
   ],
   "MD": [
@@ -4625,6 +6198,28 @@ export const travelRestrictions = {
       "authority": "Moldova Customs Service",
       "url": "https://customs.gov.md/ro/articles/atentie-de-la-10-000-euro-declararea-valorilor-valutare-in-vama-este-obligatorie-2885-ro",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-md-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Moldova’s foreign ministry lists travel medical insurance of at least €30,000 for the indicated visa application categories, covering the intended stay.",
+      "scope": "Specified visa applications, including short stays under the ministry checklist.",
+      "type": "Official guidance",
+      "authority": "Moldova Ministry of Foreign Affairs",
+      "url": "https://mfa.gov.md/en/content/types-visas-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-md-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Moldova Customs instructs air passengers to choose the appropriate customs channel and lists a €430 personal-goods allowance per person in its air-border guidance.",
+      "scope": "Air passenger baggage, subject to item-specific restrictions.",
+      "type": "Official guidance",
+      "authority": "Moldova Customs Service",
+      "url": "https://customs.gov.md/ro/articles/e-bine-sa-stim-regulile-de-traversare-a-frontierei-vamale-pe-cale-aeriana-3015-ro",
+      "checked": "2026-11-28"
     }
   ],
   "NP": [
@@ -4638,6 +6233,39 @@ export const travelRestrictions = {
       "authority": "Nepal Tourism Board",
       "url": "https://trade.ntb.gov.np/travel-essentials/custom-formalities",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c64-np-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC reports a yellow fever vaccination certificate requirement for travelers age nine months or older arriving from a risk country, including airport transits or layovers over 12 hours in risk countries.",
+      "scope": "Route- and age-dependent Nepal entry guidance as reported by CDC.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-np-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry medicines in their original pharmacy-labeled packaging, with the prescription and a physician’s letter. Check approval requirements before bringing controlled medicines.",
+      "scope": "Embassy passenger guidance for medicines.",
+      "type": "Official guidance",
+      "authority": "Embassy of Nepal in Washington, DC",
+      "url": "https://us.nepalembassy.gov.np/content/38/frequently-asked-questions/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-np-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Nepal’s import guidance requires applicants bringing regulated plants or plant products to seek a permit from the plant quarantine office. Check this before carrying seeds, plants or related goods.",
+      "scope": "Plant quarantine import procedure. Personal passenger exceptions are unverified.",
+      "type": "Official guidance",
+      "authority": "Nepal Trade and Export Promotion Centre",
+      "url": "https://www.jjcc.gov.np/pages/imports-transit-procedure",
+      "checked": "2026-11-28"
     }
   ],
   "PA": [
@@ -4664,6 +6292,28 @@ export const travelRestrictions = {
       "authority": "Biosecurity Solomon Islands",
       "url": "https://www.biosecurity.gov.sb/Travellers",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-sb-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "UK consular guidance says to declare goods that may be prohibited or subject to duty or tax when traveling to or from Solomon Islands.",
+      "scope": "Solomon Islands passenger customs, UK guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-sb-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC lists a yellow fever certificate requirement for travelers aged nine months or older arriving from a country with risk of transmission.",
+      "scope": "Origin- and age-specific entry documentation for Solomon Islands.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/country/199/solomon-islands",
+      "checked": "2026-11-28"
     }
   ],
   "TC": [
@@ -4725,6 +6375,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/british-virgin-islands/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "s2-20261128-c65-vg-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The CDC lists no yellow fever vaccination requirement for entry into the British Virgin Islands.",
+      "scope": "Yellow fever for visitor entry only. Territorial medical screening for work-permit applicants is separate.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/british-virgin-islands",
+      "checked": "2026-11-28"
     }
   ],
   "ZW": [
@@ -4760,6 +6421,1620 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements",
       "checked": "2026-11-27"
+    }
+  ],
+  "BA": [
+    {
+      "id": "s2-20261128-c59-ba-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare potentially prohibited or dutiable goods and check the Indirect Taxation Authority’s rules for traveler baggage.",
+      "scope": "Bosnia and Herzegovina, national passenger customs.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ba-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash or securities over EUR 10,000 or equivalent to customs when entering or leaving.",
+      "scope": "Bosnia and Herzegovina, every border crossing according to UIO notice.",
+      "type": "Official guidance",
+      "authority": "Bosnia and Herzegovina Indirect Taxation Authority",
+      "url": "https://www.uino.gov.ba/portal/bs/novosti/carinski-sluzbenici-uio-sprijecili-pokusaj-krijumcarenja-ogromne-kolicine-novca/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ba-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Carry the required veterinary certificate when importing or transiting with a pet. Bosnia and Herzegovina veterinary law allows a documented pet to proceed without prior veterinary inspection in the stated exception.",
+      "scope": "Bosnia and Herzegovina border; general veterinary law provision.",
+      "type": "Official guidance",
+      "authority": "Bosnia and Herzegovina Veterinary Office",
+      "url": "https://www.vet.gov.ba/pdffiles/Zakon_O_Vetrinarstvu/Veterinary%20Law.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ba-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Items subject to veterinary border controls must go through a crossing equipped for veterinary inspection. The statute covers specified animals, food and other animal products.",
+      "scope": "Bosnia and Herzegovina veterinary-controlled imports.",
+      "type": "Official guidance",
+      "authority": "Bosnia and Herzegovina Veterinary Office",
+      "url": "https://www.vet.gov.ba/pdffiles/Zakon_O_Vetrinarstvu/Veterinary%20Law.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "BJ": [
+    {
+      "id": "s2-20261128-c59-bj-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to tax or duty.",
+      "scope": "Benin border, passenger goods; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-bj-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Benin prohibits importing and using non-biodegradable plastic bags under Law 2017-39. Check whether any narrowly defined exception covers your items.",
+      "scope": "Benin, specified plastic bags; imports and use.",
+      "type": "Official guidance",
+      "authority": "Republic of Benin, Law 2017-39 article 4",
+      "url": "https://legis.cdij.bj/b0e1bb59-7700-42cc-a96e-9a76ab14bcbe/open",
+      "checked": "2026-11-28"
+    }
+  ],
+  "BT": [
+    {
+      "id": "s2-20261128-c59-bt-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Drukair allows at most two power banks in cabin baggage. It lists up to 100 Wh as permitted, over 100 through 160 Wh as requiring approval and over 160 Wh as prohibited. Protect them against short circuits and do not use or charge them during the flight.",
+      "scope": "Drukair-operated flights only.",
+      "type": "Carrier guidance",
+      "authority": "Drukair",
+      "url": "https://drukair.com.bt/experience/before-you-fly/web-check-in/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-bt-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare foreign currency worth USD 10,000 or more when entering or leaving Bhutan and obtain Royal Monetary Authority clearance, according to UK guidance.",
+      "scope": "Bhutan, foreign currency in either direction.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-bt-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "UK visitor guidance says exporting antiques is illegal. Customs may examine items that appear to be antiques.",
+      "scope": "Export from Bhutan; antique objects.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-bt-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "A limited quantity of personal tobacco can be brought into Bhutan subject to taxes and duties. Keep proof of payment during your visit.",
+      "scope": "Bhutan passenger imports, personal tobacco; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-bt-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Traveling with your own car or motorbike requires the relevant licence, insurance and vehicle pollution documents, a vehicle entry permit and an accompanying guide according to UK guidance.",
+      "scope": "Bhutan, privately imported visitor vehicles.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-bt-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Bhutan Tourism says a general route permit is unnecessary for travel with a certified guide. Tourists crossing land borders need a guide when continuing beyond the border towns.",
+      "scope": "Bhutan Department of Tourism visitor guidance, general routing.",
+      "type": "Official guidance",
+      "authority": "Bhutan Department of Tourism",
+      "url": "https://bhutan.travel/faqs",
+      "checked": "2026-11-28"
+    }
+  ],
+  "CU": [
+    {
+      "id": "s2-20261128-c59-cu-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Carry yellow fever vaccination evidence when coming from a country listed as a transmission risk.",
+      "scope": "Cuba, qualifying origin or travel history under consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-cu-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Some Cuban art and antiques need a cultural heritage export permit. Obtain the vendor’s documents and retain the receipt for possible inspection at the airport.",
+      "scope": "Cuban export of covered cultural goods.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-cu-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "GPS equipment is subject to import controls. UK guidance says phones, tablets and laptops are allowed with their built-in GPS turned off.",
+      "scope": "Cuba passenger imports; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-cu-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "A UK driving licence may be used for up to six months. UK guidance says driving after that requires passing a test and obtaining a Cuban licence.",
+      "scope": "Cuba, UK driving licence holders.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-cu-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Cuba’s official tourism portal lists personal effects as exempt from customs duty and has distinct limits for additional noncommercial baggage.",
+      "scope": "Cuba, nonsale goods in passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Cuba Travel official tourism portal",
+      "url": "https://www.cuba.travel/informacion-util/regulaciones-y-tramites",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-cu-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Journalists may need an import licence for photographic equipment in addition to the visa appropriate for journalism.",
+      "scope": "Cuba, professional media equipment; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-cu-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Personal effects are generally eligible for exemption from customs duty when brought in as covered traveler baggage.",
+      "scope": "Cuba, noncommercial passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Cuba Travel official tourism portal",
+      "url": "https://www.cuba.travel/en/useful-information/regulations-and-formalities?page=1",
+      "checked": "2026-11-28"
+    }
+  ],
+  "FM": [
+    {
+      "id": "s2-20261128-c59-fm-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to duty or tax when traveling to or from the Federated States of Micronesia.",
+      "scope": "Passenger customs procedure described by UK travel guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-fm-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Australian licences can be used for one month after arriving. After that, Australian guidance says to apply for a local licence.",
+      "scope": "Australian-licensed visitors to the Federated States of Micronesia.",
+      "type": "Official guidance",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/pacific/federated-states-micronesia",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-fm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Regulated plants, animals, and products must enter through a designated quarantine point. Imported materials may be held if inspectors identify a quarantine risk.",
+      "scope": "FSM national quarantine regulations.",
+      "type": "Official guidance",
+      "authority": "Federated States of Micronesia, Plant and Animal Quarantine Regulations via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/mic163887.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GE": [
+    {
+      "id": "s2-20261128-c59-ge-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash, cheques and other securities when their combined value exceeds GEL 30,000 or the foreign-currency equivalent.",
+      "scope": "Passenger movement across the Georgian customs border.",
+      "type": "Official guidance",
+      "authority": "Georgia Revenue Service",
+      "url": "https://voice.rs.ge/Default.aspx?id=4285",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ge-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Entering Georgia from Russia through South Ossetia or Abkhazia is illegal under Georgian law, according to UK travel guidance.",
+      "scope": "Entry to Georgia via these territories from Russia.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-ge-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Georgia Revenue Service lists a noncommercial air-passenger allowance of up to GEL 3,000 and 30 kg for qualifying goods. Separate rules apply to food and vaping liquids.",
+      "scope": "Qualifying goods at air customs checkpoints.",
+      "type": "Official guidance",
+      "authority": "Georgia Revenue Service",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Exemption%20of%20goods%20from%20duties%20and%20declaring.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ge-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Georgia requires visitors to have health and accident insurance for their full stay with at least GEL 30,000 in coverage, according to UK travel guidance. Travelers may be asked to show proof at check-in or arrival.",
+      "scope": "Visitor entry insurance as described by FCDO.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-ge-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Georgia’s customs guidance gives a procedure for up to five noncommercial pets in passenger baggage. It requires a veterinary certificate or pet passport and details rabies documentation for cats and dogs.",
+      "scope": "Noncommercial pet carriage; requirements vary by species.",
+      "type": "Official guidance",
+      "authority": "Georgia Revenue Service",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Benefits%20and%20Prohibitions%20during%20Phytosanitary%20and%20veterinary%20control.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-ge-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Georgia’s passenger customs leaflet lists up to 50 mL of e-cigarette liquid under its separate baggage allowance.",
+      "scope": "Georgia customs treatment of e-cigarette liquids in baggage.",
+      "type": "Official guidance",
+      "authority": "Georgia Revenue Service",
+      "url": "https://www.rs.ge/Media/Default/Images/CustomsBrochures/Exemption%20of%20goods%20from%20duties%20and%20declaring.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-ge-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK licence holders can drive for up to one year, according to FCDO. A rental company can ask for a 1968 International Driving Permit.",
+      "scope": "UK-licensed visitors driving in Georgia.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GI": [
+    {
+      "id": "s2-20261128-c59-gi-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Check the permit class and current conditions before recreational fishing or diving. Gibraltar regulates these activities in its territorial waters.",
+      "scope": "British Gibraltar Territorial Waters and activity-specific permit classes.",
+      "type": "Official guidance",
+      "authority": "Government of Gibraltar",
+      "url": "https://www.gibraltar.gov.gi/environment/marine-strategy/marine-protection-permits",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gi-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For port or airport arrivals from third countries, the Spanish Tax Agency describes duty-free allowances for noncommercial goods in passenger baggage and requires declaration above the applicable limits.",
+      "scope": "Third-country port and airport arrivals under the agreement; Spain–Gibraltar routes use separate transitional provisions.",
+      "type": "Official guidance",
+      "authority": "Spanish Tax Agency, UK–EU Gibraltar agreement guidance",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/acuerdo-gibraltar/detalles-acuerdo/viajeros-medios-pago-franquicias-mascotas.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gi-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "The Spanish Tax Agency says to declare means of payment worth EUR 10,000 or more when crossing between Spain and Gibraltar in either direction.",
+      "scope": "Spain–Gibraltar passenger movement under the agreement.",
+      "type": "Official guidance",
+      "authority": "Spanish Tax Agency, UK–EU Gibraltar agreement guidance",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/acuerdo-gibraltar/detalles-acuerdo/viajeros-medios-pago-franquicias-mascotas.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gi-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The Spanish Tax Agency says Gibraltar applies rules equivalent to EU noncommercial import requirements for dogs, cats and ferrets entering by sea or air from a third country.",
+      "scope": "Third-country port or airport arrivals with qualifying pets.",
+      "type": "Official guidance",
+      "authority": "Spanish Tax Agency, UK–EU Gibraltar agreement guidance",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/acuerdo-gibraltar/detalles-acuerdo/viajeros-medios-pago-franquicias-mascotas.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-gi-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "EU passenger-baggage controls on specified food, plant and animal products apply at Gibraltar’s port and airport under the agreement.",
+      "scope": "Port and airport baggage under the UK–EU Gibraltar Agreement.",
+      "type": "Official guidance",
+      "authority": "UK Government, published UK–EU Gibraltar Agreement, Article 19",
+      "url": "https://assets.publishing.service.gov.uk/media/6a56149a9e63154454413620/MS_9.2026_Agreement_Gibraltar_UK_EU_EAEC_v2of2.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GM": [
+    {
+      "id": "s2-20261128-c59-gm-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to duty or tax when traveling to or from The Gambia.",
+      "scope": "Inbound and outbound passenger customs.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c59-gm-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The Gambia’s order makes importing or using plastic bags an offense. Listed packaging can qualify for exceptional use under the order.",
+      "scope": "National plastic bag order, sections 4–6.",
+      "type": "Official guidance",
+      "authority": "The Gambia National Environment Agency, Ban on Plastic Bags Order 2015",
+      "url": "https://moh.gov.gm/wp-content/uploads/2023/01/ACT.-NEA-1-BAN-ON-PLASTIC-BAGS-ORDER-Final.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-gm-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "The passenger duty-relief brochure lists two mobile phones and one personal laptop per person.",
+      "scope": "Personal baggage allowance for travelers entering The Gambia.",
+      "type": "Official guidance",
+      "authority": "Gambia Revenue Authority",
+      "url": "https://www.gra.gm/download-file/8d0d870b-d217-11ed-9b31-029254d29bb1",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c61-gm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Some imported goods require clearance from food safety or phytosanitary authorities before customs release.",
+      "scope": "Regulated food and agricultural imports.",
+      "type": "Official guidance",
+      "authority": "Gambia Revenue Authority",
+      "url": "https://www.gra.gm/download-file/8d0d7a7e-d217-11ed-9b31-029254d29bb1",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GN": [
+    {
+      "id": "s2-20261128-c59-gn-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain an export licence before taking precious stones out of Guinea.",
+      "scope": "Outbound travelers carrying precious stones, per UK travel guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-gn-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to tax or duty when entering or leaving Guinea.",
+      "scope": "Passenger customs declarations.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "LA": [
+    {
+      "id": "s2-20261128-c59-la-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The UK FCDO reports that Laos prohibits importing e-cigarettes, heated tobacco and shisha products and also penalizes possession and use.",
+      "scope": "Lao border and in-country controls for the listed products.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-la-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK consular guidance says UK drivers should carry their licence and a 1949 international driving permit.",
+      "scope": "UK licence holders driving in Laos.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c60-la-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to duty when entering or leaving Laos.",
+      "scope": "Passenger customs guidance for Laos.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-la-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Plants, plant products and other covered material may need phytosanitary documentation and approval from a plant protection officer at the entry checkpoint before customs clearance.",
+      "scope": "Lao PDR national plant import controls. Specific passenger exemptions are not established here.",
+      "type": "Official guidance",
+      "authority": "Lao PDR Trade Portal, Plant Protection implementing decree",
+      "url": "https://www.laotradeportal.gov.la/upload/files/Decree%20on%20implementation%20of%20the%20law%20on%20Plant%20Protection%20229GOL_ENG.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-la-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC travel guidance lists no yellow fever vaccination requirement to enter Laos.",
+      "scope": "Yellow fever documentation only, per CDC.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-la-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Keep prescription medicines in original packaging and carry the doctor’s prescription. Verify with Laos authorities that the specific medicine is legal.",
+      "scope": "U.S. consular advice on personal medications.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/laos.html",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GW": [
+    {
+      "id": "s2-20261128-c60-gw-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to duty when entering or leaving Guinea-Bissau.",
+      "scope": "Passenger customs declaration as described by UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "KH": [
+    {
+      "id": "s2-20261128-c60-kh-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK consular guidance says Cambodia requires yellow fever vaccination evidence when coming from a country with transmission risk.",
+      "scope": "Conditional inbound health requirement for Cambodia.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c62-kh-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Cambodia’s environment code provides for permits for international activity involving wildlife species or their parts. Check the specific approval before carrying wildlife-derived items.",
+      "scope": "National wildlife trade framework, Article 573.",
+      "type": "Official guidance",
+      "authority": "Cambodia Ministry of Environment",
+      "url": "https://www.moe.gov.kh/wp-content/uploads/2024/07/Code-on-Environment-and-Natural-Resources.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "KW": [
+    {
+      "id": "s2-20261128-c63-kw-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Use authorized land crossings between Kuwait and Saudi Arabia and verify that officials stamp your entry or exit as applicable.",
+      "scope": "Kuwait–Saudi Arabia land border; UK consular guidance.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security",
+      "checked": "2026-11-28"
+    }
+  ],
+  "LR": [
+    {
+      "id": "s2-20261128-c63-lr-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare prohibited, potentially taxable or dutiable goods at customs.",
+      "scope": "Liberia passenger baggage.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "MU": [
+    {
+      "id": "s2-20261128-c63-mu-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Mauritius requires a plant import permit and a phytosanitary certificate for plants and plant products covered by its accompanied-baggage guidance. Expect quarantine inspection on arrival.",
+      "scope": "Mauritius, regulated plant material in cabin or checked accompanied baggage.",
+      "type": "Official guidance",
+      "authority": "Mauritius Sanitary and Phytosanitary Portal",
+      "url": "https://sps.govmu.org/information-for-international-travellers/",
+      "checked": "2026-11-28"
+    }
+  ],
+  "NA": [
+    {
+      "id": "s2-20261128-c63-na-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Carry proof of yellow fever vaccination if arriving from a country listed as a transmission risk.",
+      "scope": "Namibia, travelers from a qualifying country.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-na-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "NamRA asks arriving travelers to declare goods over duty-free allowances, controlled items and items carried for someone else.",
+      "scope": "Namibia arrivals, Customs traveler guide.",
+      "type": "Official guidance",
+      "authority": "Namibia Revenue Agency",
+      "url": "https://www.namra.org.na/documents/cms/uploaded/customs-procedure-travellers-guide-information-1579b9600b.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "PN": [
+    {
+      "id": "s2-20261128-c63-pn-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Imports are subject to Pitcairn’s biosecurity declaration and inspection regime. Controlled goods require compliance with their conditions; prohibited goods require an exemption.",
+      "scope": "Pitcairn, Henderson, Ducie and Oeno Islands; regime covers vessels, passengers and crew.",
+      "type": "Official guidance",
+      "authority": "Pitcairn Islands Government, Biosecurity Ordinance No. 1 of 2024",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "PW": [
+    {
+      "id": "s2-20261128-c63-pw-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare any sunscreen you carry. Sunscreens classified as reef-toxic are prohibited on entry and can be confiscated.",
+      "scope": "Palau port and airport passenger arrivals.",
+      "type": "Official guidance",
+      "authority": "Palau Government, Regulations Prohibiting Reef-Toxic Sunscreens",
+      "url": "https://www.palaugov.pw/wp-content/uploads/2020/03/Sunscreen-Regulations-2020.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-pw-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare plants, plant material, animals, animal products, soil and other regulated material when entering Palau.",
+      "scope": "Passenger quarantine declaration for regulated items.",
+      "type": "Official guidance",
+      "authority": "Palau Government, Plant and Animal Quarantine Regulations",
+      "url": "https://palaugov.pw/wp-content/uploads/2015/03/Plant-Animal-Quarantines-and-Regulation-with-Amendments.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "RE": [
+    {
+      "id": "s2-20261128-c63-re-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not bring fresh plant material into Réunion in passenger baggage under the agriculture authority’s guidance.",
+      "scope": "Fresh plant material in passengers’ luggage arriving in Réunion.",
+      "type": "Official guidance",
+      "authority": "DAAF de La Réunion",
+      "url": "https://daaf.reunion.agriculture.gouv.fr/importation-de-vegetaux-par-la-voie-passagers-a3960.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-re-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Travelers arriving with companion animals must comply with the applicable health and documentary checks. Réunion also prohibits introduction of designated invasive animal species.",
+      "scope": "Accompanied companion animals entering Réunion.",
+      "type": "Official guidance",
+      "authority": "DAAF de La Réunion",
+      "url": "https://daaf.reunion.agriculture.gouv.fr/animaux-de-compagnie-accompagnant-les-voyageurs-a3959.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-re-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC lists no yellow fever vaccination entry requirement for Réunion.",
+      "scope": "Réunion entry rule for yellow fever only.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/reunion/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-re-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "French Customs bases personal medicine quantities on the prescription or generally up to three months of treatment without a prescription. Controlled medicines have separate rules.",
+      "scope": "French customs passenger medication guidance for relevant Réunion itineraries.",
+      "type": "Official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
+      "checked": "2026-11-28"
+    }
+  ],
+  "SL": [
+    {
+      "id": "s2-20261128-c63-sl-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Sierra Leone’s tourism authority considers clothing and accessories needed during the visit part of personal effects and says ordinary personal effects need no customs declaration.",
+      "scope": "Traveler baggage for personal use in Sierra Leone.",
+      "type": "Official guidance",
+      "authority": "Sierra Leone Tourism",
+      "url": "https://tourismsierraleone.com/faqs/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-sl-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The tourism authority advises bringing valid health and vaccination certificates when traveling with a pet.",
+      "scope": "Pet entry into Sierra Leone.",
+      "type": "Official guidance",
+      "authority": "Sierra Leone Tourism",
+      "url": "https://tourismsierraleone.com/faqs/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-sl-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare items that may be prohibited, taxable or dutiable. The UK advisory also reports a licence requirement when leaving with precious stones.",
+      "scope": "Sierra Leone passenger customs and precious-stone exports.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "TL": [
+    {
+      "id": "s2-20261128-c63-tl-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Timor-Leste Customs says arriving travelers must complete a customs arrival declaration. Declare restricted or dutiable items and check the current personal baggage allowances.",
+      "scope": "Passenger baggage on arrival in Timor-Leste.",
+      "type": "Official guidance",
+      "authority": "Timor-Leste Customs Authority",
+      "url": "https://customs.gov.tl/travelers/duty-free-allowances/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-tl-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK consular guidance says UK drivers should carry their licence and the appropriate international driving permit.",
+      "scope": "UK licence holders in Timor-Leste.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tl-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Timor-Leste’s customs-hosted quarantine instructions direct arriving passengers to declare plants, animals and food to Customs or Quarantine Officers.",
+      "scope": "Air arrivals and passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Timor-Leste Customs Authority",
+      "url": "https://customs.gov.tl/wp-content/uploads/formidable/2/ENG-Quarantine-requirements-for-Timor-Leste.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tl-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC lists no entry certificate requirement under the International Health Regulations for Timor-Leste. Destination health recommendations are separate.",
+      "scope": "IHR certificates for Timor-Leste, as summarized by NaTHNaC.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/countries/timor-leste",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-tl-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "U.S. consular guidance advises keeping prescription medicines in their original packaging with the doctor’s prescription for travel to Timor-Leste.",
+      "scope": "Practical advice for passenger medicines, separate from statutory permissions.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/timor-leste.html",
+      "checked": "2026-11-28"
+    }
+  ],
+  "VC": [
+    {
+      "id": "s2-20261128-c63-vc-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK guidance says travelers arriving from a yellow fever transmission-risk country must present proof of vaccination.",
+      "scope": "St Vincent and the Grenadines entry health rules, conditional on travel origin.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-vc-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "UK guidance says food brought to St Vincent and the Grenadines requires an import licence due to foot-and-mouth disease controls. The destination trade guide separately describes phytosanitary paperwork and import permits for plants and vegetables.",
+      "scope": "Passenger food and plant import requirements, subject to product-specific rules.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-vc-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The national trade guide says imported animals must be accompanied by an export health certificate and lists an animal import permit administered by the Animal Health and Production Division.",
+      "scope": "Live-animal imports to St Vincent and the Grenadines.",
+      "type": "Official guidance",
+      "authority": "St Vincent and the Grenadines Ministry of Foreign Affairs, Trade Booklet",
+      "url": "https://foreign.gov.vc/foreign/images/PDFDocuments/Trade_Booklet_160522.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-vc-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Saint Vincent and the Grenadines Customs requires incoming travelers to declare things obtained outside the country that they carry or have in their baggage.",
+      "scope": "Arriving traveler goods and associated customs allowances.",
+      "type": "Official guidance",
+      "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
+      "url": "https://customs.gov.vc/bag-allowances",
+      "checked": "2026-11-28"
+    }
+  ],
+  "WS": [
+    {
+      "id": "s2-20261128-c63-ws-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK guidance says a yellow fever certificate is required if arriving from a listed transmission-risk country.",
+      "scope": "Samoa entry health rule conditional on origin.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-ws-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "UK guidance says visitors driving on a UK licence must obtain a Samoan temporary permit. Rental companies can help and the guidance says the permit can be used for up to 90 days per year.",
+      "scope": "UK driving licence holders in Samoa.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-ws-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Samoa’s tariff schedule provides duty and tax concessions for qualifying passenger personal effects, subject to the schedule’s conditions. Verify eligibility before carrying new or commercial quantities.",
+      "scope": "Passenger personal effects on arrival in Samoa.",
+      "type": "Official guidance",
+      "authority": "Samoa Ministry of Customs and Revenue",
+      "url": "https://www.revenue.gov.ws/wp-content/uploads/2020/10/Part-A-Concessions-applicable-to-Goods-Persons-Bodies.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GR": [
+    {
+      "id": "s2-20261128-c63-gr-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Greece’s customs administration publishes general passenger allowances for qualifying goods arriving from non-EU countries. Count eligible electronics purchases toward the relevant aggregate allowance, including €430 by air or sea.",
+      "scope": "Goods brought from outside the EU, national customs guidance.",
+      "type": "Official guidance",
+      "authority": "Greek Independent Authority for Public Revenue",
+      "url": "https://www.aade.gr/sites/default/files/2026-01/EGXEIRIDIO_Q-A_TELWNEIA.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c63-gr-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Include eligible clothing purchases in the general passenger allowance when entering Greece from outside the EU. Greek Customs distinguishes transport modes and younger travelers.",
+      "scope": "Noncommercial imports from non-EU countries, not personal clothing being temporarily brought and re-exported.",
+      "type": "Official guidance",
+      "authority": "Greek Independent Authority for Public Revenue",
+      "url": "https://www.aade.gr/sites/default/files/2026-01/EGXEIRIDIO_Q-A_TELWNEIA.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "PT": [
+    {
+      "id": "s2-20261128-c63-pt-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Portugal’s traveler guide lists an aggregate duty and tax allowance for eligible noncommercial purchases from outside the EU, including €430 on eligible sea or air travel. Include newly bought clothing in the relevant threshold.",
+      "scope": "Noncommercial purchased goods from third countries in passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Portugal Tax and Customs Authority",
+      "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "BB": [
+    {
+      "id": "s2-20261128-c64-bb-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Carry a yellow fever vaccination certificate if arriving from a listed transmission-risk country.",
+      "scope": "Barbados, qualifying travel history.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-bb-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare potentially prohibited, taxable or dutiable goods.",
+      "scope": "Barbados traveler baggage.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-bb-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "The Barbados Veterinary Services Unit has an application specifically for travelers importing meat or poultry products. Verify admissibility for your origin and item before packing.",
+      "scope": "Barbados passenger meat and poultry imports.",
+      "type": "Official guidance",
+      "authority": "Barbados Ministry of Agriculture and Rural Development, Veterinary Services",
+      "url": "https://agriculture.gov.bb/attachments/Passenger%20Application%20to%20import%20Meat%20%26%20Poultry%20products%20-Online_1.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "TT": [
+    {
+      "id": "s2-20261128-c64-tt-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare covered items such as household goods, gifts, alcohol, tobacco and commercial items to customs.",
+      "scope": "Trinidad and Tobago passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Trinidad and Tobago Customs and Excise Division",
+      "url": "https://www.customs.gov.tt/travelling",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-tt-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare food including meat, fruit and vegetables. Check plant quarantine and import conditions before packing.",
+      "scope": "Trinidad and Tobago traveler food imports.",
+      "type": "Official guidance",
+      "authority": "Trinidad and Tobago Customs and Excise Division",
+      "url": "https://www.customs.gov.tt/travelling",
+      "checked": "2026-11-28"
+    }
+  ],
+  "UZ": [
+    {
+      "id": "s2-20261128-c64-uz-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC guidance reports that Uzbekistan does not require yellow fever vaccination for entry.",
+      "scope": "Yellow fever only, based on U.S. traveler health guidance. Separate rules can apply in transit.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/uzbekistan",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-uz-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Uzbekistan’s tourism authority says passengers carrying more than the equivalent of 100 million sum in cash on arrival must state the full amount on their passenger customs declaration.",
+      "scope": "Passenger customs declarations for cash entering Uzbekistan, in current government traveler guidance.",
+      "type": "Official guidance",
+      "authority": "Uzbekistan Tourism Committee",
+      "url": "https://gov.uz/en/uzbektourism/news/view/240965",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-uz-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Uzbekistan’s government says seeds, seedlings, produce and other plant products may need phytosanitary papers, permits when applicable and border inspection. Prohibited products can be seized from baggage or hand luggage.",
+      "scope": "Uzbekistan passenger import and transit of plant quarantine products.",
+      "type": "Official guidance",
+      "authority": "Uzbekistan Plant Quarantine and Protection Agency",
+      "url": "https://gov.uz/oz/uzfoodsafety/news/view/218841",
+      "checked": "2026-11-28"
+    }
+  ],
+  "RW": [
+    {
+      "id": "s2-20261128-c64-rw-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Rwanda’s health authority ties yellow fever documentation to the places a traveler has come from and whether there is active transmission. Verify the requirement for your route and carry proof if applicable.",
+      "scope": "Residents and nonresidents entering Rwanda. Origin and transmission risk affect treatment.",
+      "type": "Official guidance",
+      "authority": "Rwanda Biomedical Centre",
+      "url": "https://rbc.gov.rw/wp/information-for-travellers/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-rw-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare merchandise in baggage, including goods intended for sale rather than personal use, to Rwanda Customs. Ordinary personal luggage and retail goods follow different treatment.",
+      "scope": "Passenger baggage arriving in Rwanda.",
+      "type": "Official guidance",
+      "authority": "Rwanda Revenue Authority",
+      "url": "https://www.rra.gov.rw/en/customs-services/travelers/tips-for-travelers",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-rw-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare plants and plant products brought into Rwanda in baggage, whether you arrive by air or by road. Confirm phytosanitary and permit requirements before travel.",
+      "scope": "Plant and plant-product baggage at Rwanda air and road borders.",
+      "type": "Official guidance",
+      "authority": "Rwanda Official Gazette, Plant Health Law article 10",
+      "url": "https://rwandatrade.rw/media/Plant-health-law-Official_Gazette_no_22_of_30.05.2016.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "UG": [
+    {
+      "id": "s2-20261128-c64-ug-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry prescribed medicines in their original packaging and keep the doctor’s prescription with the supply. Check whether Uganda requires advance approval for the specific medicine.",
+      "scope": "U.S. consular guidance for personal medicines in Uganda.",
+      "type": "Official guidance",
+      "authority": "U.S. Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-ug-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Follow Entebbe airport passenger baggage clearance. Declare goods requiring tax, permits or screening rather than treating them as ordinary personal effects.",
+      "scope": "Passenger clearance at Entebbe International Airport.",
+      "type": "Official guidance",
+      "authority": "Uganda Revenue Authority",
+      "url": "https://ura.go.ug/en/passenger-baggage-clearance-procedures-at-entebbe-international-airport/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-ug-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Covered imports of plants and plant material are subject to plant health checks and may require an import permit and a phytosanitary certificate. Confirm rules before packing seeds or plants.",
+      "scope": "Uganda plant health legislation. Exact exemptions for accompanied baggage may vary.",
+      "type": "Official guidance",
+      "authority": "Uganda Plant Protection and Health Act, official Trade Portal copy",
+      "url": "https://ugandatrades.go.ug/media/Plant%20protection%20and%20Health%20Act.compressed.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "SC": [
+    {
+      "id": "s2-20261128-c64-sc-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "UK guidance says Seychelles requires a yellow fever vaccination certificate when arriving from a country listed as a transmission risk. Border officers may also request evidence of travel insurance covering health costs.",
+      "scope": "Passenger entry guidance; route conditions apply.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/seychelles/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-sc-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Seychelles Customs lists controlled drugs under the Misuse of Drugs Act among prohibited imports. Confirm the classification of any prescription medicine with Seychelles authorities before taking it.",
+      "scope": "Customs Management (Prohibited and Restricted Goods) Regulations 2023, First Schedule.",
+      "type": "Official guidance",
+      "authority": "Seychelles Revenue Commission",
+      "url": "https://src.gov.sc/wp-content/uploads/2023/11/SI-87-Customs-Management-Prohibited-and-Restricted-Goods-Regulations-2023.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-sc-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Seychelles Revenue Commission directs arriving air travelers with dutiable or permit-controlled goods to the red channel. Goods above the personal allowance may incur tax.",
+      "scope": "Airport baggage clearance and passenger allowances.",
+      "type": "Official guidance",
+      "authority": "Seychelles Revenue Commission",
+      "url": "https://src.gov.sc/customs-and-excises/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-sc-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Seychelles’ biosecurity law requires prescribed declarations by arriving passengers or crew and allows authorized inspection of baggage and regulated items. Check before traveling with plants, seeds, animals or food.",
+      "scope": "Seychelles animal and plant biosecurity entry controls, section 55.",
+      "type": "Official guidance",
+      "authority": "Seychelles Ministry of Agriculture, Climate Change and Environment",
+      "url": "https://macce.gov.sc/wp-content/uploads/2024/03/Act-10-of-2014-Animal-And-Plant-Biosecurity-Act-2014.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "TN": [
+    {
+      "id": "s2-20261128-c64-tn-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC lists no certificate requirements under the International Health Regulations for Tunisia. Its traveler vaccination recommendations address separate health risks.",
+      "scope": "IHR certificate requirements for entry to Tunisia, as summarized by NaTHNaC.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/country/226/tunisia",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-tn-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Tunisia Customs says travelers should declare baggage contents. Ordinary personal effects qualify for duty-free admission, while goods of commercial nature or quantity require additional formalities and taxes.",
+      "scope": "Inbound Tunisian passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Tunisia Customs",
+      "url": "https://www.douane.gov.tn/avez-vous-quelque-chose-a-declarer/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c64-tn-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Tunisia Customs lists veterinary health documentation for accompanying pets and additional constraints on specified animals. Check the animal’s documentation and any import restriction before departure.",
+      "scope": "Passenger entry with pets. Separate plant and protected-species rules may apply.",
+      "type": "Official guidance",
+      "authority": "Tunisia Customs",
+      "url": "https://www.douane.gov.tn/animaux-de-compagnie/",
+      "checked": "2026-11-28"
+    }
+  ],
+  "AM": [
+    {
+      "id": "s2-20261128-c65-am-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Armenia’s national services gateway lists animal health paperwork for arriving pets, including a veterinary health certificate and vaccination evidence.",
+      "scope": "Pets brought to Armenia; national portal guidance accompanying personal relocation.",
+      "type": "Official guidance",
+      "authority": "Armenia National Services Gateway",
+      "url": "https://english.hartak.am/services/d113faf2-4480-4ca4-8e24-07a18e046125/offline/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-am-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited, subject to duty or taxable.",
+      "scope": "Armenia passenger baggage, inbound and outbound.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-am-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The UK national travel-health service lists no certificate requirements under the International Health Regulations for Armenia.",
+      "scope": "Armenia, International Health Regulations certificate requirements.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/country/12/armenia",
+      "checked": "2026-11-28"
+    }
+  ],
+  "BH": [
+    {
+      "id": "s2-20261128-c65-bh-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check plant quarantine approval before bringing plants or plant products. Bahrain’s government service portal has a traveler permit procedure for these goods.",
+      "scope": "Bahrain ports, plants and plant products in passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Bahrain National Portal",
+      "url": "https://www.bahrain.bh/wps/portal/en/BNP/ServicesCatalogue/GSX-UI-PServiceDetails?psID=1573",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-bh-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Obtain yellow fever vaccination evidence if arriving from a listed transmission-risk country.",
+      "scope": "Bahrain, qualifying origin or travel history.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "BM": [
+    {
+      "id": "s2-20261128-c65-bm-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare plant material. Bermuda Customs says some produce and soil are prohibited and covered plant materials require a permit and plant health certificate.",
+      "scope": "Bermuda, imported plant materials.",
+      "type": "Official guidance",
+      "authority": "Government of Bermuda Customs",
+      "url": "https://www2.gov.bm/articles/customsready",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-bm-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Check Bermuda’s prohibited and permit-controlled goods lists and declare restricted or dutiable articles upon arrival.",
+      "scope": "Bermuda traveler baggage.",
+      "type": "Official guidance",
+      "authority": "Government of Bermuda Customs",
+      "url": "https://www2.gov.bm/articles/customsready",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-bm-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The UK national travel-health service lists no International Health Regulations certificate requirements for Bermuda.",
+      "scope": "Bermuda, International Health Regulations certificate requirements.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/country/28/bermuda",
+      "checked": "2026-11-28"
+    }
+  ],
+  "FJ": [
+    {
+      "id": "s2-20261128-c65-fj-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Fresh food can be seized under Fiji’s quarantine rules. UK guidance notes luggage screening at Nadi Airport and possible allowances under country-specific quarantine agreements.",
+      "scope": "Fiji border food imports, Nadi Airport screening.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-fj-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that might be prohibited, taxable or dutiable.",
+      "scope": "Fiji, passenger baggage.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-fj-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Carry yellow fever vaccination evidence if arriving from a country listed as a transmission risk.",
+      "scope": "Fiji, qualifying travel history.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-fj-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Carry proof that medicines were legally prescribed and supplied, such as a prescription, prescriber letter, or qualifying pharmacy label. Fiji’s guidance lists a one-month treatment limit for the separate controlled-drug exemption.",
+      "scope": "Fiji, passengers entering, leaving or transiting with a medicine for personal use or a person under their care.",
+      "type": "Official guidance",
+      "authority": "Fiji Medicines Regulatory Authority, section 8",
+      "url": "https://www.health.gov.fj/wp-content/uploads/2025/06/Guidelines-for-Import-of-Medicinal-Products-into-Fiji.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "FK": [
+    {
+      "id": "s2-20261128-c65-fk-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare animal or plant products covered by Falkland Islands traveler biosecurity rules. Clean used fishing equipment before travel to remove contamination.",
+      "scope": "Falkland Islands, traveler personal-use goods and used fishing equipment.",
+      "type": "Official guidance",
+      "authority": "Falkland Islands Department of Agriculture",
+      "url": "https://www.gov.fk/agriculture/biosecurity/travelling-to-the-falkland-islands/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-fk-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to tax or duty.",
+      "scope": "Falkland Islands passenger baggage.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/falkland-islands/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "ME": [
+    {
+      "id": "s2-20261128-c65-me-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "On arrival at Tivat Airport, passengers carrying declarable goods must take the red customs channel. The airport gives a separate green channel for passengers without declarable goods.",
+      "scope": "Tivat Airport arrivals.",
+      "type": "Official guidance",
+      "authority": "Airports of Montenegro, Tivat Airport",
+      "url": "https://montenegroairports.com/en/tivat-airport/airport-procedures/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-me-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Tivat Airport identifies restrictions on carrying protected plant or animal species and on importing animals other than qualifying pets.",
+      "scope": "Tivat Airport description of Montenegro border controls.",
+      "type": "Official guidance",
+      "authority": "Airports of Montenegro, Tivat Airport",
+      "url": "https://montenegroairports.com/en/tivat-airport/airport-procedures/",
+      "checked": "2026-11-28"
+    }
+  ],
+  "MS": [
+    {
+      "id": "s2-20261128-c65-ms-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The UK advisory says arrivals from countries with risk of yellow fever transmission need vaccination proof.",
+      "scope": "Route-dependent yellow fever entry proof for Montserrat.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/montserrat/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-ms-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare items that may be prohibited, taxable or dutiable. Check before buying marine and animal specimens, because some cannot be taken off Montserrat.",
+      "scope": "Passenger customs and exports of sensitive specimens.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/montserrat/entry-requirements",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-ms-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "The passenger customs declaration asks travelers to disclose whether they carry plants, fruit, cut flowers, soil, meat, live animals, honey or other covered products.",
+      "scope": "Passenger customs biosecurity disclosure.",
+      "type": "Official guidance",
+      "authority": "Government of Montserrat, Customs and Excise Act revised text",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/17.04-Customs-Control-and-Management-Act.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "MV": [
+    {
+      "id": "s2-20261128-c65-mv-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The High Commission lists alcohol, pork products and pornography among goods visitors cannot bring into the Maldives.",
+      "scope": "Tourist imports and passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Maldives High Commission in the UK",
+      "url": "https://www.maldiveshighcommission.uk/index.php/maldives/customs-information",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-mv-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC lists yellow fever vaccination proof for arrivals aged nine months or older from a risk country, including airport transit over 12 hours in such a country.",
+      "scope": "Itinerary-dependent yellow fever certificate.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Maldives",
+      "checked": "2026-11-28"
+    }
+  ],
+  "SN": [
+    {
+      "id": "s2-20261128-c65-sn-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Used personal effects that are noncommercial in nature and quantity qualify for relief from import duties under the traveler guide.",
+      "scope": "Personal effects carried by travelers entering Senegal.",
+      "type": "Official guidance",
+      "authority": "Senegal Customs via Senegal Commerce government portal",
+      "url": "https://senegalcommerce.sec.gouv.sn/Documents/DGD/Proc%C3%A9dure/A%20l%27entr%C3%A9e%20au%20S%C3%A9n%C3%A9gal.PDF",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GH": [
+    {
+      "id": "s2-20261128-c65-gh-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Ghana’s Plants and Fertilizer Act requires an import permit and phytosanitary certificate for regulated plants and plant material.",
+      "scope": "Ghana Act 803, section 2.",
+      "type": "Official guidance",
+      "authority": "Ghana Parliament, published in the Ghana Business Regulatory Reform Portal",
+      "url": "https://www.bcp.gov.gh/acc/registry/docs/PLANTS%20AND%20FERTILIZER%20ACT%2C%202010%20%28ACT%20803%29.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-gh-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Ghana Revenue Authority says passengers should declare imported baggage or goods and complete the unaccompanied baggage declaration if part of their luggage travels separately.",
+      "scope": "Ghana passenger customs obligations.",
+      "type": "Official guidance",
+      "authority": "Ghana Revenue Authority",
+      "url": "https://gra.gov.gh/customs/passengers-obligations-at-customs/",
+      "checked": "2026-11-28"
+    }
+  ],
+  "GS": [
+    {
+      "id": "s2-20261128-c65-gs-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The South Georgia visitor guide says operators are expected to plan for medical response and evacuation because medical facilities serving visitors are not available. Evidence of planning may be requested during the permit application.",
+      "scope": "Vessel and landing contingency planning under the government visitor guide.",
+      "type": "Official guidance",
+      "authority": "Government of South Georgia and the South Sandwich Islands",
+      "url": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-gs-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "The South Georgia visitor guide advises travelers on prescription medicines to carry an adequate supply when going ashore in case a return to the vessel is delayed.",
+      "scope": "Medication continuity planning for landings.",
+      "type": "Official guidance",
+      "authority": "Government of South Georgia and the South Sandwich Islands",
+      "url": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "LB": [
+    {
+      "id": "s2-20261128-c65-lb-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Lebanon applies plant quarantine controls to regulated plants and plant products. Confirm permission, phytosanitary documents and inspection requirements before carrying them.",
+      "scope": "Lebanon national framework under Law 778. Item scope can vary.",
+      "type": "Official guidance",
+      "authority": "Lebanon Ministry of Agriculture, Law 778",
+      "url": "https://regulations.agriculture.gov.lb/en/legislation/476",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-lb-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Noncommercial traveler effects and goods imported for commercial purposes are treated differently. Declare items that exceed applicable allowances or are controlled.",
+      "scope": "Lebanon passenger baggage and Customs Law classification.",
+      "type": "Official guidance",
+      "authority": "Lebanese Customs, Customs Law",
+      "url": "https://www.customs.gov.lb/Files/Laws/law_en.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-lb-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC travel guidance lists no yellow fever vaccination requirement for Lebanon.",
+      "scope": "Yellow fever documentation only, per CDC.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/lebanon",
+      "checked": "2026-11-28"
+    }
+  ],
+  "LC": [
+    {
+      "id": "s2-20261128-c65-lc-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Obtain the relevant permit before importing covered planting material. Arrange inspection and supporting documents where the permit requires them.",
+      "scope": "Planting material under Saint Lucia’s plant protection permit process.",
+      "type": "Official guidance",
+      "authority": "Government of Saint Lucia",
+      "url": "https://www.govt.lc/services/import-permit-for-planting-material",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-lc-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Review the passenger allowances and declare items above the limits or subject to restrictions. Saint Lucia Customs provides separate guidance for souvenirs and gifts.",
+      "scope": "Arriving passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Saint Lucia Customs and Excise Department",
+      "url": "https://www.customs.gov.lc/travel-information/information-for-travellers",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-lc-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Carry a yellow fever vaccination certificate when coming from a country listed as a transmission risk, as reported in UK travel advice.",
+      "scope": "Route-dependent entry documentation for Saint Lucia.",
+      "type": "Official guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/entry-requirements",
+      "checked": "2026-11-28"
+    }
+  ],
+  "NG": [
+    {
+      "id": "s2-20261128-c65-ng-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Obtain the relevant documentation before importing regulated plants or plant products. Nigeria’s quarantine authority lists product-specific permit and certificate requirements.",
+      "scope": "Nigeria plant quarantine import requirements. Check passenger scope for the individual item.",
+      "type": "Official guidance",
+      "authority": "Nigeria Agricultural Quarantine Service",
+      "url": "https://naqs.gov.ng/import-requirements/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-ng-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Nigeria’s customs law provides an exemption from passenger declaration for personal effects within permitted value and quantity limits. Declare excess or otherwise controlled goods.",
+      "scope": "Passenger personal effects under section 71.",
+      "type": "Official guidance",
+      "authority": "Nigeria Customs Service, Customs Service Act 2023 section 71",
+      "url": "https://customs.gov.ng/wp-content/uploads/2023/08/NCS-ACT-2023-1.pdf",
+      "checked": "2026-11-28"
+    }
+  ],
+  "AE": [
+    {
+      "id": "s2-20261128-c65-ae-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "NaTHNaC lists a yellow fever vaccination certificate for travelers aged at least nine months arriving from yellow fever risk countries, including air transit longer than 12 hours in a risk country. CDC distinguishes direct travel from the United States.",
+      "scope": "UAE entry health rules conditioned on actual origin, transit and age.",
+      "type": "Official guidance",
+      "authority": "UK National Travel Health Network and Centre",
+      "url": "https://travelhealthpro.org.uk/country/233/united-arab-emirates?lang=en",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-ae-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "The UAE requires an import permit for cats and dogs covered by its companion-animal service. Animals are examined at the entry port before release.",
+      "scope": "UAE companion animals, cats and dogs.",
+      "type": "Official guidance",
+      "authority": "UAE Ministry of Climate Change and Environment",
+      "url": "https://www.moccae.gov.ae/Handlers/DownloadPDF.ashx?id=67445",
+      "checked": "2026-11-28"
+    }
+  ],
+  "VU": [
+    {
+      "id": "s2-20261128-c65-vu-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Vanuatu Customs publishes concessions on personal traveler baggage. Check allowances and declare goods that may be taxable, dutiable or prohibited.",
+      "scope": "Vanuatu arriving passenger baggage.",
+      "type": "Official guidance",
+      "authority": "Vanuatu Customs and Inland Revenue",
+      "url": "https://customsinlandrevenue.gov.vu/home/section/customs/travellers.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "s2-20261128-c65-vu-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "CDC lists no yellow fever vaccination requirement for entry to Vanuatu. Check separate health requirements for transit countries and keep current with temporary measures.",
+      "scope": "Vanuatu yellow fever entry requirement, as summarized by CDC.",
+      "type": "Official guidance",
+      "authority": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Vanuatu",
+      "checked": "2026-11-28"
     }
   ]
 };
