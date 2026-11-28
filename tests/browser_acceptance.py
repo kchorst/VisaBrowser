@@ -82,8 +82,9 @@ def fixture(browser, base):
     tools = page.get_by_role('navigation', name='Travel tools')
     expect(tools.get_by_role('link', name='Travel-Prep')).to_have_attribute(
         'href', 'https://kchorst.github.io/Travel-Prep/')
-    expect(tools.get_by_text('TravelAgent', exact=True)).to_be_visible()
-    expect(tools.get_by_role('link', name='TravelAgent')).to_have_count(0)
+    travel_agent = tools.get_by_role('link', name='TravelAgent')
+    expect(travel_agent).to_be_visible()
+    expect(travel_agent).to_have_attribute('href', 'https://github.com/kchorst/TravelAgent')
     page.clock.set_fixed_time(datetime.fromisoformat('2026-11-25T12:00:00+00:00'))
     page.reload()
     expect(page.locator('#visa-data-date')).to_have_text('Visa dataset · 2026-11-17')
