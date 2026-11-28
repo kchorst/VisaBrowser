@@ -9,3 +9,5 @@ Clarifies that Yemen cash declaration guidance differs across sources.
 Updates Uganda’s yellow fever entry notice to reflect the immigration authority’s October 2026 announcement.
 
 The visa eligibility dataset retains its existing generation date.
+
+The TravelAgent header link opens the [project on GitHub](https://github.com/kchorst/TravelAgent).
