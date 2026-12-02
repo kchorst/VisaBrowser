@@ -425,13 +425,18 @@ def real_country_journeys(browser, base):
     expect(page.get_by_role('heading', name='Sam')).to_be_visible()
     expect(page.get_by_role('heading', name='Pat')).to_be_visible()
 
-    # Browse visa-free destinations with an alphabetic filter.
+    # Verify the visa-free filter, then find Japan regardless of source freshness.
     page.goto(base + '#countries')
     page.get_by_role('dialog').get_by_role('button', name='Discard').click()
     page.get_by_label('Filter requirements').select_option('free')
     expect(page.locator('.country-section h2')).to_contain_text('Visa-Free')
+    page.get_by_label('Filter requirements').select_option('all')
     page.get_by_label('Search destinations').fill('Japan')
-    expect(page.locator('.country-section h2')).to_contain_text('(1)')
+    match = page.locator('.country-section').filter(
+        has=page.locator('h2').filter(has_text=re.compile(r'\(1\)$')))
+    expect(match).to_have_count(1)
+    match.get_by_role('button', name='Show countries').click()
+    expect(match.get_by_role('button', name=re.compile(r'^Japan(?:$| )'))).to_be_visible()
 
     # France -> Italy -> Croatia itinerary, in exactly the selected order.
     page.goto(base + '#multi')

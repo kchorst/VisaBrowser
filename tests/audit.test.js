@@ -51,10 +51,13 @@ test('Brazil traveler results expose authorizations, applicable stay limits, and
 });
 
 test('China and Brazil display reciprocal waiver deadlines and keep mainland tourism separate from transit', () => {
+  const duringWaiver = Date.parse('2026-12-01T12:00:00Z');
+  Date.now.mock.mockImplementationOnce(() => duringWaiver);
   const mainland = row(person('BR'), 'CN');
   assert.equal(mainland.stay, 'Up to 30 days');
   assert.match(mainland.condition, /December 31, 2026/);
   assert.doesNotMatch(mainland.condition, /transit/i);
+  Date.now.mock.mockImplementationOnce(() => duringWaiver);
   const toBrazil = row(person('CN'), 'BR');
   assert.match(toBrazil.stay, /30 days total in 12 months/);
   assert.match(toBrazil.condition, /December 31, 2026/);
