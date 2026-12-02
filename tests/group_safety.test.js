@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { readFileSync } from 'node:fs';
 import { classify, compare, rank, sourceDelayed } from '../site/rules.js';
-import { sample, alex, aline } from './fixtures.js';
+import { stamp, sample, alex, aline } from './fixtures.js';
 
 const single = (options, extra = {}) => ({ rows: [{ options, ...extra }], issues: 0, pending: options.includes('pending') ? 1 : 0 });
 
@@ -24,7 +24,8 @@ test('NO ISSUES categories reject every unresolved, conditional or foreign-docum
   assert.equal(classify({ rows: [], issues: 0, pending: 0 }), 'review');
 });
 
-test('Mixed groups always use the most restrictive requirement and include actual category counts', () => {
+test('Mixed groups always use the most restrictive requirement and include actual category counts', ({ mock }) => {
+  mock.timers.enable({ apis: ['Date'], now: Date.parse(stamp) });
   const results = rank([['A','A'], ['B','B'], ['C','C'], ['D','D'], ['E','E']],
     [alex, aline], sample);
   assert.deepEqual(results.map(section => [section.id, section.destinations.length]),
@@ -38,7 +39,11 @@ test('Mixed groups always use the most restrictive requirement and include actua
   assert.equal(conditionalFree.group, 'Visa-free with conditions');
   assert.equal(conditionalFree.rows[1].viaDocument, true);
   assert.equal(classify(conditionalFree), 'review');
-  assert.equal(sourceDelayed({ lastSuccess: '2000-01-01T00:00:00Z' }), true);
+  mock.timers.tick(14 * 86400000);
+  assert.equal(classify(compare([alex, aline], 'A', sample)), 'free');
+  mock.timers.tick(1);
+  assert.equal(classify(compare([alex, aline], 'A', sample)), 'review');
+  assert.equal(sourceDelayed({ lastSuccess: stamp }), true);
 });
 
 test('Mobile UX keeps one disclaimer on each report and never claims passport expiry was verified', () => {

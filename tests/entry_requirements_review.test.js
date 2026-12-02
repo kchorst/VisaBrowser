@@ -1,10 +1,14 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { test, mock } from 'node:test';
+import { beforeEach, test } from 'node:test';
 import { compare, classify, rank, statuses, noAdvanceVisa } from '../site/rules.js';
 
 const read = file => JSON.parse(readFileSync(new URL('../site/data/' + file, import.meta.url)));
 const catalog = read('index.json');
+// Give reviewed-rule tests fresh source metadata at a fixed point in the
+// policy timeline, independently of the bundled dataset's refresh history.
+const reviewTime = Date.parse('2026-11-19T12:00:00Z');
+beforeEach(({ mock }) => mock.timers.enable({ apis: ['Date'], now: reviewTime }));
 const person = (passport, documents = []) => ({ passport, documents, facts: {}, name: passport });
 const kenyaExemptions = {
   CM: 60, CV: 60, SC: 60, SN: 60, ST: 60,
@@ -13,8 +17,9 @@ const kenyaExemptions = {
 };
 const passports = ['US', 'KW', 'CA', 'BR', 'NI', 'TW', 'IE', 'BNO', 'HK', ...Object.keys(kenyaExemptions)];
 const data = Object.fromEntries(passports.map(passport => [passport, {
-  ...catalog.sources[passport],
   ...read('passports/' + passport + '.json'),
+  url: catalog.sources[passport].url,
+  lastSuccess: new Date(reviewTime).toISOString(),
   homeCountry: catalog.homeCountries.includes(passport) ? passport : undefined
 }]));
 const row = (p,d) => compare([person(p)], d, data).rows[0];
@@ -40,7 +45,7 @@ test('UK ETA uses reviewed nationalities, current fee, and a distinct additional
   assert.notEqual(ni.options[0], 'free');
 });
 
-test('US Mexico arrival paperwork and Korea 2026 K-ETA exemption do not mean a tourist visa', () => {
+test('US Mexico arrival paperwork and Korea 2026 K-ETA exemption do not mean a tourist visa', ({ mock }) => {
   const mx = compare([person('US')], 'MX', data);
   assert.deepEqual(mx.rows[0].options, ['free']);
   assert.equal(classify(mx), 'steps');
@@ -51,6 +56,10 @@ test('US Mexico arrival paperwork and Korea 2026 K-ETA exemption do not mean a t
   assert.equal(kr.pending, 0);
   assert.equal(classify(kr), 'steps');
   assert(kr.rows[0].flags.some(f => f.includes('e-Arrival')));
+  mock.timers.setTime(Date.parse('2027-01-01T00:00:00+09:00'));
+  const expired = compare([person('US')], 'KR', data);
+  assert.equal(classify(expired), 'review');
+  assert.match(expired.rows[0].reason, /exemption ended/);
 });
 
 test('Australia ETA is a subclass 601 visa, NZ NZeTA is not an Australian ETA visa', () => {
@@ -64,21 +73,18 @@ test('Australia ETA is a subclass 601 visa, NZ NZeTA is not an Australian ETA vi
   assert(nz.rows[0].flags.join(' ').includes('NZeTA'));
 });
 
-test('Kuwait-to-NZ waiver suspension blocks tourist NZeTA from 12 Nov 2026', () => {
-  const clock = mock.method(Date, 'now', () => Date.parse('2026-11-19T10:00:00+13:00'));
-  try {
-    const blocked = compare([person('KW')], 'NZ', data);
-    assert.equal(blocked.rows[0].options[0], 'advance');
-    assert.equal(classify(blocked), 'required');
-    assert.match(blocked.rows[0].condition, /suspended/i);
-    assert.equal(noAdvanceVisa(blocked), false);
-    const resident = person('KW',[{id:'au-pr', issuer:'AU', type:'permit', valid:true, qualifications:{NZ:true}}]);
-    assert.equal(compare([resident], 'NZ', data).rows[0].options[0], 'residentArrival');
-    const uncertain = person('KW',[{id:'au-pr', issuer:'AU', type:'permit', valid:true}]);
-    assert.equal(compare([uncertain], 'NZ', data).rows[0].options[0], 'pending');
-    clock.mock.mockImplementation(() => Date.parse('2027-02-12T00:01:00+13:00'));
-    assert.equal(compare([person('KW')], 'NZ', data).rows[0].options[0], 'pending');
-  } finally { clock.mock.restore(); }
+test('Kuwait-to-NZ waiver suspension blocks tourist NZeTA from 12 Nov 2026', ({ mock }) => {
+  const blocked = compare([person('KW')], 'NZ', data);
+  assert.equal(blocked.rows[0].options[0], 'advance');
+  assert.equal(classify(blocked), 'required');
+  assert.match(blocked.rows[0].condition, /suspended/i);
+  assert.equal(noAdvanceVisa(blocked), false);
+  const resident = person('KW',[{id:'au-pr', issuer:'AU', type:'permit', valid:true, qualifications:{NZ:true}}]);
+  assert.equal(compare([resident], 'NZ', data).rows[0].options[0], 'residentArrival');
+  const uncertain = person('KW',[{id:'au-pr', issuer:'AU', type:'permit', valid:true}]);
+  assert.equal(compare([uncertain], 'NZ', data).rows[0].options[0], 'pending');
+  mock.timers.setTime(Date.parse('2027-02-12T00:01:00+13:00'));
+  assert.equal(compare([person('KW')], 'NZ', data).rows[0].options[0], 'pending');
 });
 
 test('Free entries with steps are distinguished from unsupported/passport-specific uncertainty', () => {
