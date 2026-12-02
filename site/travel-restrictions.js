@@ -76,6 +76,17 @@ export const travelRestrictions = {
       "authority": "French Directorate General for Civil Aviation",
       "url": "https://www.ecologie.gouv.fr/politiques-publiques/articles-reglementes-interdits-avion-helicoptere",
       "checked": "2026-11-23"
+    },
+    {
+      "id": "stage-20261202-fr-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "For an eligible French tourist VAT refund, purchases at the same shop on the same day must total more than €100 including tax. Obtain the export sales form, then validate it and be ready to present the goods before checking baggage at your final EU exit, by the end of the third month after the purchase month. Use PABLO if departing from a participating French exit point.",
+      "scope": "France tourist VAT-refund procedure for eligible personal exports. Other EU exit countries use their own validation arrangements.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/la-detaxe-en-france-pour-les-touristes-pablo",
+      "checked": "2026-12-02"
     }
   ],
   "ES": [
@@ -155,6 +166,17 @@ export const travelRestrictions = {
       "authority": "Spain Ministry of the Interior",
       "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/entrada-requisitos-y-condiciones/",
       "checked": "2026-11-23"
+    },
+    {
+      "id": "stage-20261202-es-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "For the Spanish DIVA tourist VAT refund, ask the shop for the electronic refund document and take the goods out of the EU within three months of purchase. Have the document endorsed at your EU exit. Electronic DIVA validation applies to Spanish purchases when exit is through Spain.",
+      "scope": "Spanish traveller VAT refund for eligible residents outside the EU and residents of the Canary Islands, Ceuta and Melilla. Spanish digital procedure applies to covered exits.",
+      "type": "Sourced travel guidance",
+      "authority": "Spanish Tax Agency",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/viajeros-trabajadores-desplazados-fronterizos/devoluciones-iva-compras-viajeros/informacion-general-sobre-devolucion-iva-viajeros.html",
+      "checked": "2026-12-02"
     }
   ],
   "US": [
@@ -201,6 +223,17 @@ export const travelRestrictions = {
       "authority": "US Food and Drug Administration",
       "url": "https://www.fda.gov/industry/import-basics/personal-importation",
       "checked": "2026-11-22"
+    },
+    {
+      "id": "stage-20261202-us-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare meat and poultry at arrival. USDA restricts most specified livestock and poultry products from regions affected by designated animal diseases. Eligible meats from unaffected origins can require origin evidence, and eligible commercially cooked, sealed shelf-stable products have specific exceptions. Inspector clearance applies.",
+      "scope": "United States federal arrival inspection from another country. Admissibility is product- and origin-specific.",
+      "type": "Sourced travel guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://direct.aphis.usda.gov/traveling-with-ag-products/meats-poultry-seafood",
+      "checked": "2026-12-02"
     }
   ],
   "CN": [
@@ -337,6 +370,17 @@ export const travelRestrictions = {
       "authority": "ITA Airways",
       "url": "https://www.ita-airways.com/hr/en/book-and-prepare/travel-information/baggage/restricted-and-prohibited-items",
       "checked": "2026-11-22"
+    },
+    {
+      "id": "stage-20261202-it-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Eligible non-EU residents or domiciliaries claiming Italian VAT relief must have more than €70 including VAT per invoice and obtain customs confirmation of export by the end of the third month after invoicing. Italian exit points validate electronic tax-free invoices in OTELLO. Keep goods available for inspection and keep the invoice reference.",
+      "scope": "Italian tax-free sales for eligible personal or family goods. Different return-of-invoice procedure when the final EU exit is in another member state.",
+      "type": "Sourced travel guidance",
+      "authority": "Italian Customs and Monopolies Agency",
+      "url": "https://www.adm.gov.it/portale/documents/20182/909438/Carta%2Bdoganale%2Bdel%2Bviaggiatore_luglio%2B2025.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "TR": [
@@ -383,6 +427,28 @@ export const travelRestrictions = {
       "authority": "Türkiye Ministry of Foreign Affairs",
       "url": "https://www.mfa.gov.tr/turkiye_ye-ait-gumruk-bilgileri.en.mfa",
       "checked": "2026-11-22"
+    },
+    {
+      "id": "stage-20261202-tr-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "If bringing a foreign-registered private vehicle to Türkiye, check the temporary-import residence test. The Turkish Ministry of Trade describes ordinary overseas residence as at least 185 days actually spent abroad during the preceding year, plus residence abroad. Carry vehicle ownership evidence, valid Turkish coverage and any authority to use a vehicle registered to another person.",
+      "scope": "Türkiye temporary customs admission of accompanied foreign-registered private vehicles. For foreign visitors, authorized vehicle stay is linked to the permitted personal stay. Ownership, leasing and exceptional routes differ.",
+      "type": "Sourced travel guidance",
+      "authority": "Türkiye Ministry of Trade",
+      "url": "https://www.ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-beraberi-tasitlar",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tr-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Before taking a potentially protected cultural object out of Türkiye, ask the museum authority to classify it. The Ministry of Culture and Tourism states that an object the museum directorate certifies as outside the protected registration regime can be taken out upon presentation of the certificate. A shop receipt alone does not establish that status.",
+      "scope": "Türkiye national movable cultural-property export controls. This concerns the museum certification route for objects found outside the protected regime.",
+      "type": "Sourced travel guidance",
+      "authority": "Türkiye Ministry of Culture and Tourism",
+      "url": "https://destek.ktb.gov.tr/TR-134985/yurtdisina-kultur-varligi-cikarmak-istiyorum-ne-yapmaliyim.html",
+      "checked": "2026-12-02"
     }
   ],
   "MX": [
@@ -451,6 +517,28 @@ export const travelRestrictions = {
       "authority": "Aeromexico",
       "url": "https://beta.aeromexico.com/en-us/travel-information/baggage/forbidden-restricted-bagggage",
       "checked": "2026-11-22"
+    },
+    {
+      "id": "stage-20261202-mx-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Mexico’s customs portal lists a US$500 duty-free additional goods allowance for passengers entering by land, air or sea. Retain documents showing value. Alcohol, manufactured tobacco and automotive fuel cannot be counted under that allowance and have separate rules.",
+      "scope": "Mexico federal passenger customs allowance for goods outside ordinary luggage. The border-zone-to-interior allowance has separate timing conditions under Héroes Paisanos.",
+      "type": "Sourced travel guidance",
+      "authority": "Mexico National Customs Agency",
+      "url": "https://aduanafacil.anam.gob.mx/declaracion_aduanera/informacion/?html=1",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mx-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Dogs and cats qualifying for the U.S./Canada route still require SENASICA application and physical inspection at entry, even when SENASICA does not require a veterinary health or vaccination certificate. For many other origins, bring a qualifying veterinary health certificate issued no more than 15 days earlier and the vaccination record.",
+      "scope": "Mexico dog and cat entry procedures. Eligibility depends on provenance and itinerary. Covered other-origin rules include rabies and parasite-treatment conditions, with young-animal and other exceptions. Carriers can apply their own conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Mexican Ministry of Foreign Affairs / SENASICA",
+      "url": "https://embamex.sre.gob.mx/austria/images/Stories/CONSULAR/VISAS/2026_2_ANEXO_FAQ_mascotas_ENG.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "GB": [
@@ -508,6 +596,39 @@ export const travelRestrictions = {
       "authority": "UK Civil Aviation Authority",
       "url": "https://www.caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks/",
       "checked": "2026-11-23"
+    },
+    {
+      "id": "stage-20261202-gb-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Great Britain currently restricts most meat and all dairy from the EU and specified European partners, including pork, beef and lamb products and cheese. Poultry, fish and certain other animal products have separate allowances. Most meat and milk products from other origins are also barred, with limited special-food exceptions.",
+      "scope": "Personal food imports into England, Scotland and Wales. Separate Northern Ireland rules. Disease-related restrictions and product exceptions are origin-specific.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Department for Environment, Food & Rural Affairs",
+      "url": "https://www.gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-gb-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "An Irish resident whose nationality usually requires a UK ETA can use the residence exemption when entering from Ireland, Guernsey, Jersey or the Isle of Man. Travelers aged 16 or older need an accepted original, valid Irish-issued residence document. Travelers of visa-required nationalities must still apply for the appropriate visa.",
+      "scope": "UK ETA rules for qualifying residents of Ireland on specified Common Travel Area routes.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Home Office",
+      "url": "https://www.gov.uk/eta/when-not-need-eta",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-gb-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a vet’s approved tapeworm treatment for a dog 24 to 120 hours before arrival in Great Britain and have it entered in the pet travel document. The treatment requirement is waived for direct arrivals from Finland, Ireland, Northern Ireland, Malta or Norway.",
+      "scope": "Dogs entering England, Scotland or Wales, subject to the direct-route exemptions.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Department for Environment, Food & Rural Affairs",
+      "url": "https://www.gov.uk/bring-pet-to-great-britain/tapeworm-treatment-dogs",
+      "checked": "2026-12-02"
     }
   ],
   "JP": [
@@ -554,6 +675,50 @@ export const travelRestrictions = {
       "authority": "Japan Customs",
       "url": "https://www.customs.go.jp/english/summary/prohibit.htm",
       "checked": "2026-11-22"
+    },
+    {
+      "id": "stage-20261202-jp-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "For covered animal products, obtain an inspection certificate issued by the exporting government and take the products to Animal Quarantine at arrival. The certificate requirement can apply to personal food or souvenirs. Some products or origins are prohibited even with documentation.",
+      "scope": "Japan animal quarantine at airports and seaports. Applies to designated animal products, with exclusions for specified processing and other criteria.",
+      "type": "Sourced travel guidance",
+      "authority": "Japan Animal Quarantine Service, Ministry of Agriculture, Forestry and Fisheries",
+      "url": "https://www.maff.go.jp/aqs/english/product/import.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-jp-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "For eligible tax-free purchases made from 1 November 2026, pay the tax-inclusive price, then complete customs confirmation on departure within 90 days of purchase. Present the passport at the terminal and present the goods if selected for inspection. Goods consumed in Japan are ineligible for the refund.",
+      "scope": "Japan national consumption-tax refund procedure, limited to eligible purchases by qualifying visitors. Complete confirmation at the final airport or seaport departing Japan.",
+      "type": "Sourced travel guidance",
+      "authority": "Japan Customs",
+      "url": "https://www.customs.go.jp/kaigairyoko/taxrefund.htm",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-jp-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Notify the Animal Quarantine Service at the expected port of entry at least 40 days before arrival when bringing a dog or cat from a non-designated region. Coordinate the arrival inspection with the port.",
+      "scope": "Dogs and cats entering Japan from non-designated regions.",
+      "type": "Sourced travel guidance",
+      "authority": "Japan Animal Quarantine Service",
+      "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-jp-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Japan Customs grants travelers aged 20 and older a duty-free allowance of up to three 760 mL bottles of alcohol. Separate tobacco allowances apply, including a limit of 200 cigarettes when carrying only cigarettes.",
+      "scope": "Japan customs, alcohol and tobacco in personal baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Japan Customs",
+      "url": "https://www.customs.go.jp/english/c-answer_e/keitaibetsuso/7105_e.htm",
+      "checked": "2026-12-02"
     }
   ],
   "DE": [
@@ -644,6 +809,17 @@ export const travelRestrictions = {
       "authority": "German Federal Ministry of Justice and Consumer Protection",
       "url": "https://www.gesetze-im-internet.de/stgb/__86.html",
       "checked": "2026-11-22"
+    },
+    {
+      "id": "stage-20261202-de-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Eligible tourists claiming German VAT relief need purchases of at least €50.01 including tax per receipt. Have the seller complete the export certificate or retain the invoice or receipt, and have Customs confirm export before leaving EU customs territory. Take the goods to the third country within three months of purchase.",
+      "scope": "German tax-free tourist shopping. Applies to eligible purchasers domiciled outside the EU, with Northern Ireland excluded in the federal guidance. Services and ordinary private-vehicle supplies are outside the relief.",
+      "type": "Sourced travel guidance",
+      "authority": "German Federal Administrative Portal",
+      "url": "https://verwaltung.bund.de/leistungsverzeichnis/EN/leistung/99122021001000",
+      "checked": "2026-12-02"
     }
   ],
   "SA": [
@@ -736,6 +912,17 @@ export const travelRestrictions = {
       "authority": "Immigration, Refugees and Citizenship Canada",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/medical-police/medical-exams/requirements-temporary-residents.html",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "stage-20261202-ca-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare food, plants and animal products. As one example of the origin-specific conditions, eligible meat or poultry from the United States must accompany the traveller and have retail packaging or identifying marks plus proof of origin. Products from a farm or backyard flock without retail packaging are excluded.",
+      "scope": "Canadian federal personal food import requirements. Product, origin, destination province and animal-disease controls can change admissibility.",
+      "type": "Sourced travel guidance",
+      "authority": "Canadian Food Inspection Agency",
+      "url": "https://inspection.canada.ca/en/food-safety-consumers/bring-food-personal-use?wbdisable=false",
+      "checked": "2026-12-02"
     }
   ],
   "MY": [
@@ -797,6 +984,17 @@ export const travelRestrictions = {
       "authority": "Dutch Customs",
       "url": "https://www.douane.nl/en/themes/travel-and-holiday/restricted-prohibited-to-import-or-export/culture-goods-arts-antiques/",
       "checked": "2026-11-26"
+    },
+    {
+      "id": "stage-20261202-nl-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "For qualifying Dutch purchases of at least €50 including VAT, ask the retailer to register the invoice digitally when you buy. Since 1 January 2026 Dutch Customs validates these invoices digitally. Use the NL Customs VAT app or take your passport, travel documents and goods to the Customs desk. Leave the EU by the end of the third month after the purchase month.",
+      "scope": "Dutch traveller VAT refund, for eligible purchases in the Netherlands. A separate procedure applies if leaving through another EU country.",
+      "type": "Sourced travel guidance",
+      "authority": "Dutch Customs",
+      "url": "https://www.douane.nl/en/themes/travel-and-holiday/reclaiming-vat-on-export/",
+      "checked": "2026-12-02"
     }
   ],
   "HU": [
@@ -1066,6 +1264,28 @@ export const travelRestrictions = {
       "authority": "Vietnam Trade Information Portal, Decree 134/2016 article 6",
       "url": "https://www.vietnamtradeportal.gov.vn/index.php?id=941&r=site%2Fdisplay",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-vn-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "State Bank Circular 11/2014 Article 2 requires passport travellers entering or leaving Viet Nam to declare gold jewellery and crafted gold objects at a combined weight of 300 g or more. Gold bars and raw gold have separate prohibitions and customs custody rules for foreign arrivals.",
+      "scope": "Viet Nam border rules for gold, distinct from foreign currency declaration thresholds. Border-pass travellers and persons moving residence have separate treatment.",
+      "type": "Sourced travel guidance",
+      "authority": "State Bank of Viet Nam / Official Gazette",
+      "url": "https://moit.gov.vn/upload/2005517/20210623/_TT112014-NHNN.pdf#page=2",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-vn-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Vietnam Airlines allows each passenger at most two personal-use power banks, cabin only. Keep them accessible outside the overhead bin and do not use or recharge them aboard. Protect them against short circuits and confirm capacity restrictions directly with the carrier.",
+      "scope": "Vietnam Airlines operating-carrier policy. Does not establish a nationwide limit for all carriers.",
+      "type": "Sourced travel guidance",
+      "authority": "Vietnam Airlines",
+      "url": "https://www.vietnamairlines.com/be/en/travel-information/baggage/restricted-baggage/portable-electronic-devices",
+      "checked": "2026-12-02"
     }
   ],
   "ID": [
@@ -1134,6 +1354,39 @@ export const travelRestrictions = {
       "authority": "Indonesia Directorate General of Customs and Excise",
       "url": "https://beacukai.go.id/barang-penumpang",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-id-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Bali charges covered foreign tourists a provincial levy of Rp150,000. Pay electronically before or during the Bali visit and retain the electronic proof or official payment mark. The 2025 regional amendment states that the payment remains valid during Bali travel before the visitor leaves Indonesia.",
+      "scope": "Bali Province foreign-tourist levy, distinct from the Indonesian visa and national arrival declaration. Exemptions and payment proofs are province-specific.",
+      "type": "Sourced travel guidance",
+      "authority": "Bali Provincial Government",
+      "url": "https://jdih.baliprov.go.id/uploads/produk-hukum/peraturan/2025/perda/2025pd0051003.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-id-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Indonesian Customs lists a personal passenger-baggage duty exemption up to US$500 FOB, with duty and import taxes due on the excess when applicable. Restricted goods and excisable goods retain separate controls.",
+      "scope": "Indonesia general personal accompanied-baggage duty guidance. A single personal allowance covers eligible goods; nonpersonal and special passenger categories use separate rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Indonesia Directorate General of Customs and Excise",
+      "url": "https://www.beacukai.go.id/faq-barang-penumpang",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-id-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "For an imported phone or other covered device that requires registration with Customs, register before leaving the customs area to claim the applicable passenger duty allowance. After leaving, Customs allows late registration at a local office for up to 60 days after arrival, generally without the US$500 allowance. Temporary operator access for up to 90 days is a separate arrangement.",
+      "scope": "Indonesian Customs IMEI registration for covered passenger-carried phones, handheld computers and tablets. Different treatment applies to roaming, operator registration, specified quarantine cases and certain other exceptions.",
+      "type": "Sourced travel guidance",
+      "authority": "Indonesia Directorate General of Customs and Excise",
+      "url": "https://beacukai.go.id/faq-impor-registrasi-imei",
+      "checked": "2026-12-02"
     }
   ],
   "IN": [
@@ -1270,6 +1523,50 @@ export const travelRestrictions = {
       "authority": "South Korea Radio Waves Act Enforcement Decree, Article 77-7 and Schedule 6-2, item 1(j), and National Radio Research Agency drone inquiry, 4 August 2025",
       "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=170579543&gubun=",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-kr-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare meat and processed meat, eggs, dairy and other listed livestock products at arrival. Incheon's quarantine guidance says covered products must originate in an approved country, carry an exporting-country quarantine certificate and pass inspection. Seeds, seedlings and bulbs intended for cultivation have a separate phytosanitary certificate requirement.",
+      "scope": "South Korea, as implemented at Incheon international arrivals. Admissibility varies with origin and product.",
+      "type": "Sourced travel guidance",
+      "authority": "Incheon International Airport Corporation / Animal and Plant Quarantine Agency",
+      "url": "https://airinfo.airport.kr/ap_en/1443/subview.do",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-kr-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Korea Customs lists a general US$800 personal baggage allowance. Separate allowances apply to alcohol, tobacco, nicotine liquid and perfume. Declare goods above the allowance. Voluntary declaration may qualify for a reduction in the applicable customs duty.",
+      "scope": "South Korean national passenger customs. The allowance does not decide whether agricultural or restricted items can enter.",
+      "type": "Sourced travel guidance",
+      "authority": "Korea Customs Service",
+      "url": "https://customs.go.kr/english_temp/cm/cntnts/cntntsView.do?cntntsId=2743&mi=8069",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-kr-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "South Korea extended its temporary K-ETA exemption through 31 December 2027 Korea time for countries and regions that already qualify. Eligible travelers may still apply if they want the approved K-ETA exemption from the arrival card.",
+      "scope": "Existing temporary-exemption passport holders travelling to South Korea under K-ETA rules, through 31 December 2027 KST.",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of Korea Ministry of Justice",
+      "url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-kr-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "For an eligible departure VAT refund through the Korea Customs export-confirmation process, bring the passport, proof of sale and unopened, unused purchases. Follow the airport kiosk or customs inspection process and export the purchases within three months of purchase.",
+      "scope": "Non-Korean residents claiming a refund through the export-confirmation route described by Korea Customs.",
+      "type": "Sourced travel guidance",
+      "authority": "Korea Customs Service",
+      "url": "https://customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=5504&mi=10803",
+      "checked": "2026-12-02"
     }
   ],
   "PH": [
@@ -1395,6 +1692,39 @@ export const travelRestrictions = {
       "authority": "New Zealand Customs Service",
       "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/prohibited-and-restricted-items",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-nz-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Submit a Border Cash and Stored Value Instruments Report when carrying cash or covered stored-value instruments worth a combined NZ$10,000 or more or foreign equivalent. Contact Customs when crossing even if the report was completed online. Covered items can include specified valuables and redeemable instruments.",
+      "scope": "New Zealand Customs, entry and exit plus stated transit situations. Statutory exemptions and instrument definitions apply.",
+      "type": "Sourced travel guidance",
+      "authority": "New Zealand Customs Service",
+      "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/border-cash-report-and-stored-value-instruments-report",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-nz-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Immigration New Zealand continued the NZeTA route for eligible passport holders from China and the listed Pacific countries until further notice. Travelers need an eligible valid Australian visa, must have already passed Australian immigration, and must fly directly from Australia. An airside connection through Australia is insufficient.",
+      "scope": "Immigration New Zealand’s China and Pacific Islands Forum pathway for eligible Australian visa holders, updated October 2026.",
+      "type": "Sourced travel guidance",
+      "authority": "Immigration New Zealand",
+      "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/chinese-and-pacific-island-visitors-travelling-from-australia/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-nz-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Visa-waiver visitors must have at least NZ$1,000 per month, or NZ$400 per month with prepaid accommodation, and show paid onward travel to somewhere they may enter. A cruise itinerary or craft owner’s letter may be accepted for sea departures.",
+      "scope": "Visa Waiver Visitor Visa route. Immigration New Zealand may request evidence at check-in or on arrival.",
+      "type": "Sourced travel guidance",
+      "authority": "Immigration New Zealand",
+      "url": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+      "checked": "2026-12-02"
     }
   ],
   "LK": [
@@ -1654,6 +1984,28 @@ export const travelRestrictions = {
       "authority": "Brazil Federal Revenue Service",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/travellers-guide/arriving-in-brazill/exemptions-quotas-quantity-limits-and-duty-free",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-br-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Brazil’s current passenger guidance lists an accompanied-baggage exemption of US$1,000 by air or sea and US$500 by land, river or lake. The allowance is individual, nontransferable and usable once per 30-day interval. Above-cap goods that qualify as baggage normally require e-DBV and the declare channel.",
+      "scope": "Brazil federal personal baggage rules. Product-quantity caps and separately controlled goods can still require declaration or authorization.",
+      "type": "Sourced travel guidance",
+      "authority": "Brazil Federal Revenue Service",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/entrada-no-brasil/bagagem-quadro-sintetico",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-br-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Brazil's dog and cat guidance requires a government-issued or endorsed international veterinary certificate or qualifying reciprocal pet passport. Animals in the stated age band generally need rabies vaccination, with a 21-day wait after a first vaccination. An animal exam is required within ten days before issuance, and parasite treatment within 15 days before issuance.",
+      "scope": "Brazil dog and cat import rules. Specific evidence applies for qualifying young animals and rabies-free origins. Other species use separate rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Brazil Ministry of Agriculture and Livestock",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/transito-animal/arquivos-transito-internacional/PetImportHowtobringyourdogorcattoBrazilEnglish.pdf/@@download/file",
+      "checked": "2026-12-02"
     }
   ],
   "CO": [
@@ -2385,6 +2737,17 @@ export const travelRestrictions = {
       "authority": "Swiss Federal Office for Customs and Border Security",
       "url": "https://www.bazg.admin.ch/en/exporting-private-goods-switzerland",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-ch-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Swiss tourist VAT relief is for eligible customers domiciled outside Switzerland. The qualifying sale must total at least CHF 300 including VAT per transaction, and the buyer must export the goods within 90 days of handover. Ask the seller for the export paperwork and retain evidence of export.",
+      "scope": "Swiss Federal Tax Administration tourist export scheme. Citizenship is separate from domicile. Swiss import VAT refund procedures are a different scheme.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Tax Administration",
+      "url": "https://www.estv.admin.ch/en/tax-free-for-tourists",
+      "checked": "2026-12-02"
     }
   ],
   "ZA": [
@@ -2802,6 +3165,28 @@ export const travelRestrictions = {
       "authority": "Singapore Customs",
       "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/hand-carried-temporary-imported-goods/",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-sg-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Flights departing Singapore allow at most two power banks in cabin baggage per passenger. Protect each against short circuit. Units over 100 Wh and up to 160 Wh require airline approval, and units above 160 Wh are prohibited. Checked baggage and recharging the power bank on board are prohibited.",
+      "scope": "Singapore departing flights from 15 April 2026. The regulator advises against using a power bank to charge another device during the flight. Airlines can impose stricter carriage or use rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Civil Aviation Authority of Singapore",
+      "url": "https://www.caas.gov.sg/resources/safety-tips-for-air-travel/pack-for-your-flight/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-sg-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Singapore grants no duty-free or GST relief for tobacco. Personal liquor concessions depend on age, time overseas, origin and drink mix. Arrivals from Malaysia receive no liquor concession. More than 10 litres of liquor requires a customs permit.",
+      "scope": "Singapore passenger arrivals. Eligible liquor must be for personal use, and travelers must be at least 18 and have spent at least two days outside Singapore. Clearing Malaysian immigration counts as arrival from Malaysia.",
+      "type": "Sourced travel guidance",
+      "authority": "Singapore Customs",
+      "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/",
+      "checked": "2026-12-02"
     }
   ],
   "AD": [
@@ -2837,6 +3222,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/andorra/safety-and-security",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202c-ad-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Personal goods leaving Andorra can face duty-free caps on entry into France or Spain. Official tourism guidance gives separate allowances by product class and age, including tobacco, alcohol and other agricultural goods.",
+      "scope": "Traveler goods departing Andorra by land for France or Spain.",
+      "type": "Sourced travel guidance",
+      "authority": "Andorra Tourism",
+      "url": "https://visitandorra.com/en/visitor-information/shopping-in-andorra/",
+      "checked": "2026-12-02"
     }
   ],
   "AL": [
@@ -2894,6 +3290,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/albania/entry-requirements",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202c-al-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare art or cultural heritage objects to customs when taking them out of Albania. Customs says to present the official export permit and the object's passport where applicable.",
+      "scope": "Albanian outbound cultural-property controls.",
+      "type": "Sourced travel guidance",
+      "authority": "Albanian Customs",
+      "url": "https://dogana.gov.al/english/c/168/174/316/cultural-heritage-articles",
+      "checked": "2026-12-02"
     }
   ],
   "MC": [
@@ -2940,6 +3347,28 @@ export const travelRestrictions = {
       "authority": "U.S. Centers for Disease Control and Prevention",
       "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/monaco",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-mc-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Yachts calling at the listed Monaco ports or anchored in Monaco waters should complete Maritime and Airport Police formalities. The captain or representative submits vessel identification, crew and passenger lists, a maritime health declaration and passports for people aboard.",
+      "scope": "Maritime arrivals at YCM Marina, Port Hercule, Port de Fontvieille or Monaco territorial anchorages.",
+      "type": "Sourced travel guidance",
+      "authority": "Yacht Club de Monaco, publishing Monaco Maritime and Airport Police formalities",
+      "url": "https://www.ycm.org/en/marina-ycm/maritime-and-port-police-formalities/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mc-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Monaco restricts retailers from providing single-use plastic checkout bags. Its rules for other point-of-sale packaging bags distinguish certain compostable, bio-based products.",
+      "scope": "Monaco retail supply. This is a local retail rule.",
+      "type": "Sourced travel guidance",
+      "authority": "Journal de Monaco",
+      "url": "https://journaldemonaco.gouv.mc/fr/Journaux/2016/Journal-8277/Ordonnance-Souveraine-n-5.831-du-9-mai-2016-relative-aux-sacs-et-ustensiles-en-plastique",
+      "checked": "2026-12-02"
     }
   ],
   "MK": [
@@ -3010,6 +3439,50 @@ export const travelRestrictions = {
       "authority": "Serbian Customs Administration, Bringing Medicines In and Out",
       "url": "https://carina.rs/putnici/pitanja-i-odgovori/unos_lekova.html",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-rs-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Ask Serbian Customs whether your drone model is controlled before carrying it across the border. Customs distinguishes military-listed models from dual-use-listed models and says a dual-use listing alone requires an export permit but no import permit.",
+      "scope": "Serbia inbound and outbound customs. Separate aviation rules apply to flying.",
+      "type": "Sourced travel guidance",
+      "authority": "Serbia Customs Administration",
+      "url": "https://www.carina.rs/putnici/pitanja-i-odgovori/unos-iznos-dronova.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-rs-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Serbian Customs distinguishes a phone, laptop or tablet configured for personal use from a newly bought device intended to stay in Serbia. Ask customs about declaring a gift or other newly acquired equipment.",
+      "scope": "Serbian border, temporary personal baggage versus goods intended to remain.",
+      "type": "Sourced travel guidance",
+      "authority": "Serbia Customs Administration",
+      "url": "https://carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-rs-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Serbian Customs permits personal-use quantities of e-cigarettes, vapes and related products in passenger baggage. It says oral tobacco such as snus may not be imported. Its listed conventional tobacco allowance includes 50 cigarettes or the stated alternatives.",
+      "scope": "Serbian border, inward traveler baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Serbia Customs Administration",
+      "url": "https://carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-rs-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "A nonresident leaving Serbia with over EUR 10,000 in cash needs qualifying evidence, such as the certified declaration from entry for the amount previously brought in. Keep the declaration until departure.",
+      "scope": "Outbound Serbia, nonresident passengers with foreign cash.",
+      "type": "Sourced travel guidance",
+      "authority": "Serbia Customs Administration",
+      "url": "https://carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html",
+      "checked": "2026-12-02"
     }
   ],
   "SM": [
@@ -3069,6 +3542,28 @@ export const travelRestrictions = {
       "authority": "Kosovo Customs",
       "url": "https://dogana.rks-gov.net/Individs/Index?individId=1077",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-xk-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Check plant-health rules before packing plants, seeds, cut flowers or fresh produce. Kosovo’s Plant Protection Law gives some small personal-use quantities an exemption from specified provisions, but excludes potatoes from the fresh produce provision and leaves quantities to implementing rules.",
+      "scope": "Kosovo plant-material import or circulation; small personal-use exception only.",
+      "type": "Sourced travel guidance",
+      "authority": "Official Gazette of Kosovo",
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2863",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-xk-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Kosovo restricts marketed plastic carrier bags. The government instruction prohibits producing, importing and selling specified very thin handled bags and oxo-degradable bags, and sets a minimum retail price for another handled-bag thickness band.",
+      "scope": "Kosovo commercial production, import and sale rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Kosovo Office of the Prime Minister",
+      "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/08/02.ADMINISTRATIVE-INSTRUCTION-GRK-NO.-072023-ON-PACKAGING-AND-PACKAGING-WASTES..pdf",
+      "checked": "2026-12-02"
     }
   ],
   "AI": [
@@ -3115,6 +3610,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/anguilla/entry-requirements",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202b-ai-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Anguilla Customs lists 200 cigarettes or 50 cigars as a duty-free allowance for passengers aged 18 and over who qualify for the exemption.",
+      "scope": "Inbound accompanied baggage under Anguilla Customs allowances.",
+      "type": "Sourced travel guidance",
+      "authority": "Anguilla Customs Department",
+      "url": "https://customs.gov.ai/faqs/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ai-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Passengers leaving through Clayton J Lloyd International Airport or Blowing Point ferry terminal must pay departure tax.",
+      "scope": "Departures through the specified airport and ferry terminal.",
+      "type": "Government travel advice",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/anguilla/entry-requirements",
+      "checked": "2026-12-02"
     }
   ],
   "CW": [
@@ -3231,6 +3748,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/haiti/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-ht-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Haitian Customs describes a temporary duty-free regime for travelers' own goods. Their use and re-export can be subject to conditions set by the finance ministry, including a guarantee.",
+      "scope": "Haiti; traveler goods temporarily admitted duty-free for personal use",
+      "type": "Sourced travel guidance",
+      "authority": "Haiti General Administration of Customs",
+      "url": "https://www.douane.gouv.ht/effets-personnels/",
+      "checked": "2026-12-02"
     }
   ],
   "PM": [
@@ -3255,6 +3783,39 @@ export const travelRestrictions = {
       "authority": "Saint-Pierre-et-Miquelon DTAM, domestic carnivore health certificate, parts IV–VI",
       "url": "https://www.saint-pierre-et-miquelon.developpement-durable.gouv.fr/IMG/pdf/spm_importcarndom.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-pm-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For a visiting pleasure vessel, notify Customs before arrival and present at the customs quay of Saint-Pierre or Miquelon. Declare goods of commercial value on the manifest and report to the harbor authority and border police.",
+      "scope": "Saint Pierre and Miquelon, leisure craft arriving from abroad.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Pierre and Miquelon Customs",
+      "url": "https://www.douane975.fr/navigation-maritime/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pm-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Territorial Customs lists separate noncommercial baggage allowances for tobacco and alcohol for passengers over 17. Examples include 400 cigarettes as one tobacco option, up to four liters of table wine and a separate allowance based on alcohol strength.",
+      "scope": "Saint Pierre and Miquelon inward customs, passenger baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Pierre and Miquelon Customs",
+      "url": "https://www.douane975.fr/dedouanement/franchises/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pm-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Territorial Customs instructs local residents departing abroad by private pleasure craft to notify Customs and file an outgoing manifest with the office for their departure port.",
+      "scope": "Saint Pierre and Miquelon, outbound private leisure craft used by local residents.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Pierre and Miquelon Customs",
+      "url": "https://www.douane975.fr/navigation-maritime/",
+      "checked": "2026-12-02"
     }
   ],
   "SX": [
@@ -3360,6 +3921,50 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-cd-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a covered specimen of wild flora or fauna, obtain a permit from the CITES management authority. The nature conservation law specifies a prior export permit for wild protected specimens and other wild species covered by the provision.",
+      "scope": "DR Congo wildlife specimens and derivatives; national nature conservation law 14/003",
+      "type": "Sourced travel guidance",
+      "authority": "DR Congo Official Gazette, law 14/003",
+      "url": "https://www.droitcongolais.info/files/72.02.14-Loi-du-11-fevrier-2014_Conservation-de-la-nature.pdf#page=31",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-cd-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Check Democratic Republic of the Congo Customs before carrying foreign banknotes equivalent to USD 10,000 or more. Customs describes a restriction with an exception in localities lacking banking services and says an affected traveler must declare the funds and show their origin and destination.",
+      "scope": "DR Congo; DGDA customs guidance for large foreign banknote amounts",
+      "type": "Sourced travel guidance",
+      "authority": "DR Congo Directorate-General of Customs and Excise",
+      "url": "https://douane.gouv.cd/particulier/vous-voyagez/argent-titre-ou-valeurs/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-cd-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "DR Congo’s 2017 decree restricts import and use of specified plastic bags, films and packaging for sale of food, water and drinks. Confirm whether particular personal items fall within these categories.",
+      "scope": "DR Congo decree 17/018; scoped to specified packaging, not all items in luggage",
+      "type": "Sourced travel guidance",
+      "authority": "DR Congo Official Gazette, decree 17/018",
+      "url": "https://www.droitcongolais.info/files/963.12.17-Decret-du-30-decembre-2017_interdiction-des-sachets.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-cd-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If Customs determines that goods in departing luggage are liable to export duties or taxes, it uses a simplified declaration and assesses the charges. Ask the officer before export if the item is restricted or dutiable.",
+      "scope": "DR Congo traveler baggage procedures for dutiable goods",
+      "type": "Sourced travel guidance",
+      "authority": "DR Congo Directorate-General of Customs and Excise",
+      "url": "https://douane.gouv.cd/particulier/vous-voyagez/informations-generales-voyages/",
+      "checked": "2026-12-02"
     }
   ],
   "CG": [
@@ -3384,6 +3989,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Vaccine requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-cg-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask the water and forests administration before taking wildlife specimens or trophies across the border. Wild animals and their unworked or worked trophies require a certificate of origin and export authorization.",
+      "scope": "Republic of the Congo (Brazzaville), wildlife law article 30",
+      "type": "Sourced travel guidance",
+      "authority": "République du Congo Journal Officiel, law 37-2008 via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/con86726.pdf#page=4",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-cg-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "The civil aviation facilitation rules list a personal-information form and boarding pass for departing air passengers, alongside applicable travel documents. Check the airline’s and airport’s current process before departure.",
+      "scope": "Republic of the Congo international air departures; 2024 facilitation rules section 9-1",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of the Congo Secretariat-General of Government",
+      "url": "https://www.sgg.cg/JO/2024/congo-jo-2024-24.pdf#page=24",
+      "checked": "2026-12-02"
     }
   ],
   "GQ": [
@@ -3397,6 +4024,28 @@ export const travelRestrictions = {
       "authority": "US Department of State, Vaccinations",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.gnq.html",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-gq-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "The Equatorial Guinean Embassy’s UK visa instructions request a return ticket booking or other proof of onward departure with the visa application. Check the online visa instructions if using the eVisa channel.",
+      "scope": "Equatorial Guinea visa application through UK Embassy; no claim about all visa-free travelers or presentation on arrival",
+      "type": "Sourced travel guidance",
+      "authority": "Embassy of Equatorial Guinea in the United Kingdom",
+      "url": "https://embassyofequatorialguinea.guineainfomarket.com/visa-application/?lang=es",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gq-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When crossing an external CEMAC border, declare cash above the equivalent of five million CFA francs and check the rules for negotiable instruments and other valuables. Ask Equatorial Guinea Customs about any additional declaration or limit for your route.",
+      "scope": "Equatorial Guinea as a CEMAC member; regional external-border declaration rule",
+      "type": "Sourced travel guidance",
+      "authority": "CEMAC regulation 02/18, hosted by the Republic of the Congo Secretariat-General of Government",
+      "url": "https://www.sgg.cg/txts-droit-reg/CEMAC-UMAC-Reglement-2018-02-reglementation-des-changes.pdf#page=22",
+      "checked": "2026-12-02"
     }
   ],
   "MG": [
@@ -3421,6 +4070,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Vaccine requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202d-mg-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Madagascar's traveler customs guide directs travelers to declare precious metals and jewelry if the quantity exceeds 250 g. Keep purchase receipts and check whether the item also needs an export authorization.",
+      "scope": "Madagascar traveler customs clearance, including departure.",
+      "type": "Sourced travel guidance",
+      "authority": "Madagascar Customs",
+      "url": "https://www.douanes.gov.mg/srcs/uploads/2024/07/Guide-de-passage-en-douane-23-07-2024.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-mg-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Madagascar Customs lists a duty-free allowance of 200 cigarettes for travelers above 18, and a total tobacco-weight ceiling of 250 g when more than one tobacco type is carried.",
+      "scope": "Madagascar personal noncommercial inbound tobacco. This row does not cover vaping devices.",
+      "type": "Sourced travel guidance",
+      "authority": "Madagascar Customs",
+      "url": "https://www.douanes.gov.mg/srcs/uploads/2024/07/Guide-de-passage-en-douane.pdf#page=1",
+      "checked": "2026-12-02"
     }
   ],
   "MR": [
@@ -3515,6 +4186,17 @@ export const travelRestrictions = {
       "authority": "Australian Border Force, Customs Notice 2026/03, p. 1",
       "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-03.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-au-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare food, animal and plant products including wooden articles, plus footwear, clothing and equipment used in rural areas or near animals. Alternatively, use designated arrival bins to dispose of risk goods where available. Declared goods may be inspected, treated, exported or destroyed.",
+      "scope": "Australian federal arrival declaration and inspection for international passengers at aircraft and cruise terminals.",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Department of Agriculture, Fisheries and Forestry",
+      "url": "https://www.agriculture.gov.au/travelling/to-australia",
+      "checked": "2026-12-02"
     }
   ],
   "AF": [
@@ -3631,6 +4313,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/iraq/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202d-iq-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Article 18 of Iraq's Foreigners' Residence Law requires a foreign traveler to complete and sign an arrival notification and present it to the residence officer at the port of arrival.",
+      "scope": "Iraq's federal law. The UK advisory separately tells British visitors to have an onward or return ticket for federal entry.",
+      "type": "Sourced travel guidance",
+      "authority": "Iraq Ministry of Justice, Official Gazette",
+      "url": "https://www.moj.gov.iq/upload/pdf/dd.pdf#page=13",
+      "checked": "2026-12-02"
     }
   ],
   "IR": [
@@ -3769,6 +4462,28 @@ export const travelRestrictions = {
       "authority": "UK FCDO, Entry requirements",
       "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-kz-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Kazakhstan is phasing in QazETA for covered visa-free travelers. The government says it is recommended during the 1 November 2026 to 30 June 2027 transition and becomes mandatory on 1 July 2027 for covered travelers unless exempt. The airport and land-border rollout dates differ. When applicable, use the official app at least 72 hours before entry, with the passport you will carry.",
+      "scope": "Kazakhstan visa-free entries covered by Resolution No. 890. Rollout commenced at specified points on 1 November 2026.",
+      "type": "Sourced travel guidance",
+      "authority": "Kazakhstan Ministry of Foreign Affairs, Embassy in Ukraine",
+      "url": "https://www.gov.kz/org/mfa-kiev/press/article/details/256686?lang=en",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-kz-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Kazakhstan prohibits taking out cash in foreign currency or foreign-currency instruments exceeding the USD 10,000 equivalent. Its guidance also lists export restrictions on certain refined gold bars. The national ban is separate from the Eurasian Economic Union’s customs declaration procedure.",
+      "scope": "Departure from Kazakhstan, including where EAEU customs declaration rules also apply.",
+      "type": "Sourced travel guidance",
+      "authority": "Kazakhstan Government / state information portal",
+      "url": "https://www.gov.kz/situations/2/10?lang=en",
+      "checked": "2026-12-02"
     }
   ],
   "PK": [
@@ -3804,6 +4519,50 @@ export const travelRestrictions = {
       "authority": "Pakistan Polio Eradication Programme, international travel certificate guidance",
       "url": "https://www.poliofreepakistan.gov.pk/certificate/vaccination-certificate",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-pk-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Prior wildlife permits or certificates are required for covered imports, exports and re-exports. The rules use designated customs ports and call for a provincial no-objection certificate before applying for the export document.",
+      "scope": "Pakistan; cross-border trade in covered wildlife specimens",
+      "type": "Sourced travel guidance",
+      "authority": "Pakistan Trade Information Portal, Trade Control of Wild Fauna and Flora Rules",
+      "url": "https://www.tipp.gov.pk/site/display/98",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pk-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Export of an antiquity covered by the federal Antiquities Act requires a licence. Ask the heritage authority to classify a purchase before trying to export it.",
+      "scope": "Pakistan; export of antiquities regulated by section 26 of the federal Antiquities Act",
+      "type": "Sourced travel guidance",
+      "authority": "Pakistan National Heritage and Culture Division",
+      "url": "https://heritage.pakistan.gov.pk/SiteImage/Misc/files/annex-2doam.pdf#page=11",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pk-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The official trade portal lists a health certificate for pet imports following quarantine clearance. Confirm supporting documents and where clearance can be performed before departure.",
+      "scope": "Pakistan; pet imports subject to Animal Quarantine Department clearance",
+      "type": "Sourced travel guidance",
+      "authority": "Pakistan Trade Information Portal and Animal Quarantine Department",
+      "url": "https://tipp.gov.pk/ur-pk/search-measure/view/11",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pk-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Islamabad Capital Territory prohibits unauthorized import, distribution and use of polythene bags. Carry a reusable alternative there.",
+      "scope": "Islamabad Capital Territory only; local environmental rule",
+      "type": "Sourced travel guidance",
+      "authority": "Pakistan Environmental Protection Agency",
+      "url": "https://environment.gov.pk/Detail/YmU3MjRmZDgtN2MxMi00NjlhLWI1ODktZjZhMjQ1ZjgyZDk3",
+      "checked": "2026-12-02"
     }
   ],
   "BF": [
@@ -3935,6 +4694,50 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-er-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Obtain permission before importing an exotic tree or any part of one. Eritrean forest and wildlife legislation also requires a permit for wildlife species or products.",
+      "scope": "Eritrea border, exotic trees and wildlife; general food and garden-product treatment unverified",
+      "type": "Sourced travel guidance",
+      "authority": "Eritrea Forest and Wildlife Conservation and Development Proclamation via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/eri68045.pdf#page=11",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-er-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Obtain an export permit before taking wildlife, wildlife products or forest products out of Eritrea. Confirm whether the exact item also requires separate CITES paperwork.",
+      "scope": "Eritrea border, wildlife or forest products under conservation law",
+      "type": "Sourced travel guidance",
+      "authority": "Eritrea Forest and Wildlife Conservation and Development Proclamation via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/eri68045.pdf#page=11",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-er-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not export protected cultural heritage items without official review. Eritrea’s proclamation allows temporary export under ministry permit for scientific study, cultural exchange or exhibition.",
+      "scope": "Eritrea cultural heritage proclamation 177/2015 articles 6 and 30",
+      "type": "Sourced travel guidance",
+      "authority": "Eritrea proclamation via German Federal Government Cultural Property Protection",
+      "url": "https://www.kulturgutschutz-deutschland.de/SharedDocs/Downloads/DE/Staaten/Gesetze/Eritrea177aus2015.pdf?__blob=publicationFile&v=2#page=21",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-er-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Do not bring high- or low-density polyethylene plastic bags 0.1 mm thick or thinner. The 2004 amendment replaced the thickness in the original 2002 rule.",
+      "scope": "Eritrea national thin plastic bag regulation; Legal Notice 99/2004",
+      "type": "Sourced travel guidance",
+      "authority": "Eritrea Legal Notice via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/eri202836.pdf#page=3",
+      "checked": "2026-12-02"
     }
   ],
   "ML": [
@@ -4042,6 +4845,39 @@ export const travelRestrictions = {
       "authority": "Honduras SENASA, Pet Import Instructions",
       "url": "https://senasa.gob.hn/wp-content/uploads/2023/08/INSTRUCTIVO-PARA-TRAMITES-DE-IMPORTACION-DE-MASCOTAS.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-hn-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Protected cultural goods generally cannot be exported. The law distinguishes folk-culture objects and works by living authors, and provides a narrowly supervised exchange exception. Confirm classification before buying antiquities.",
+      "scope": "Honduras; cultural-property export under Decree 220-97",
+      "type": "Sourced travel guidance",
+      "authority": "Honduras Superior Court of Accounts, Cultural Heritage Protection Law",
+      "url": "https://tsc.gob.hn/web/leyes/Ley_Patrimonio_Cultural.pdf#page=4",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-hn-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Avianca allows at most two power banks in the cabin with the passenger and prohibits putting them in checked baggage.",
+      "scope": "Avianca-operated flights only; airline baggage requirement",
+      "type": "Sourced travel guidance",
+      "authority": "Avianca",
+      "url": "https://ayuda.avianca.com/hc/es/articles/13522878045467--Qu%C3%A9-art%C3%ADculos-debo-llevar-en-mi-equipaje-de-mano",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-hn-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The regional regulation includes processed tobacco up to 500 g and wine or other liquor up to 5 L in its adult traveler baggage list, for noncommercial goods. This finding concerns conventional tobacco and alcohol.",
+      "scope": "Honduras; regional customs rules for ordinary tobacco and alcohol in adult passenger baggage",
+      "type": "Sourced travel guidance",
+      "authority": "Honduras Secretariat of Economic Development, RECAUCA",
+      "url": "https://sde.gob.hn/wp-content/uploads/2017/08/Reglamento-del-Codigo-Aduanero-CA.pdf#page=181",
+      "checked": "2026-12-02"
     }
   ],
   "PY": [
@@ -4077,6 +4913,17 @@ export const travelRestrictions = {
       "authority": "Paraguay SENAVE, baggage control procedure PRO-DO-103",
       "url": "https://www.senave.gov.py/documentos/resoluciones/3b0248482a7852eea22d1a40fb5f5245.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-py-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Paraguay regulates single-use polyethylene shopping bags issued by retailers. Bring a reusable bag if shopping.",
+      "scope": "Paraguay; retail checkout bags, Law 5414/2015",
+      "type": "Sourced travel guidance",
+      "authority": "Paraguay Judiciary, Environmental Law Compendium",
+      "url": "https://www.pj.gov.py/ebook/libros_files/compendio-normativo-ambiental-2024.pdf#page=743",
+      "checked": "2026-12-02"
     }
   ],
   "SR": [
@@ -4147,6 +4994,39 @@ export const travelRestrictions = {
       "authority": "Uruguay Foreign Ministry, Entry of Food, Return Manual",
       "url": "https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/manual-para-retorno/manual-para-retorno/ingreso-alimentos",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-uy-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Uruguay prohibits the ordinary permanent export of listed cultural objects, including archaeological objects and classes of exceptionally rare pieces. Some works by living artists are excepted and temporary departure may be authorized separately.",
+      "scope": "Uruguay; permanent export of cultural objects listed in Article 15",
+      "type": "Sourced travel guidance",
+      "authority": "Uruguay Official Publications, Cultural Heritage Law 14,040",
+      "url": "https://www.impo.com.uy/bases/leyes/14040-1971/15",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-uy-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The national law restricts covered non-compostable, non-biodegradable plastic carry bags provided at shops or other delivery points. Use a reusable bag for purchases.",
+      "scope": "Uruguay; regulated bags supplied at sale or delivery points",
+      "type": "Sourced travel guidance",
+      "authority": "Uruguay Official Publications, Law 19,655",
+      "url": "https://www.impo.com.uy/bases/leyes/19655-2018",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-uy-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "The Vehicle Affairs Directorate says visiting drivers must settle outstanding traffic debts before leaving. Use the official Sucive service to check whether payment is due.",
+      "scope": "Uruguay; visiting drivers with foreign-registered vehicles",
+      "type": "Sourced travel guidance",
+      "authority": "Uruguay Congress of Intendants, Vehicle Affairs Directorate",
+      "url": "https://www.gub.uy/congreso-intendentes/comunicacion/noticias/documentacion-exigible-vehiculos-conductores-extranjeros",
+      "checked": "2026-12-02"
     }
   ],
   "VE": [
@@ -4239,6 +5119,39 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/tuvalu.html",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-tv-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "The Exchange Control Regulations require arriving travellers to declare whether they carry Tuvalu or foreign currency. Departure rules also require declarations covering currency, bullion and securities.",
+      "scope": "Tuvalu border; Exchange Control Regulations regulation 21",
+      "type": "Sourced travel guidance",
+      "authority": "Tuvalu Ministry of Finance",
+      "url": "https://finance.gov.tv/wp-content/uploads/2022/05/Exchange-Control-Regulations.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tv-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Use of devices such as mobile phones and radios may be prohibited by signs in Customs-controlled areas. Comply if a Customs officer directs you to stop using a listed device.",
+      "scope": "Tuvalu arrival and departure Customs zones; section 44 use restrictions, not an equipment import ban",
+      "type": "Sourced travel guidance",
+      "authority": "Tuvalu Ministry of Finance, Customs Revenue and Border Protection Act 2014",
+      "url": "https://finance.gov.tv/wp-content/uploads/2022/05/Customs-Revenueand-Border-Protection-Act-2014.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tv-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Depart through an appointed port or airport unless Customs authorizes otherwise. Make your accompanying baggage available for examination and follow officer directions.",
+      "scope": "Tuvalu international departures; sections 41 to 43",
+      "type": "Sourced travel guidance",
+      "authority": "Tuvalu Ministry of Finance, Customs Revenue and Border Protection Act 2014",
+      "url": "https://finance.gov.tv/wp-content/uploads/2022/05/Customs-Revenueand-Border-Protection-Act-2014.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "AQ": [
@@ -4298,6 +5211,28 @@ export const travelRestrictions = {
       "authority": "French State and Territory services in Wallis and Futuna, Customs formalities",
       "url": "https://www.wallis-et-futuna.gouv.fr/Demarches/Formalites-douanieres",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202b-wf-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Wallis and Futuna publishes its own short-stay visa and nationality exemptions. If a visa is required, apply through the French consular authority serving your residence, or through the local prefecture if resident in France.",
+      "scope": "Visitors to the French collectivity of Wallis and Futuna.",
+      "type": "Sourced travel guidance",
+      "authority": "Wallis and Futuna Superior Administration",
+      "url": "https://www.wallis-et-futuna.gouv.fr/Demarches/Entree-et-sejour-des-etrangers",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-wf-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Live-animal imports are subject to specific conditions and authorization. Consult SIVAP's live-animal procedure before booking travel with a pet.",
+      "scope": "Wallis and Futuna live-animal arrivals.",
+      "type": "Sourced travel guidance",
+      "authority": "Wallis and Futuna Veterinary, Food and Phytosanitary Inspection Service",
+      "url": "https://www.wallis-et-futuna.gouv.fr/Demarches/Formalites-SIVAP-Service-de-l-Inspection-Veterinaire-Alimentaire-et-Phytosanitaire/IMPORT",
+      "checked": "2026-12-02"
     }
   ],
   "KM": [
@@ -4333,6 +5268,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-km-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not export fully protected category 1 wildlife specimens or derivatives as souvenirs. Category 2 fauna and flora exports may require advance environment-ministry authorization.",
+      "scope": "Comoros environmental framework law articles 41 to 43, distinct from any CITES procedure.",
+      "type": "Sourced travel guidance",
+      "authority": "Comoros Ministry of Justice",
+      "url": "https://justice.gouv.km/texte/loi-n94-018-portant-loi-cadre-relative-a-lenvironnement/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-km-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Law 17-011/AU prohibits the import, manufacture and distribution of covered non-biodegradable plastic packaging and bags.",
+      "scope": "Comoros statutory national ban on covered non-biodegradable packaging.",
+      "type": "Sourced travel guidance",
+      "authority": "Comoros Ministry of Justice",
+      "url": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-17-011au-du-6-juin-2017-portant-interdiction-de-la-production-de-limportation-de-la-commercialisation-et-de-la-distribution-des-emballages-et-sachets-plastiques-non-biodegradables.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "LY": [
@@ -4392,6 +5349,17 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/somalia.html",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-so-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "At ports applying Somalia's federal customs regulation, declare cash or bearer negotiable instruments totaling USD 10,000 or more, or equivalent, to Customs on arrival or departure. The regulation excludes personal cheques and credit or debit cards.",
+      "scope": "Federal Somalia, Article 96. Somaliland's separate border procedures require independent verification.",
+      "type": "Sourced travel guidance",
+      "authority": "Somalia Ministry of Finance",
+      "url": "https://www.mof.gov.so/sites/default/files/Publications/General%20Customs%20Regulation%202024.pdf#page=51",
+      "checked": "2026-12-02"
     }
   ],
   "ST": [
@@ -4672,6 +5640,28 @@ export const travelRestrictions = {
       "authority": "Antigua and Barbuda Customs and Excise Division",
       "url": "https://customs.gov.ag/index.php/page/customs-departments",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-ag-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Declare a specimen of an endangered species kept among personal effects or baggage on arrival or departure. Have the applicable permit or certificate available for inspection.",
+      "scope": "Antigua and Barbuda Environmental Protection and Management Act 2019, personal effects and baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Antigua and Barbuda official laws portal",
+      "url": "https://laws.gov.ag/wp-content/uploads/2025/03/No.-10-of-2019-Environmental-Protection-and-Management-2019.pdf#page=60",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ag-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Imported drones are subject to customs control and supervision. Category 2 drones have additional release conditions. Contact Customs before bringing one in.",
+      "scope": "Antigua and Barbuda Civil Aviation (RPAS) Regulations 2026, Part X, including temporary baggage where treated as import.",
+      "type": "Sourced travel guidance",
+      "authority": "Antigua and Barbuda official laws portal",
+      "url": "https://laws.gov.ag/wp-content/uploads/2026/10/No.-76-of-2026-The-Civil-Aviation-Remotely-Piloted-Aircraft-Systems-RPAS-Regulations-2026.pdf#page=17",
+      "checked": "2026-12-02"
     }
   ],
   "AW": [
@@ -4707,6 +5697,28 @@ export const travelRestrictions = {
       "authority": "Aruba Customs Department",
       "url": "https://www.douane.aw/en/important-information-regarding-import-permit-of-certain-goods/",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202c-aw-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Aruba's economy department lists an import ban covering single-use plastic cups, cutlery, plates and straws, and Styrofoam. It dates full implementation to July 2020.",
+      "scope": "Imports into Aruba.",
+      "type": "Sourced travel guidance",
+      "authority": "Department of Economic Affairs, Commerce and Industry of Aruba",
+      "url": "https://www.deaci.aw/ban-on-all-single-use-plastic-effective-on-november-19-2019/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-aw-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Aruban sand may be exported only with a valid permit issued by the Government of Aruba.",
+      "scope": "Departure from Aruba with Aruban sand.",
+      "type": "Sourced travel guidance",
+      "authority": "Aruba Tourism Authority",
+      "url": "https://www.aruba.com/us/plan-your-visit/tips-for-visitors/taking-items-back-home",
+      "checked": "2026-12-02"
     }
   ],
   "BQ": [
@@ -4742,6 +5754,17 @@ export const travelRestrictions = {
       "authority": "Public Entity Bonaire, Veterinary Department",
       "url": "https://bonairegov.com/en/products-and-services/nature-and-environment/importing-meat-or-meat-products",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-bq-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The customs traveler exemption schedule sets separate personal-use alcohol and conventional tobacco allowances. Check the quantity schedule and declare excess.",
+      "scope": "Caribbean Netherlands customs schedule for Bonaire, Sint Eustatius and Saba.",
+      "type": "Sourced travel guidance",
+      "authority": "Caribbean Netherlands Tax and Customs Administration",
+      "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/traveller-exemption",
+      "checked": "2026-12-02"
     }
   ],
   "GF": [
@@ -4810,6 +5833,50 @@ export const travelRestrictions = {
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/en/fiche/cash-reporting-obligation",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202d-gf-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Trade in live or dead jaguars and pumas or their parts, including teeth, claws and skins, is prohibited under French wildlife rules. The animals or parts also cannot be exported from French Guiana.",
+      "scope": "Jaguar and puma specimens or parts in French Guiana.",
+      "type": "Sourced travel guidance",
+      "authority": "Office français de la biodiversité",
+      "url": "https://www.guyane.developpement-durable.gouv.fr/IMG/pdf/ofb_livretjaguar.pdf#page=31",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-gf-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "French Customs treats French Guiana as a separate fiscal territory for passenger allowances. When arriving in mainland France from French Guiana, purchases such as tobacco and alcohol are covered by quantity limits.",
+      "scope": "Passenger travel from French Guiana to mainland France with purchases.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/vous-rapportez-du-tabac-de-lalcool-ou-dautres-marchandises-achetees-hors-de-lunion",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-gf-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "French law restricts making specified single-use plastic products available, including listed disposable tableware. This affects products offered by local suppliers.",
+      "scope": "French Guiana under the French Environmental Code.",
+      "type": "Sourced travel guidance",
+      "authority": "Légifrance, French Environmental Code",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051561876/2026-06-23",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-gf-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "French Customs treats French Guiana as a separate fiscal territory. Purchases transported onward to mainland France may be subject to declaration and duty when they exceed the applicable value or quantity allowances.",
+      "scope": "Travel from French Guiana to mainland France with purchases.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/vous-rapportez-du-tabac-de-lalcool-ou-dautres-marchandises-achetees-hors-de-lunion",
+      "checked": "2026-12-02"
     }
   ],
   "GP": [
@@ -4867,6 +5934,50 @@ export const travelRestrictions = {
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/en/fiche/cash-reporting-obligation",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-gp-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Declare purchases or gifts above the applicable Guadeloupe allowances even if bought tax-paid in mainland France. French Customs applies a separate tax regime to Guadeloupe and distinguishes EU-origin travel from non-EU travel.",
+      "scope": "Guadeloupe arrivals. Origin determines customs and tax treatment.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs, travel to Guadeloupe and Martinique",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-aux-antilles",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gp-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "When taking covered cultural property outside the EU customs territory, check whether a French certificate or temporary authorization and an EU export licence apply. The thresholds differ. Obtain applicable paperwork from the Ministry of Culture before departure.",
+      "scope": "Guadeloupe outbound, cultural goods crossing the national or EU customs boundary. Guadeloupe is inside the EU customs territory.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/exporter-des-biens-culturels",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gp-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "French Customs lists passenger allowances such as 200 cigarettes or specified tobacco alternatives, plus 4 liters of still wine and 16 liters of beer with additional strength-based allowances. Travelers under 17 do not get alcohol or tobacco allowances.",
+      "scope": "Guadeloupe inbound passenger baggage. French Customs publishes origin-specific tables.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs, travel to Guadeloupe and Martinique",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-aux-antilles",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gp-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Before sending plants or plant products from Guadeloupe, including to mainland France, check whether an export phytosanitary certificate is needed. The Guadeloupe agriculture directorate states that the certificate generally accompanies plant consignments, subject to exceptions.",
+      "scope": "Guadeloupe outbound plant consignments, including shipments to mainland France.",
+      "type": "Sourced travel guidance",
+      "authority": "Guadeloupe Directorate for Food, Agriculture and Forestry",
+      "url": "https://daaf.guadeloupe.agriculture.gouv.fr/l-envoi-de-vegetaux-de-la-guadeloupe-vers-la-france-et-les-autres-pays-de-l-a1199.html",
+      "checked": "2026-12-02"
     }
   ],
   "MQ": [
@@ -4913,6 +6024,28 @@ export const travelRestrictions = {
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/en/demarche/you-are-traveling-medicines",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202d-mq-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "France's Environmental Code restricts making listed single-use plastic items available, including specified disposable tableware.",
+      "scope": "Martinique under the French Environmental Code.",
+      "type": "Sourced travel guidance",
+      "authority": "Légifrance, French Environmental Code",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051561876/2026-06-23",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-mq-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "French Customs treats Martinique as a separate fiscal territory. Purchases transported onward to mainland France may need to be declared if the applicable value or quantity allowances are exceeded.",
+      "scope": "Travel from Martinique to mainland France with purchases.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/demarche/vous-rapportez-du-tabac-de-lalcool-ou-dautres-marchandises-achetees-hors-de-lunion",
+      "checked": "2026-12-02"
     }
   ],
   "AO": [
@@ -4937,6 +6070,39 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-ao-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For dogs, cats and other pets, Angola’s tariff lists proof of rabies vaccination within the previous year or a sanitary examination. Passenger pets released before inspection must remain in quarantine until inspected if the owner undertakes to keep them there.",
+      "scope": "Angola border; restricted imports, annex item 1",
+      "type": "Sourced travel guidance",
+      "authority": "Angola Diário da República, presidential legislative decree 1/24",
+      "url": "https://files.lex.ao/presidente-da-republica/2024/decreto-legislativo-presidencial-n-o-1-24-de-03-de-janeiro/download/decreto-legislativo-presidencial-n-o-1-24-de-03-de-janeiro_presidente-da-republica_lex-ao.pdf#page=54",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ao-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "From 22 September 2026 Angola’s first phase prohibits importing and using designated single-use plastic items, including plastic carrier bags thinner than 50 microns, plastic straws, stirrers and cotton buds with plastic stems.",
+      "scope": "Angola national rules, first implementation phase",
+      "type": "Sourced travel guidance",
+      "authority": "Angola Ministry of Environment",
+      "url": "https://minamb.gov.ao/web/noticias/ministra-do-ambiente-avalia-implementacao-do-planepp-em-vigor-desde-setembro.",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ao-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For travelers aged 18 or older, Angola’s personal luggage rules list up to 1 L of spirits, 2 L of wine and a separate tobacco allowance. Confirm the exact tobacco combination and duties before packing more.",
+      "scope": "Angola baggage concessions for alcohol and tobacco; vaping rules are not addressed",
+      "type": "Sourced travel guidance",
+      "authority": "Angola Diário da República, presidential legislative decree 1/24",
+      "url": "https://files.lex.ao/presidente-da-republica/2024/decreto-legislativo-presidencial-n-o-1-24-de-03-de-janeiro/download/decreto-legislativo-presidencial-n-o-1-24-de-03-de-janeiro_presidente-da-republica_lex-ao.pdf#page=19",
+      "checked": "2026-12-02"
     }
   ],
   "BW": [
@@ -5143,6 +6309,17 @@ export const travelRestrictions = {
       "authority": "Global Affairs Canada",
       "url": "https://voyage.gc.ca/destinations/algerie",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202d-dz-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "The 2026 Algeria Customs guide requires foreign and Algerian travelers to declare outbound foreign currency above EUR 1,000 or equivalent. Nonresidents should retain their arrival declaration and consult Customs regarding acceptable bank-exchange proof and allowable amounts.",
+      "scope": "Algerian outbound currency rules as described in the 2026 traveler notice.",
+      "type": "Sourced travel guidance",
+      "authority": "Algerian Customs",
+      "url": "https://www.douane.gov.dz/IMG/pdf/01_depliant_se_monnaie_2026_fr_-2.pdf#page=2",
+      "checked": "2026-12-02"
     }
   ],
   "GA": [
@@ -5178,6 +6355,39 @@ export const travelRestrictions = {
       "authority": "Gabon Official Gazette, decree 0409/PR/MEF, article 6",
       "url": "https://journal-officiel.ga/21424-0409-pr-mef-/",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-ga-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Gabon Customs directs travelers crossing CEMAC’s external border to declare amounts over five million CFA francs in currency, negotiable instruments or valuables. Check separate currency controls before carrying a large amount.",
+      "scope": "Gabon, CEMAC external border; Customs declaration guidance",
+      "type": "Sourced travel guidance",
+      "authority": "Gabon Directorate-General of Customs and Indirect Taxes",
+      "url": "https://douanes.ga/particuliers/controle-des-changes",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ga-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Keep proof of ownership or purchase for valuable cameras, video equipment and phones if Gabon Customs asks about their status at entry.",
+      "scope": "Gabon traveler baggage; evidence of status for personal valuables, not an electronics ban",
+      "type": "Sourced travel guidance",
+      "authority": "Gabon Directorate-General of Customs and Indirect Taxes",
+      "url": "https://douanes.ga/media/news/155/individuals/medias/med/img/professionals/douanes/professionals/particuliers/guide-du-voyageur",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ga-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Ask veterinary services before packing prescription medicines for a pet entering Gabon. The veterinary medicine regulation requires special import authorization for veterinary medicines and products accompanying pets for which they were prescribed.",
+      "scope": "Gabon border, drugs for accompanying pets only; general pet entry requirements open",
+      "type": "Sourced travel guidance",
+      "authority": "Gabon Journal Officiel via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/gab234350.pdf#page=5",
+      "checked": "2026-12-02"
     }
   ],
   "GD": [
@@ -5213,6 +6423,17 @@ export const travelRestrictions = {
       "authority": "Grenada Customs and Excise Division",
       "url": "https://asycuda.customs.gov.gd/pdf/Grenada%20Customs%20ED%20Card.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-gd-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain permission before exporting aquarium fish. The Fisheries Regulations also set a written-permission rule for exporting more than 50 pounds of fish, subject to their separate provisions.",
+      "scope": "Grenada Fisheries Regulations regulations 26 and 26A.",
+      "type": "Sourced travel guidance",
+      "authority": "Grenada Parliament, laws portal",
+      "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap108-FISHERIES-ACT.pdf#page=30",
+      "checked": "2026-12-02"
     }
   ],
   "IL": [
@@ -5226,6 +6447,39 @@ export const travelRestrictions = {
       "authority": "Israel Nature and Parks Authority",
       "url": "https://en.parks.org.il/%D7%99%D7%91%D7%95%D7%90-%D7%95%D7%99%D7%A6%D7%95%D7%90-%D7%97%D7%99%D7%95%D7%AA-%D7%91%D7%A8-%D7%95%D7%A2%D7%A8%D7%9B%D7%99-%D7%98%D7%91%D7%A2-%D7%9E%D7%95%D7%92%D7%A0%D7%99%D7%9D/",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-il-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "The communications ministry provides a personal import approval route for regulated wireless communications equipment. Check your model for exemption or prior approval before carrying specialized wireless gear.",
+      "scope": "Israel; personal import of communications equipment subject to approval",
+      "type": "Sourced travel guidance",
+      "authority": "Israel Ministry of Communications",
+      "url": "https://www.gov.il/en/service/approval_of_wireless_equipment_imported",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-il-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Removing an antiquity from Israel generally requires written authorization. An antiquity of national value requires the minister's approval, and another antiquity requires written approval from the director.",
+      "scope": "Israel; export of antiquities under section 22 of the Antiquities Law",
+      "type": "Sourced travel guidance",
+      "authority": "Israel Antiquities Law, UNESCO World Heritage dossier",
+      "url": "https://whc.unesco.org/uploads/nominations/1471.pdf#page=254",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-il-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "EL AL's current battery table lists one power bank per passenger in the small-battery carry-on category and does not allow power banks in the 101–160 Wh category.",
+      "scope": "EL AL-operated flights only; carrier baggage policy",
+      "type": "Sourced travel guidance",
+      "authority": "EL AL",
+      "url": "https://www.elal.com/media/d3shhvoe/batteries-en.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "KI": [
@@ -5283,6 +6537,39 @@ export const travelRestrictions = {
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/kiribati",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202b-ki-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "The 2023 exemption order waives pre-travel and transit visas for listed citizenships. An ICAO-standard passport or travel document must remain valid for at least six months on departure. Exempt stays cannot exceed 90 days in any 12-month period.",
+      "scope": "Listed citizens visiting or transiting Kiribati.",
+      "type": "Sourced travel guidance",
+      "authority": "Kiribati Ministry of Foreign Affairs and Immigration",
+      "url": "https://www.mfa.gov.ki/wp-content/uploads/2023/09/VISA-EXEMPTION-ORDER-2023-1.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ki-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Have a confirmed return or onward flight ticket and evidence of sufficient funds for your stay.",
+      "scope": "General Kiribati entry requirements.",
+      "type": "Sourced travel guidance",
+      "authority": "Kiribati Immigration Division",
+      "url": "https://immigration.mfai.gov.ki/visas-entry/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ki-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Tax Division guidance lists traveler VAT and excise exemptions for 200 cigarettes or 250 g of tobacco products, with a combined weight cap of 250 g when mixed.",
+      "scope": "International passengers carrying conventional tobacco into Kiribati.",
+      "type": "Sourced travel guidance",
+      "authority": "Kiribati Tax Division",
+      "url": "https://tax.gov.ki/wp-content/uploads/2025/05/Exempt-0-rated-supplies_AUG-2024-1.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "KN": [
@@ -5296,6 +6583,61 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-kn-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Obtain a Plant Quarantine Unit import permit before bringing plant materials such as live plants, seeds and produce. Get the phytosanitary certificate where required and present the documents for inspection.",
+      "scope": "Saint Kitts and Nevis Plant Quarantine, particularly Saint Kitts procedures for plant material and produce.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Department of Agriculture",
+      "url": "https://www.sknis.gov.kn/2024/03/13/notice-of-st-kitts-agriculture-departments-plant-import-and-export-procedures/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-kn-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Declare drones to Customs and register them on importation.",
+      "scope": "Saint Kitts and Nevis federal border guidance for drones and similar devices.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Civil Aviation Division",
+      "url": "https://www.civilaviation.kn/2019/10/16/drones-2/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-kn-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Check for a communications licence before packing radio transmitting equipment, including walkie-talkies.",
+      "scope": "Saint Kitts and Nevis restricted imports under the Customs Act Fourth Schedule.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Customs and Excise",
+      "url": "https://www.skncustoms.com/Customs%20Act%20Revised%202020/SCHEDULES.pdf#page=14",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-kn-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "The Customs Act lists controlled narcotic drugs and psychotropic substances as restricted imports unless licensed by the Chief Medical Officer.",
+      "scope": "Saint Kitts and Nevis border rule for controlled substances listed in the Fourth Schedule.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Customs and Excise",
+      "url": "https://www.skncustoms.com/Customs%20Act%20Revised%202020/SCHEDULES.pdf#page=14",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-kn-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The Plastic Waste Reduction Act phases in prohibitions on importing listed single-use items, including foam food containers, single-use straws, plates, cups and cutlery.",
+      "scope": "Saint Kitts and Nevis statutory import restrictions on scheduled items, subject to approval for listed exceptions.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Customs and Excise",
+      "url": "https://www.skncustoms.com/pdfs/Act%203%20of%202025.pdf#page=4",
+      "checked": "2026-12-02"
     }
   ],
   "LS": [
@@ -5353,6 +6695,17 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/lesotho.html",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-ls-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain written consent before exporting a monument, relic or antique formally protected under Lesotho's Historical Monuments, Relics, Fauna and Flora Act. The application provisions call for an image and information about the intended destination and purpose.",
+      "scope": "Lesotho, Act 41 of 1967, sections 8–9 and 11. The requirements cover designated or separately notified objects.",
+      "type": "Sourced travel guidance",
+      "authority": "Lesotho legislation via FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/les41401.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "MH": [
@@ -5399,6 +6752,50 @@ export const travelRestrictions = {
       "authority": "Nauru Airlines",
       "url": "https://www.nauruair.com/travel-info/dangerous-goods",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-mh-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not bring a specimen or part of a listed endangered or threatened animal or plant into the Marshall Islands. Its Endangered Species Act also generally bars possession or export of covered species and parts listed domestically, subject to statutory exceptions.",
+      "scope": "Marshall Islands border; Endangered Species Act sections 306–309",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of the Marshall Islands Nitijela",
+      "url": "https://rminitijela.com/wp-content/uploads/2025/01/1975-0655_1.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mh-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare currency valued at USD 10,000 or more, or its equivalent, to an authorized officer when entering or leaving the Marshall Islands.",
+      "scope": "Marshall Islands border, Currency Declaration Act section 203",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of the Marshall Islands Nitijela",
+      "url": "https://rminitijela.com/wp-content/uploads/2025/01/2009-0029_3.pdf#page=5",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mh-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Contact the agriculture quarantine division before bringing a dog or cat. It publishes a specific import application, and the Animal and Plant Inspection Act subjects animals and accompanying baggage to inspection.",
+      "scope": "Marshall Islands border and island-to-island movement where applicable; dogs and cats application and statutory inspection",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of the Marshall Islands Division of Quarantine",
+      "url": "https://rmi-data.sprep.org/resource/187/download/file#page=1",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mh-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The Marshall Islands prohibits importation, manufacture, sale or distribution of specified polystyrene foam cups and plates, disposable plastic cups and plates, and plastic shopping bags.",
+      "scope": "Marshall Islands, 2016 single-use products act as amended",
+      "type": "Sourced travel guidance",
+      "authority": "Republic of the Marshall Islands Nitijela",
+      "url": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2016/2016-0017/2016-0017_2.pdf#page=3",
+      "checked": "2026-12-02"
     }
   ],
   "NR": [
@@ -5548,6 +6945,39 @@ export const travelRestrictions = {
       "authority": "Mongolia Legal Information System, Border Quarantine Law",
       "url": "https://legalinfo.mn/en/edtl/16959948545251",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-mn-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The passenger customs form lists endangered wild fauna and flora and their parts and derivatives as prohibited.",
+      "scope": "Mongolia; passenger customs at national border",
+      "type": "Sourced travel guidance",
+      "authority": "Mongolian General Customs Administration",
+      "url": "https://customs.gov.mn/wp-content/uploads/2024/03/%D0%AD%D1%80%D1%85-%D0%B7%D2%AF%D0%B9%D0%BD-%D0%BC%D1%8D%D0%B4%D1%8D%D1%8D%D0%BB%D0%BB%D0%B8%D0%B9%D0%BD-%D0%BD%D1%8D%D0%B3%D0%B4%D1%81%D1%8D%D0%BD-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-2.pdf#page=4",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mn-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Use the red channel and declare cash above MNT 15 million or its foreign-currency equivalent.",
+      "scope": "Mongolia; passenger cash declaration on entry and exit",
+      "type": "Sourced travel guidance",
+      "authority": "Mongolian General Customs Administration",
+      "url": "https://customs.gov.mn/wp-content/uploads/2024/03/%D0%AD%D1%80%D1%85-%D0%B7%D2%AF%D0%B9%D0%BD-%D0%BC%D1%8D%D0%B4%D1%8D%D1%8D%D0%BB%D0%BB%D0%B8%D0%B9%D0%BD-%D0%BD%D1%8D%D0%B3%D0%B4%D1%81%D1%8D%D0%BD-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-2.pdf#page=4",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mn-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Items of unique historical or cultural value cannot be exported. Customs also lists cultural property and archaeological or paleontological material among the goods requiring declaration.",
+      "scope": "Mongolia; passenger customs on departure",
+      "type": "Sourced travel guidance",
+      "authority": "Mongolian General Customs Administration",
+      "url": "https://customs.gov.mn/wp-content/uploads/2024/03/%D0%AD%D1%80%D1%85-%D0%B7%D2%AF%D0%B9%D0%BD-%D0%BC%D1%8D%D0%B4%D1%8D%D1%8D%D0%BB%D0%BB%D0%B8%D0%B9%D0%BD-%D0%BD%D1%8D%D0%B3%D0%B4%D1%81%D1%8D%D0%BD-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC-2.pdf#page=4",
+      "checked": "2026-12-02"
     }
   ],
   "MW": [
@@ -5813,6 +7243,61 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-pg-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "International arrivals must make truthful customs declarations and present their baggage if officers require an examination. Declare restricted goods even when they are for personal use.",
+      "scope": "Papua New Guinea international airport arrivals",
+      "type": "Sourced travel guidance",
+      "authority": "Papua New Guinea Customs Service",
+      "url": "https://www.customs.gov.pg/border/int_airports",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pg-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Obtain permission from the quarantine authority before importing a pet. For dogs shipped from Australia, official Australian export guidance confirms that an import permit and a health certificate are required.",
+      "scope": "Papua New Guinea animal imports; health certificate statement specifically for dogs shipped from Australia",
+      "type": "Sourced travel guidance",
+      "authority": "Papua New Guinea Customs Service",
+      "url": "https://www.customs.gov.pg/trade/prohibited_imports",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pg-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Customs lists high-density polyethylene (HDPE) plastic shopping bags as prohibited imports.",
+      "scope": "Papua New Guinea border; applies to the bags described by Customs",
+      "type": "Sourced travel guidance",
+      "authority": "Papua New Guinea Customs Service",
+      "url": "https://www.customs.gov.pg/trade/prohibited_imports",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pg-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Air Niugini lists power banks over 100 Wh as forbidden. Power banks at or below 100 Wh may be carried on the person in the cabin and may not be checked.",
+      "scope": "Air Niugini operated flights; carrier safety policy",
+      "type": "Sourced travel guidance",
+      "authority": "Air Niugini",
+      "url": "https://www.airniugini.com.pg/en-au/travel-information/baggage/dangerous-goods/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pg-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Unworked or alluvial gold may be exported only by a licensed dealer. Travelers should leave it behind unless the export is handled by an authorized dealer.",
+      "scope": "Papua New Guinea international departures",
+      "type": "Sourced travel guidance",
+      "authority": "Papua New Guinea Customs Service",
+      "url": "https://customs.gov.pg/border/departures",
+      "checked": "2026-12-02"
     }
   ],
   "SV": [
@@ -5883,6 +7368,50 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-sz-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Travelers entering Eswatini must make a customs declaration at a border post or other entry point.",
+      "scope": "Eswatini passenger customs declaration.",
+      "type": "Sourced travel guidance",
+      "authority": "Eswatini Revenue Service",
+      "url": "https://www.ers.org.sz/CustomExcise",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-sz-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain a ministerial permit before exporting flora protected under the Flora Protection Act.",
+      "scope": "Eswatini Flora Protection Act 2001, section 7, protected flora only.",
+      "type": "Sourced travel guidance",
+      "authority": "Eswatini statutes hosted by FAOLEX",
+      "url": "https://faolex.fao.org/docs/pdf/swa44978.pdf#page=4",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-sz-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The Eswatini Environment Authority identifies restrictions on importation and use of covered plastic bags under its licensing regulations.",
+      "scope": "Eswatini Control of Plastic Bags Regulations, 2021, with licensing implementation announced from August 2023.",
+      "type": "Sourced travel guidance",
+      "authority": "Eswatini Environment Authority",
+      "url": "https://eea.org.sz/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-sz-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Eswatini Revenue Service publishes personal traveler customs and excise allowances for conventional tobacco and alcohol. Check the table before packing and declare taxable or excess items.",
+      "scope": "Eswatini border duty-free allowances for bona fide travelers.",
+      "type": "Sourced travel guidance",
+      "authority": "Eswatini Revenue Service",
+      "url": "https://ers.org.sz/CustomExcise/GeneralRules",
+      "checked": "2026-12-02"
     }
   ],
   "ZM": [
@@ -6001,6 +7530,39 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/bahamas/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-bs-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Apply in advance for a permit for covered plants, plant products and other regulated articles. Present the permit and applicable phytosanitary certificate at entry.",
+      "scope": "The Bahamas agriculture and plant protection requirements.",
+      "type": "Sourced travel guidance",
+      "authority": "Bahamas Agricultural Health and Food Safety Authority",
+      "url": "https://bahfsabahamas.com/sectors/plants/faqs",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-bs-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Seek Civil Aviation Authority approval for drone importation before flying to The Bahamas with a drone, then follow Bahamas Customs clearance procedures.",
+      "scope": "The Bahamas, government film commission guidance on importing equipment, including drones.",
+      "type": "Sourced travel guidance",
+      "authority": "Bahamas Film and Television Commission",
+      "url": "https://bahamasfilm.com/faqs",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-bs-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The tourism ministry lists ordinary adult visitor allowances of 50 cigars, 200 cigarettes or one pound of tobacco and one quart of spirits. Beer is listed as dutiable.",
+      "scope": "The Bahamas published conventional excise allowances for adult visitors.",
+      "type": "Sourced travel guidance",
+      "authority": "The Bahamas Ministry of Tourism",
+      "url": "https://www.bahamas.com/plan-your-trip/island-faq/visa-immigration?level=2&sectionid=60521&toplevel=59196",
+      "checked": "2026-12-02"
     }
   ],
   "BZ": [
@@ -6126,6 +7688,28 @@ export const travelRestrictions = {
       "authority": "Dominica Customs",
       "url": "https://customs.gov.dm/trade/prohibited-and-restricted-items",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202d-dm-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Dominica Customs allows arriving passengers aged 18 and over to bring up to one litre of spirits or wine and one tobacco allowance, such as up to 200 cigarettes or 50 cigars, in personal baggage.",
+      "scope": "Inbound personal baggage to Dominica.",
+      "type": "Sourced travel guidance",
+      "authority": "Dominica Customs and Excise Division",
+      "url": "https://customs.gov.dm/customs-procedures/information-for-travellers",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-dm-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Exporting live or dead wildlife or its parts, including processed parts, requires a Form 5 permit issued by the forestry director.",
+      "scope": "Wildlife exports from Dominica under the Forestry and Wildlife Act.",
+      "type": "Sourced travel guidance",
+      "authority": "Dominica Government",
+      "url": "https://dominica.gov.dm/laws/2021/forestry_and_wildlife_amendment_act_2021_4_of_2021.pdf#page=2",
+      "checked": "2026-12-02"
     }
   ],
   "EC": [
@@ -6266,6 +7850,39 @@ export const travelRestrictions = {
       "authority": "Nepal Trade and Export Promotion Centre",
       "url": "https://www.jjcc.gov.np/pages/imports-transit-procedure",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-np-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The aviation publication lists wild animals and their skins and horns among items prohibited for departing passengers.",
+      "scope": "Nepal; outbound air-passenger customs",
+      "type": "Sourced travel guidance",
+      "authority": "Civil Aviation Authority of Nepal, Aeronautical Information Publication",
+      "url": "https://e-aip.caanepal.gov.np/_uploads/_pdf/41e27dcc2352870eeac952cbdf61f042.pdf#page=15",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-np-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash above US$5,000 with the Customs office when bringing it into or taking it out of Nepal.",
+      "scope": "Nepal; passenger air customs entry and departure",
+      "type": "Sourced travel guidance",
+      "authority": "Civil Aviation Authority of Nepal, Aeronautical Information Publication",
+      "url": "https://e-aip.caanepal.gov.np/_uploads/_pdf/41e27dcc2352870eeac952cbdf61f042.pdf#page=15",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-np-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "The Tourism Board warns against exporting protected cultural or religious objects over 100 years old. Ask the Department of Archaeology about certification before exporting an object that might be an antiquity.",
+      "scope": "Nepal; outbound visitor customs for cultural goods",
+      "type": "Sourced travel guidance",
+      "authority": "Nepal Tourism Board",
+      "url": "https://trade.ntb.gov.np/travel-essentials/custom-formalities",
+      "checked": "2026-12-02"
     }
   ],
   "PA": [
@@ -6279,6 +7896,50 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/panama/entry-requirements",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "stage-20261202-pa-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Panama publishes a wildlife import permit procedure with additional CITES origin or export documents depending on the appendix and country. Check requirements before carrying covered specimens, parts or derivatives.",
+      "scope": "Panama; procedure for import of CITES-covered species",
+      "type": "Sourced travel guidance",
+      "authority": "Panama Digital government service portal",
+      "url": "https://www.panamadigital.gob.pa/InformacionTramite/importacion-de-especies",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pa-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Covered disposable plastics and polystyrene cannot be brought into protected areas. Use a reusable bottle and avoid disposable foam containers and non-biodegradable bags when visiting a covered site.",
+      "scope": "Panama SINAP protected areas; effective January 1, 2026",
+      "type": "Sourced travel guidance",
+      "authority": "Panama Ministry of Environment",
+      "url": "https://miambiente.gob.pa/miambiente-prohibe-el-uso-de-plasticos-y-foam-en-las-areas-protegidas-del-pais-a-partir-de-enero-de-2026/?print=print",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pa-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Copa permits two clearly marked power banks up to 100 Wh each, in the cabin only. Keep them accessible at the seat or beneath it. Overhead or checked storage and recharging the power bank from aircraft power are prohibited.",
+      "scope": "Copa Airlines-operated flights only; carrier baggage rule",
+      "type": "Sourced travel guidance",
+      "authority": "Copa Airlines",
+      "url": "https://help.copaair.com/hc/en-us/articles/36313181600791-Portable-External-Batteries-Power-Banks",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pa-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Vaping and related products cannot be used in the smoke-free locations listed by the Ministry of Health, including enclosed public places. The Supreme Court struck down the separate 2022 law containing a blanket import ban.",
+      "scope": "Panama; use restrictions in smoke-free locations under Resolution 146",
+      "type": "Sourced travel guidance",
+      "authority": "Panama Ministry of Health, Resolution 146 of 2025",
+      "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2025/02/30218/GacetaNo_30218_20250213.pdf#page=12",
+      "checked": "2026-12-02"
     }
   ],
   "SB": [
@@ -6386,6 +8047,28 @@ export const travelRestrictions = {
       "authority": "U.S. Centers for Disease Control and Prevention",
       "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/british-virgin-islands",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202b-vg-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Travelers entering the British Virgin Islands by air or sea must submit the free digital ED Card within 72 hours before travel. Keep the confirmation ready and prepare to upload the passport data page.",
+      "scope": "Air and sea entry to the British Virgin Islands for travelers of every nationality and residency status.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Virgin Islands",
+      "url": "https://www.gov.vg/service-details/complete-your-bvi-entry-and-departure-card",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-vg-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Apply to the Veterinary Division for an animal import permit and submit copies of required documentation. The government form gives a minimum of two working days for processing once entry conditions are met.",
+      "scope": "Animal imports to the British Virgin Islands.",
+      "type": "Sourced travel guidance",
+      "authority": "Veterinary Division, Department of Agriculture",
+      "url": "https://www.bvi.gov.vg/sites/default/files/Animal%20Import%20Permit%20Application%20Form.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "ZW": [
@@ -6467,6 +8150,39 @@ export const travelRestrictions = {
       "authority": "Bosnia and Herzegovina Veterinary Office",
       "url": "https://www.vet.gov.ba/pdffiles/Zakon_O_Vetrinarstvu/Veterinary%20Law.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-ba-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Bosnia and Herzegovina’s customs authority lists duty-free tobacco and alcohol allowances per traveler per day. Examples include 200 cigarettes as one tobacco alternative, four liters of still wine and 16 liters of beer. Travelers under 17 do not receive those allowances.",
+      "scope": "Bosnia and Herzegovina inbound traveler baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Bosnia and Herzegovina Indirect Taxation Authority",
+      "url": "https://www.uino.gov.ba/portal/en/information-for-citizens-and-travelers-2/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ba-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare cash or securities above EUR 10,000 in value when crossing the border outward or inward. Obtain the declaration form from customs and request a certified copy.",
+      "scope": "Bosnia and Herzegovina international border crossings; cash and covered instruments.",
+      "type": "Sourced travel guidance",
+      "authority": "Bosnia and Herzegovina Indirect Taxation Authority",
+      "url": "https://www.uino.gov.ba/portal/en/information-for-citizens-and-travelers-2/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-ba-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Border Police may request proof of means for the planned stay and exit. The Service for Foreigners' Affairs describes recognized financial evidence and qualifying verified invitation letters as possible ways to establish means.",
+      "scope": "Foreign travelers seeking entry to Bosnia and Herzegovina.",
+      "type": "Sourced travel guidance",
+      "authority": "Bosnia and Herzegovina Service for Foreigners' Affairs",
+      "url": "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/",
+      "checked": "2026-12-02"
     }
   ],
   "BJ": [
@@ -6491,6 +8207,17 @@ export const travelRestrictions = {
       "authority": "Republic of Benin, Law 2017-39 article 4",
       "url": "https://legis.cdij.bj/b0e1bb59-7700-42cc-a96e-9a76ab14bcbe/open",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-bj-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Benin requires advance authorization in the form of a special culture-ministry licence to export a cultural object. Article 48 exempts craft and artistic objects less than 50 years old.",
+      "scope": "Benin border; cultural property law article 48",
+      "type": "Sourced travel guidance",
+      "authority": "Benin Presidency and Secretariat-General of Government",
+      "url": "https://sgg.gouv.bj/doc/loi-2007-20/read#page=10",
+      "checked": "2026-12-02"
     }
   ],
   "BT": [
@@ -6559,6 +8286,39 @@ export const travelRestrictions = {
       "authority": "Bhutan Department of Tourism",
       "url": "https://bhutan.travel/faqs",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202c-bt-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Get a Bhutan Food and Drug Authority import permit before traveling with a pet. Bring a zoo-sanitary certificate signed by an official veterinarian in the exporting country and supporting test results as applicable.",
+      "scope": "Live pets entering Bhutan.",
+      "type": "Sourced travel guidance",
+      "authority": "Bhutan Food and Drug Authority",
+      "url": "https://bfda.gov.bt/pabd-faqs/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-bt-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Do not bring a drone as a tourist. The Civil Aviation Authority says it issues import permits only to government agencies and unapproved drones are seized at entry.",
+      "scope": "Drone import to Bhutan, including tourist baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Bhutan Civil Aviation Authority",
+      "url": "https://bcaa.gov.bt/faq-2/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-bt-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Bhutan Tourism says the mandatory travel insurance requirement was removed on 23 April 2024. It recommends coverage as a travel precaution.",
+      "scope": "Ordinary visitors to Bhutan. Travel insurance only.",
+      "type": "Sourced travel guidance",
+      "authority": "Bhutan Department of Tourism",
+      "url": "https://bhutan.travel/faqs",
+      "checked": "2026-12-02"
     }
   ],
   "CU": [
@@ -6673,6 +8433,39 @@ export const travelRestrictions = {
       "authority": "Federated States of Micronesia, Plant and Animal Quarantine Regulations via FAOLEX",
       "url": "https://faolex.fao.org/docs/pdf/mic163887.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-fm-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Seek authorization before exporting a historic artifact that falls under national jurisdiction. National approval involves consultation with the historic-property authority and the affected state or states.",
+      "scope": "Federated States of Micronesia Title 26 protection of historical artifacts, jurisdiction-dependent.",
+      "type": "Sourced travel guidance",
+      "authority": "Federated States of Micronesia legal information system",
+      "url": "https://www.fsmlaw.org/fsm/code/title26/T26_Ch04.htm",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-fm-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a quarantine import permit and supporting veterinary documents before bringing a pet. Dogs are subject to quarantine oversight on arrival, and cats require an international animal health certificate.",
+      "scope": "Federated States of Micronesia national quarantine regulations, with island and origin conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Federated States of Micronesia legal information system",
+      "url": "https://www.fsmlaw.org/fsm/regulations/piv_x.htm",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-fm-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The national import ban covers specified one-time-use disposable Styrofoam and plastic food-service items and plastic shopping bags.",
+      "scope": "Federated States of Micronesia congressional act amending Environmental Protection Title 25.",
+      "type": "Sourced travel guidance",
+      "authority": "Congress of the Federated States of Micronesia",
+      "url": "https://www.cfsm.gov.fm/congress-enacts-ban-on-importation-of-one-time-use-items/",
+      "checked": "2026-12-02"
     }
   ],
   "GE": [
@@ -6809,6 +8602,28 @@ export const travelRestrictions = {
       "authority": "UK Government, published UK–EU Gibraltar Agreement, Article 19",
       "url": "https://assets.publishing.service.gov.uk/media/6a56149a9e63154454413620/MS_9.2026_Agreement_Gibraltar_UK_EU_EAEC_v2of2.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202c-gi-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Under provisional application from 15 July 2026, passengers entering at Gibraltar airport undergo Gibraltar and Schengen checks. Where applicable, Spanish authorities register the traveler in the EU Entry/Exit System. Certain goods must also be declared at the airport.",
+      "scope": "Gibraltar International Airport arrival. UK advisory is scoped to full British citizen passports.",
+      "type": "Government travel advice",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/gibraltar/entry-requirements",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-gi-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Gibraltar's environment authority directs people to check the CITES appendices and contact the Environmental Agency for the permits needed for regulated international wildlife movement.",
+      "scope": "CITES-regulated wildlife movements involving Gibraltar.",
+      "type": "Sourced travel guidance",
+      "authority": "HM Government of Gibraltar",
+      "url": "https://www.gibraltar.gov.gi/press-releases/crocodilian-retrieved-from-a-local-property-now-safely-rehomed-at-the-alameda-wildlife-conservation-park-2472025-10756",
+      "checked": "2026-12-02"
     }
   ],
   "GM": [
@@ -6855,6 +8670,61 @@ export const travelRestrictions = {
       "authority": "Gambia Revenue Authority",
       "url": "https://www.gra.gm/download-file/8d0d7a7e-d217-11ed-9b31-029254d29bb1",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-gm-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before importing resources on The Gambia’s statutory protected schedule or their meat or trophies, obtain the permit required by the Biodiversity Act. The restriction can include souvenir trophies.",
+      "scope": "The Gambia Biodiversity Act 2003, Part IX and statutory schedules",
+      "type": "Sourced travel guidance",
+      "authority": "The Gambia Ministry of Environment, Climate Change and Natural Resources",
+      "url": "https://meccnar.gov.gm/sites/default/files/2021-04/Biodiversity%20Act%2C%202003.pdf#page=32",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gm-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Apply for an export permit before exporting covered biological resources, their meat or trophies. The wildlife authority’s permit criteria include lawful acquisition and an import permit from the receiving country.",
+      "scope": "The Gambia Biodiversity Act 2003, Part IX section 73; covered resources only",
+      "type": "Sourced travel guidance",
+      "authority": "The Gambia Ministry of Environment, Climate Change and Natural Resources",
+      "url": "https://meccnar.gov.gm/sites/default/files/2021-04/Biodiversity%20Act%2C%202003.pdf#page=33",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gm-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a veterinary health certificate signed by the exporting country’s veterinary authority and a Gambian import permit before bringing a pet.",
+      "scope": "The Gambia Animal Health Act 2023 section 36; animal imports",
+      "type": "Sourced travel guidance",
+      "authority": "National Assembly of The Gambia",
+      "url": "https://assembly.gm/documents/30/download/1#page=16",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gm-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not bring e-cigarettes or other electronic nicotine delivery systems or smokeless tobacco products to The Gambia. The Tobacco Control Act prohibits their import and possession.",
+      "scope": "The Gambia national Tobacco Control Act 2016 section 16(2)",
+      "type": "Sourced travel guidance",
+      "authority": "The Gambia Gazette, via Tobacco Control Laws",
+      "url": "https://assets.tobaccocontrollaws.org/uploads/legislation/Gambia/Gambia-TCA-2016-native.pdf#page=17",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gm-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Expect a security fee when leaving The Gambia by air and confirm the current amount, exemptions and method with the operating airline or at Banjul International Airport.",
+      "scope": "The Gambia commercial international air departures; audit and current Australian consular guidance",
+      "type": "Sourced travel guidance",
+      "authority": "The Gambia National Audit Office",
+      "url": "https://nao.gm/wp-content/uploads/2022/11/SECURIPORT-Audit-_-Final-Management-Letter.pdf#page=37",
+      "checked": "2026-12-02"
     }
   ],
   "GN": [
@@ -6984,6 +8854,39 @@ export const travelRestrictions = {
       "authority": "Cambodia Ministry of Environment",
       "url": "https://www.moe.gov.kh/wp-content/uploads/2024/07/Code-on-Environment-and-Natural-Resources.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202c-kh-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare traveler items that exceed the allowances verbally or in Cambodia e-Arrival so customs can assess duty and tax. The traveler allowance covers belongings and devices in reasonable quantities where allowed.",
+      "scope": "Personal baggage entering Cambodia.",
+      "type": "Sourced travel guidance",
+      "authority": "General Department of Customs and Excise of Cambodia",
+      "url": "https://tools.customs.gov.kh/documents/reader/17709/17373560374410226/Manual%20on%20Customs%20Procedures%20in%20Cambodia%20%28English%29#page=67",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-kh-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare inbound foreign currency worth USD 10,000 or more and retain the declaration for verification on departure.",
+      "scope": "Cambodia border. Currency imported by passengers.",
+      "type": "Sourced travel guidance",
+      "authority": "General Department of Customs and Excise of Cambodia",
+      "url": "https://tools.customs.gov.kh/documents/reader/17709/17373560374410226/Manual%20on%20Customs%20Procedures%20in%20Cambodia%20%28English%29#page=69",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-kh-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The Animal Health and Production Law requires an exporting-country veterinary certificate for animal imports and provides for sanitary inspection at designated checkpoints.",
+      "scope": "Animals entering Cambodia, including pets where covered.",
+      "type": "Sourced travel guidance",
+      "authority": "Cambodia Ministry of Agriculture, Forestry and Fisheries",
+      "url": "https://fia.maff.gov.kh/dfptq/wp-content/uploads/2024/05/Law-on-Animal-Health-and-Production-EN.pdf#page=16",
+      "checked": "2026-12-02"
     }
   ],
   "KW": [
@@ -6997,6 +8900,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202d-kw-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not import alcohol into Kuwait. It is listed as prohibited in the UK government's entry guidance.",
+      "scope": "Alcohol in baggage on arrival in Kuwait.",
+      "type": "Government travel advice",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/entry-requirements",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202d-kw-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Clear outstanding traffic fines and phone or utility bills before leaving Kuwait. The UK advisory says authorities can prevent departure if these are unpaid.",
+      "scope": "Foreign nationals departing Kuwait.",
+      "type": "Government travel advice",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security",
+      "checked": "2026-12-02"
     }
   ],
   "LR": [
@@ -7010,6 +8935,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-lr-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Liberia Revenue Authority's passenger declaration form lists adult duty-free quantities for tobacco and alcohol, including 200 cigarettes, 25 cigars or 250 g of smoking tobacco under the tobacco allowance. Declare goods exceeding the applicable exemptions.",
+      "scope": "Liberia Customs passenger Form OR101. Conventional tobacco and alcohol are covered by the form.",
+      "type": "Sourced travel guidance",
+      "authority": "Liberia Revenue Authority",
+      "url": "https://revenue.lra.gov.lr/wp-content/uploads/2022/09/FXDeclarationFormFillable.pdf#page=1",
+      "checked": "2026-12-02"
     }
   ],
   "MU": [
@@ -7023,6 +8959,61 @@ export const travelRestrictions = {
       "authority": "Mauritius Sanitary and Phytosanitary Portal",
       "url": "https://sps.govmu.org/information-for-international-travellers/",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-mu-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Obtain the applicable Mauritius permit before importing or exporting prescribed CITES species or their derivatives. Re-export requires a re-export certificate for covered items.",
+      "scope": "Mauritius Native Terrestrial Biodiversity and National Parks Act, sections 38 to 40, for prescribed species and derivatives.",
+      "type": "Sourced travel guidance",
+      "authority": "Mauritius National Parks and Conservation Service",
+      "url": "https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web/?docnumber=&doctitle=TmF0aXZlIFRlcnJlc3RyaWFsIEJpb2RpdmVyc2l0eSBhbmQgTmF0aW9uYWwgUGFya3MgQWN0%0D%0AIDIwMTU%3D&doctype=act#page=35",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mu-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain prior approval of the National Heritage Fund Board before exporting an object that qualifies as national heritage.",
+      "scope": "Mauritius National Heritage Fund Act, covered national heritage items only.",
+      "type": "Sourced travel guidance",
+      "authority": "Mauritius official legislation portal",
+      "url": "https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web/?docnumber=QWN0IDQwIG9mIDIwMDM%3D&doctitle=&doctype=act#page=9",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mu-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The Mauritius mission in Geneva says yellow-fever vaccination is required for travelers aged at least one year from risk countries and for travelers with airport transit over 12 hours in a risk country.",
+      "scope": "Mauritius route-dependent yellow-fever entry guidance.",
+      "type": "Sourced travel guidance",
+      "authority": "Mauritius Permanent Mission in Geneva",
+      "url": "https://mauritius-geneva.govmu.org/Pages/Quick%20Links/Useful-Information.aspx",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mu-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Mauritius prohibits covered plastic bags, including non-woven polypropylene bags, subject to listed exemptions. One exemption is a tamper-evident transparent resealable bag for passenger liquids, aerosols or gels at an airport or on an aircraft.",
+      "scope": "Mauritius national rules under the 2020 plastic bag regulations and amendments.",
+      "type": "Sourced travel guidance",
+      "authority": "Mauritius Ministry of Environment",
+      "url": "https://environment.govmu.org/Pages/Plastic-Management-Division.aspx",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mu-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Air Mauritius caps power banks at 100 Wh and requires hand luggage only. Keep them beneath the seat or in the seat-back pocket, out of overhead lockers. Its separate power-bank notice prohibits onboard charging and use.",
+      "scope": "Mauritius operating-carrier rule for Air Mauritius flights.",
+      "type": "Sourced travel guidance",
+      "authority": "Air Mauritius",
+      "url": "https://www.airmauritius.com/en/before-you-fly/baggage/dangerous-goods/carriage-of-power-banks-and-batteries",
+      "checked": "2026-12-02"
     }
   ],
   "NA": [
@@ -7047,6 +9038,50 @@ export const travelRestrictions = {
       "authority": "Namibia Revenue Agency",
       "url": "https://www.namra.org.na/documents/cms/uploaded/customs-procedure-travellers-guide-information-1579b9600b.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-na-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Namibia’s civil aviation regulations require compliance with applicable customs procedures for import or export of drones, drone systems and components. Ask the aviation regulator and customs what authorization is needed for your model and route before carrying it.",
+      "scope": "Namibia international border, import/export. National park permission and flight approval are separate.",
+      "type": "Sourced travel guidance",
+      "authority": "Namibia Government Gazette, Civil Aviation Regulations Part 101",
+      "url": "https://www.lac.org.na/laws/2020/7157.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-na-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Check with the National Heritage Council before taking heritage materials out of Namibia. It has an export permit process for both temporary and permanent movement, with specialist endorsement listed in the application instructions.",
+      "scope": "Namibia international export of material subject to the National Heritage Act.",
+      "type": "Sourced travel guidance",
+      "authority": "National Heritage Council of Namibia",
+      "url": "https://nhc-nam.org/wp-content/uploads/2024/04/Export-Permit-Application-Form.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-na-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Do not take single-use retail carrier bags into Namibia’s national parks. The environment ministry distinguishes them from plastic packaging such as bread or rice bags.",
+      "scope": "National parks in Namibia. This is a park-entry rule.",
+      "type": "Sourced travel guidance",
+      "authority": "Namibia Ministry of Environment, Forestry and Tourism",
+      "url": "https://www.meft.gov.na/files/files/Ministry%20conerned%20over%20nonadherence%20to%20Park%20rules%20and%20regulations%20.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-na-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "NamRA’s non-SACU traveler guide lists duty-free limits including up to 200 cigarettes and 20 cigars, and separate wine and spirits limits. The guide makes the allowance conditional on route, accompanied baggage and time away from Namibia.",
+      "scope": "Entry from outside the Southern African Customs Union under the traveler guide’s allowance conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Namibia Revenue Agency",
+      "url": "https://www.namra.org.na/documents/cms/uploaded/customs-procedure-travellers-guide-information-1579b9600b.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "PN": [
@@ -7060,6 +9095,39 @@ export const travelRestrictions = {
       "authority": "Pitcairn Islands Government, Biosecurity Ordinance No. 1 of 2024",
       "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-pn-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Before removing protected artefacts or historical, botanical or geological samples, obtain any required written Governor’s permit and present it for inspection before departure. The vessel guide warns against removing protected relics or natural materials as souvenirs.",
+      "scope": "Pitcairn Islands, outbound removal of covered artefacts and samples.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands, March 2026 visiting vessel guide",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/6a1f3ba52f39d55b3fe4c819/1780431782288/GUIDE%2BFOR%2BVISITING%2BVESSELS%2Bas%2Bof%2BMarch%2B2026.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pn-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not land a live animal from an incoming vessel without permission from an appropriately qualified biosecurity officer. Follow any directions the officer gives.",
+      "scope": "All incoming vessels in the Pitcairn Islands; live-animal landing.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands, Biosecurity Ordinance",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pn-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Before departing Pitcairn for Henderson, Ducie or Oeno, the vessel needs intra-island biosecurity landing clearance. Passengers and crew must declare clothing and baggage to the biosecurity officer before boarding.",
+      "scope": "Only intra-island journeys departing Pitcairn Island for the three outer islands.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands, Biosecurity Ordinance",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf",
+      "checked": "2026-12-02"
     }
   ],
   "PW": [
@@ -7084,6 +9152,28 @@ export const travelRestrictions = {
       "authority": "Palau Government, Plant and Animal Quarantine Regulations",
       "url": "https://palaugov.pw/wp-content/uploads/2015/03/Plant-Animal-Quarantines-and-Regulation-with-Amendments.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-pw-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Palau's Plastic Bag Use Reduction Act restricts business import or retail distribution of covered plastic bags. The law is directed at businesses and point-of-sale distribution.",
+      "scope": "Palau RPPL 10-14, business restrictions.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Palau",
+      "url": "https://www.palaugov.pw/documents/rppl-no-10-14-plastic-bag-use-reduction/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-pw-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Palau has a Pristine Paradise Environmental Fee for covered international passengers, with statutory exceptions including certain transit cases. Check collection with the carrier or port before travel.",
+      "scope": "Palau fee under Title 40 as amended by RPPL 10-35, passengers subject to the statute.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Palau",
+      "url": "https://www.palaugov.pw/wp-content/uploads/2019/07/RPPL-No.-10-35-re.-Amendment-to-the-PNMS.pdf#page=13",
+      "checked": "2026-12-02"
     }
   ],
   "RE": [
@@ -7222,6 +9312,28 @@ export const travelRestrictions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/timor-leste.html",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-tl-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Article 85 of the Timor-Leste fisheries decree prohibits importing or exporting coral or coral parts. It also prohibits commercial sale and purchase.",
+      "scope": "Timor-Leste national coral prohibition under fisheries law. The source supports the scoped coral rule.",
+      "type": "Sourced travel guidance",
+      "authority": "Timor-Leste Ministry of Justice",
+      "url": "https://mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Decree-Laws/Decree-Law-2004-6.pdf#page=28",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tl-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Live animals require prior permission under the quarantine law. Obtain the applicable import permit and check inspection and veterinary documentation with the quarantine authority before travel.",
+      "scope": "Timor-Leste live-animal import law and current trade procedure. Shipment details may vary by animal, origin and border post.",
+      "type": "Sourced travel guidance",
+      "authority": "Timor-Leste Ministry of Justice",
+      "url": "https://www.mj.gov.tl/jornal/lawsTL/RDTL-Law/RDTL-Decree-Laws/Decree-Law-2003-21.pdf#page=13",
+      "checked": "2026-12-02"
     }
   ],
   "VC": [
@@ -7340,6 +9452,17 @@ export const travelRestrictions = {
       "authority": "Portugal Tax and Customs Authority",
       "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-pt-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Portugal's e-Taxfree guidance requires eligible personal purchases to exceed €50 before VAT and leave the EU within three months of purchase. Obtain the seller's exemption document and registration code. When leaving the EU through Portugal, present the documents and unused goods for e-Taxfree validation according to the airport procedure.",
+      "scope": "Portugal tourist VAT exemption for qualifying non-EU residents and specified equivalent territories. Separate procedures apply at another EU exit and for hand versus checked baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Portuguese Tax and Customs Authority",
+      "url": "https://info.portaldasfinancas.gov.pt/en/tax-information/travellers-and-customs/e-taxfree-vat-refund-for-tourists/Pages/default.aspx",
+      "checked": "2026-12-02"
     }
   ],
   "BB": [
@@ -7434,6 +9557,39 @@ export const travelRestrictions = {
       "authority": "Uzbekistan Plant Quarantine and Protection Agency",
       "url": "https://gov.uz/oz/uzfoodsafety/news/view/218841",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-uz-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Civil Aviation guidance says ordinary import of regulated drones is prohibited. Declared transit and specially authorized imports are distinct exceptions, including a temporary route for eligible foreign creative groups.",
+      "scope": "Uzbekistan; regulated UAVs, components and spares; national import rule",
+      "type": "Sourced travel guidance",
+      "authority": "Uzbekistan Civil Aviation Agency",
+      "url": "https://gov.uz/en/uzcaa/sections/view/38317",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-uz-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "The legislation generally requires a Cultural Heritage Agency export certificate. Cultural valuables at least 50 years old, protected listings and items in permanent public collections cannot be exported under the ordinary permanent procedure.",
+      "scope": "Uzbekistan; permanent export of legally classified cultural valuables",
+      "type": "Sourced travel guidance",
+      "authority": "Uzbekistan National Legislation Database, LexUZ",
+      "url": "https://www.lex.uz/uz/acts/13906?ONDATE=27.07.2026+00",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-uz-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The government's notice explains a ban on circulation of electronic cigarettes and their liquids. The amended law also addresses import and export and penalizes specified conduct, with elevated criminal penalties in qualifying cases.",
+      "scope": "Uzbekistan; national restrictions on vaping products entering, leaving or circulating in the country",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Uzbekistan",
+      "url": "https://gov.uz/oz/advice/784/document/4433",
+      "checked": "2026-12-02"
     }
   ],
   "RW": [
@@ -7504,6 +9660,83 @@ export const travelRestrictions = {
       "authority": "Uganda Plant Protection and Health Act, official Trade Portal copy",
       "url": "https://ugandatrades.go.ug/media/Plant%20protection%20and%20Health%20Act.compressed.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Obtain a wildlife import, export or re-export permit for covered wildlife specimens and use a designated customs post or port. Check species and souvenir items with Uganda’s CITES authority before purchase or travel.",
+      "scope": "Uganda border; covered wildlife species and specimens under Wildlife Act section 62",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda National Environment Management Authority",
+      "url": "https://nema.go.ug/en/wp-content/uploads/2025/06/Uganda_Wildlife_Act_2019.pdf#page=60",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash or negotiable bearer instruments at Customs if the total is equivalent to 1,500 currency points (UGX 30 million) or more. Uganda Revenue Authority applies its published threshold on arrival and departure.",
+      "scope": "Uganda ports of entry and exit; confirm conversion at time of travel",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda Revenue Authority",
+      "url": "https://thetaxman.ura.go.ug/?p=6636",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Obtain the applicable import or temporary entry authorization before travelling with a drone. Declare it on arrival and allow Customs and security inspection. Uganda Civil Aviation publishes separate visitor and transit procedures.",
+      "scope": "Uganda border; unmanned aircraft and components; visitor and transit instructions published 26 November 2026",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda Civil Aviation Authority",
+      "url": "https://caa.go.ug/Download/81/unmanned-aircraft-systems-drones/82175/procedure-for-importation-operation-and-transit-of-unmanned-aircraft-systems-in-uganda",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "If taking a drone or its components out of Uganda, notify the aviation authority and seek written authorization. Check the temporary-entry or transit approval terms for your return leg.",
+      "scope": "Uganda drone export; UAS regulations regulation 16",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda Civil Aviation Authority",
+      "url": "https://caa.go.ug/Download/81/unmanned-aircraft-systems-drones/5508/caa-unmanned-aircraft-systems-regulations-2022#page=18",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Apply to the Commissioner for Animal Health for an import permit before bringing a live animal. The ministry’s port inspection guidance lists an international veterinary health certificate and, for pets, rabies vaccination documentation and a pet passport.",
+      "scope": "Uganda pet imports; inspection and paperwork",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda Ministry of Agriculture, Animal Industry and Fisheries",
+      "url": "https://www.agriculture.go.ug/guidelines-for-import-export-and-transit-of-animals-and-animal-products-in-uganda/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Uganda restricts import, export and use of specified polythene and polypropylene carrier bags and products. Section 76 excepts products above 30 microns and items listed in Schedule 9.",
+      "scope": "Uganda national rule; specified materials and statutory exceptions",
+      "type": "Sourced travel guidance",
+      "authority": "National Environment Management Authority",
+      "url": "https://www.nema.go.ug/sites/all/themes/nema/docs/National%20Environment%20Act%2C%20No.%205%20of%202019.pdf#page=71",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ug-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Do not pack electronic nicotine delivery systems such as e-cigarettes and their cartridges. Uganda’s Tobacco Control Act prohibits bringing them into the country.",
+      "scope": "Uganda border; electronic nicotine delivery systems covered by the Tobacco Control Act",
+      "type": "Sourced travel guidance",
+      "authority": "Uganda Ministry of Health",
+      "url": "https://library.health.go.ug/sites/default/files/resources/The%20Tobacco%20Control%20Act%202015.pdf#page=25",
+      "checked": "2026-12-02"
     }
   ],
   "SC": [
@@ -7585,6 +9818,83 @@ export const travelRestrictions = {
       "authority": "Tunisia Customs",
       "url": "https://www.douane.gov.tn/animaux-de-compagnie/",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-tn-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Tunisian Customs instructs arriving passengers to declare baggage contents. Ordinary personal effects are admitted without duties or customs formalities. Items of a commercial nature or quantity require duties and foreign trade formalities.",
+      "scope": "Tunisian entry customs for accompanied baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/avez-vous-quelque-chose-a-declarer/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tn-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Tunisian Customs lists threatened animals and plants covered by CITES, such as sea turtles and chameleons, among prohibited exports. Check the species and product before carrying live specimens or wildlife souvenirs.",
+      "scope": "Tunisia, outbound traveler goods within the listed protected-species rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/prohibitions-et-restrictions/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tn-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Tunisian Customs lists a declaration requirement for foreign currency equivalent to TND 20,000 or more at entry, exit and in transit. Tunisian dinar banknotes and coins are generally barred from import and export.",
+      "scope": "Tunisia international border crossings, foreign currency and local currency; nonresident re-export documentation is separate.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/devises-et-change/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tn-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Tunisian Customs lists art objects and antiques among prohibited exports. If an item could be classified as an antique or protected artwork, seek Customs confirmation before taking it out.",
+      "scope": "Departure customs from Tunisia; items within Customs classifications for art and antiquities.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/prohibitions-et-restrictions/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tn-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Bring the original official veterinary health certificate from the origin country and the pet’s health record. Check the specific conditions and prohibited dog categories before booking.",
+      "scope": "Tunisian border, companion animal entry.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/animaux-de-compagnie/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tn-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Tunisian Customs lists separate passenger limits for tobacco and alcohol, including 200 cigarettes and alcohol limits that depend on strength. Its page does not list vaping devices or liquids among these categories.",
+      "scope": "Tunisian customs, inbound passenger baggage, conventional tobacco and alcoholic drinks.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/tabac-et-boissons-alcoolisees/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tn-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If a nonresident wants to take back foreign banknotes worth more than TND 5,000, retain proof of a properly endorsed import declaration from arrival. Tunisian Customs states that nonresidents cannot re-export imported and declared foreign banknotes exceeding TND 30,000 equivalent.",
+      "scope": "Nonresident passengers departing Tunisia with previously imported foreign banknotes.",
+      "type": "Sourced travel guidance",
+      "authority": "Tunisian Customs",
+      "url": "https://www.douane.gov.tn/devises-et-change/",
+      "checked": "2026-12-02"
     }
   ],
   "AM": [
@@ -7644,6 +9954,17 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-bh-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Gulf Air permits up to two lithium-ion power banks of no more than 100 Wh each. Keep them accessible, protect the terminals and do not use or recharge them in flight.",
+      "scope": "Gulf Air-operated flights only; carrier cabin policy",
+      "type": "Sourced travel guidance",
+      "authority": "Gulf Air",
+      "url": "https://www.gulfair.com/en/transparency/conditions-of-carriage",
+      "checked": "2026-12-02"
     }
   ],
   "BM": [
@@ -7679,6 +10000,28 @@ export const travelRestrictions = {
       "authority": "UK National Travel Health Network and Centre",
       "url": "https://travelhealthpro.org.uk/country/28/bermuda",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202b-bm-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete the official Bermuda Arrival Card for a visit arriving by air or yacht. Cruise passengers are exempt according to UK travel guidance.",
+      "scope": "Visitors arriving in Bermuda by air, yacht or cruise ship.",
+      "type": "Sourced travel guidance",
+      "authority": "Bermuda Arrival Card",
+      "url": "https://www.bermudaarrivalcard.com/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-bm-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before arrival obtain a Bermuda import permit and an original veterinary health certificate issued within the preceding 10 days. Carry an endorsed CITES document for an endangered animal where applicable.",
+      "scope": "Importation of pets into Bermuda.",
+      "type": "Sourced travel guidance",
+      "authority": "Department of Environment and Natural Resources",
+      "url": "https://www.gov.bm/articles/importing-animals-bermuda",
+      "checked": "2026-12-02"
     }
   ],
   "FJ": [
@@ -7808,6 +10151,28 @@ export const travelRestrictions = {
       "authority": "Government of Montserrat, Customs and Excise Act revised text",
       "url": "https://www.gov.ms/wp-content/uploads/2026/02/17.04-Customs-Control-and-Management-Act.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202b-ms-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Notify the Department of Agriculture Veterinary Unit of plans to import a pet two months before the proposed arrival. Animals must enter through a customs port or customs airport and meet the applicable import conditions.",
+      "scope": "Pet arrivals in Montserrat.",
+      "type": "Sourced travel guidance",
+      "authority": "Montserrat Department of Agriculture",
+      "url": "https://www.odg.gov.ms/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ms-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The statutory customs form lists general passenger allowances of up to 40 ounces of wine or spirits, and one tobacco alternative of up to 200 cigarettes, 50 cigars or half a pound of tobacco.",
+      "scope": "Montserrat inbound passenger customs.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/17.04-Customs-Control-and-Management-Act.pdf#page=109",
+      "checked": "2026-12-02"
     }
   ],
   "MV": [
@@ -7832,6 +10197,50 @@ export const travelRestrictions = {
       "authority": "U.S. Centers for Disease Control and Prevention",
       "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Maldives",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-mv-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash or monetary instruments worth US$10,000 or more, including equivalents in other currencies, when entering or leaving through an international airport.",
+      "scope": "Maldives; international airport passengers and crew, arrival and departure",
+      "type": "Sourced travel guidance",
+      "authority": "Maldives Civil Aviation Authority, Air Transport Circular",
+      "url": "https://caa.gov.mv/attachments/mMHtTZLT0BWlXO8wUVGIlDnt7GQLOMAHSqIl4l5i.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mv-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The civil aviation customs circular lists dogs and dangerous animals among prohibited imports. Check separate veterinary import permission before traveling with another animal.",
+      "scope": "Maldives; passenger airport import of dogs and other restricted animals",
+      "type": "Sourced travel guidance",
+      "authority": "Maldives Civil Aviation Authority, Air Transport Circular",
+      "url": "https://caa.gov.mv/attachments/mMHtTZLT0BWlXO8wUVGIlDnt7GQLOMAHSqIl4l5i.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mv-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The President's Office says the amended list immediately prohibits import, production and sale of prepackaged beverages other than water in plastic bottles under 250 mL. It separately defers deadlines for listed straws and certain sizes of bottled water.",
+      "scope": "Maldives; national product-specific single-use plastics schedule as amended",
+      "type": "Sourced travel guidance",
+      "authority": "Maldives President's Office",
+      "url": "https://presidency.gov.mv/Press/Article/37381",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mv-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Maldivian permits up to two power banks of no more than 100 Wh each. Keep them on your person, in the seat pocket or under the seat, protect terminals and do not use or recharge them aboard.",
+      "scope": "Maldivian-operated aircraft only; carrier cabin policy",
+      "type": "Sourced travel guidance",
+      "authority": "Maldivian",
+      "url": "https://maldivian.aero/flying-with-us/before-you-fly/travel-advisories.html",
+      "checked": "2026-12-02"
     }
   ],
   "SN": [
@@ -7845,6 +10254,17 @@ export const travelRestrictions = {
       "authority": "Senegal Customs via Senegal Commerce government portal",
       "url": "https://senegalcommerce.sec.gouv.sn/Documents/DGD/Proc%C3%A9dure/A%20l%27entr%C3%A9e%20au%20S%C3%A9n%C3%A9gal.PDF",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-sn-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Senegal restricts export of classified, proposed-for-classification or listed historical objects. Export of certain significant unlisted objects also needs prior authorization. The latter provision excludes recently made artisanal items.",
+      "scope": "Law No. 71-12, articles 10 and 11. Exceptions for qualifying exhibitions or exchanges are narrow and require official approval.",
+      "type": "Sourced travel guidance",
+      "authority": "Senegal Direction des Relations avec les Institutions",
+      "url": "https://www.dri.gouv.sn/sites/default/files/LOI/1971/Commission-loi-decentralisation-et-travail/LOI-N-71-12-DU-06-AVRIL-1971.pdf#page=35",
+      "checked": "2026-12-02"
     }
   ],
   "GH": [
@@ -7893,6 +10313,39 @@ export const travelRestrictions = {
       "authority": "Government of South Georgia and the South Sandwich Islands",
       "url": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202-gs-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Expedition vessels must arrange customs entry and exit clearance through the territory’s Government Officers. The 2026–27 operator guidance lists separate customs services and fees; officers board vessels before shore landing at Grytviken.",
+      "scope": "South Georgia 2026–27 vessel calls, including Grytviken clearance. Operator responsibility.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of South Georgia and the South Sandwich Islands",
+      "url": "https://gsgssivisits.powerappsportals.com/General-Information/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gs-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Do not take natural or historic items as souvenirs. The Grytviken guide identifies protected artefacts, including whalebone and old harpoon heads. Scientific sample export requires appropriate project paperwork and an exported-material declaration through the regulated-activity process.",
+      "scope": "South Georgia artefacts and South Georgia and South Sandwich Islands regulated scientific sample exports.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of South Georgia and the South Sandwich Islands",
+      "url": "https://www.gov.gs/wp-content/uploads/2022/10/GRY01-Grytviken.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-gs-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Vessel operators must notify the Government Officer at King Edward Point of departure and submit the post-visit report within 30 days. The reporting route differs for IAATO and non-IAATO vessels.",
+      "scope": "South Georgia 2026–27 maritime departure, operator responsibility.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of South Georgia and the South Sandwich Islands",
+      "url": "https://gsgssivisits.powerappsportals.com/General-Information/",
+      "checked": "2026-12-02"
     }
   ],
   "LB": [
@@ -7963,6 +10416,28 @@ export const travelRestrictions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/entry-requirements",
       "checked": "2026-11-28"
+    },
+    {
+      "id": "stage-20261202c-lc-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Saint Lucia Customs lists tobacco alternatives for arriving passengers including up to 200 cigarettes, 50 cigars, 227 g of tobacco or 100 cigarillos.",
+      "scope": "Inbound passenger customs allowances in Saint Lucia.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Lucia Customs and Excise Department",
+      "url": "https://www.customs.gov.lc/travel-information/information-for-travellers",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-lc-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Saint Lucia Tourism Authority says departing sea passengers pay an EC$33 or US$13 departure tax at departure.",
+      "scope": "Sea departures from Saint Lucia.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Lucia Tourism Authority",
+      "url": "https://stlucia.org/en_uk/plan-your-saint-lucia-trip/getting-to-saint-lucia-air-cruise/",
+      "checked": "2026-12-02"
     }
   ],
   "NG": [
@@ -8035,6 +10510,529 @@ export const travelRestrictions = {
       "authority": "U.S. Centers for Disease Control and Prevention",
       "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Vanuatu",
       "checked": "2026-11-28"
+    }
+  ],
+  "LI": [
+    {
+      "id": "stage-20261202-li-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "For private use, animal-origin food from EU member states, Iceland, Northern Ireland and Norway generally enters without a border-veterinary inspection. Other origins and some foods have separate controls. Goods admitted this way cannot be sold.",
+      "scope": "Entry into the shared Swiss–Liechtenstein customs territory from outside it.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Office for Customs and Border Security",
+      "url": "https://www.bazg.admin.ch/en/animals-products-species-protection-cites-switzerland",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-li-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Check before carrying wildlife souvenirs such as ivory, tortoiseshell or certain furs. Protected-specimen imports can be prohibited or require a permit. For a covered import, customs directs travelers to present the origin-country export or re-export permit to the border veterinary inspector.",
+      "scope": "Entry into the shared Swiss–Liechtenstein customs territory from outside it.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Office for Customs and Border Security",
+      "url": "https://www.bazg.admin.ch/en/animals-products-species-protection-cites-switzerland",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-li-before_go-currency",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "At a Swiss-controlled external crossing, answer customs questions about cash or equivalent instruments. The federal authority records amounts of CHF 10,000 or more in its system when questioned.",
+      "scope": "Entry into the shared Swiss–Liechtenstein customs territory from outside it.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Office for Customs and Border Security",
+      "url": "https://www.bazg.admin.ch/en/cash-foreign-currency-securities",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-li-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For private-use goods or gifts entering the customs territory, the Swiss customs authority lists a CHF 150 VAT threshold. Quantity limits and separate restrictions can still apply below that threshold.",
+      "scope": "Entry into the shared Swiss–Liechtenstein customs territory from outside it.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Office for Customs and Border Security",
+      "url": "https://www.bazg.admin.ch/en/duty-free-allowances-foodstuffs-alcohol-and-tobacco",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-li-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Check the Swiss veterinary rules for noncommercial travel with dogs, cats or ferrets. Origin determines rabies and travel-document requirements. The authority states a maximum of five pets in a single private vehicle under the pet rules.",
+      "scope": "Entry into the shared Swiss–Liechtenstein customs territory from outside it.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Food Safety and Veterinary Office",
+      "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-li-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Alcohol and tobacco have individual quantity allowances in the shared customs territory. Check the current product-specific limits before packing and declare quantities over the applicable allowance.",
+      "scope": "Entry into the shared Swiss–Liechtenstein customs territory from outside it.",
+      "type": "Sourced travel guidance",
+      "authority": "Swiss Federal Office for Customs and Border Security",
+      "url": "https://www.bazg.admin.ch/en/duty-free-allowances-foodstuffs-alcohol-and-tobacco",
+      "checked": "2026-12-02"
+    }
+  ],
+  "TW": [
+    {
+      "id": "stage-20261202-tw-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Customs requires a CITES permit or certificate for import or export of listed species. Separately, live wildlife and products regulated by Taiwan's wildlife law may require a land- or marine-wildlife permit.",
+      "scope": "Taiwan; border movement of listed species and protected wildlife",
+      "type": "Sourced travel guidance",
+      "authority": "Keelung Customs, Taiwan Ministry of Finance",
+      "url": "https://web.customs.gov.tw/ekeelung/singlehtml/6f8e9faea2844e1c91adfc26257f0e5b?cntId=6b7ded6c2b6049ebac7bf0ed66e9094b",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tw-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Use the red channel for goods above duty exemptions or requiring declaration. Some goods require permits, quarantine or are prohibited rather than being merely dutiable.",
+      "scope": "Taiwan; inbound passenger customs",
+      "type": "Sourced travel guidance",
+      "authority": "Keelung Customs, Taiwan Ministry of Finance",
+      "url": "https://web.customs.gov.tw/ekeelung/singlehtml/6c16ac26ae8e4ab8a9f79ff892cdb916?cntId=c6997183ba834b7d9175a0668355d580",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tw-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Customs prohibits ordinary passenger export of antiquities governed by the Cultural Heritage Preservation Act.",
+      "scope": "Taiwan; outbound passenger customs on legally covered antiquities",
+      "type": "Sourced travel guidance",
+      "authority": "Keelung Customs, Taiwan Ministry of Finance",
+      "url": "https://web.customs.gov.tw/ekeelung/singlehtml/6f8e9faea2844e1c91adfc26257f0e5b?cntId=6b7ded6c2b6049ebac7bf0ed66e9094b",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tw-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Passengers may not import e-cigarettes or e-liquids. Customs says travelers continuing abroad after a short layover should declare the items at the red channel for bonded storage and departure retrieval.",
+      "scope": "Taiwan; Customs passenger import and short layover treatment",
+      "type": "Sourced travel guidance",
+      "authority": "Taiwan Customs Administration",
+      "url": "https://web.customs.gov.tw/en/singlehtml/3457?cntId=cus16_175758_3457",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-tw-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Declare CITES or protected wildlife specimens and items over applicable cash or valuables thresholds before checking baggage. Complete written declaration at the departure Customs Service Center.",
+      "scope": "Taiwan; outbound traveler customs before baggage check",
+      "type": "Sourced travel guidance",
+      "authority": "Keelung Customs, Taiwan Ministry of Finance",
+      "url": "https://web.customs.gov.tw/ekeelung/singlehtml/6f8e9faea2844e1c91adfc26257f0e5b?cntId=6b7ded6c2b6049ebac7bf0ed66e9094b",
+      "checked": "2026-12-02"
+    }
+  ],
+  "UA": [
+    {
+      "id": "stage-20261202-ua-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Ukraine Customs lists two mobile phones, one video camera, one still camera and two portable PCs among personal belongings eligible for the green lane, if all other green-lane conditions are met. Ask Customs before selecting a lane if carrying more or bringing in commercial goods.",
+      "scope": "Ukraine customs, traveler hand or accompanied baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Ukraine State Customs Service",
+      "url": "https://customs.gov.ua/en/informatsiia-dlia-gromadian",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ua-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Use the red customs lane for cultural valuables even when their value is low. For restricted cultural objects, check which Ministry permit or recognized specialist document you need before departure.",
+      "scope": "Ukraine outbound customs; restricted cultural objects.",
+      "type": "Sourced travel guidance",
+      "authority": "Ukraine State Customs Service",
+      "url": "https://customs.gov.ua/news/zagalne-20/post/zelenii-chi-chervonii-koridor-iakii-obrati-2981",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-ua-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Use the red lane when traveling with domestic animals. For noncommercial entry, check the veterinary authority’s species and origin rules for identification, rabies vaccination and a veterinary certificate.",
+      "scope": "Ukraine border, noncommercial pet travel.",
+      "type": "Sourced travel guidance",
+      "authority": "Ukraine State Customs Service",
+      "url": "https://customs.gov.ua/news/zagalne-20/post/zelenii-chi-chervonii-koridor-iakii-obrati-2981",
+      "checked": "2026-12-02"
+    }
+  ],
+  "TH": [
+    {
+      "id": "stage-20261202-th-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "For flights covered by CAAT Requirement 122, keep power banks in carry-on baggage, with a maximum of two. A bank above 100 Wh and up to 160 Wh needs operator approval. Keep them accessible outside overhead bins, protect them against short circuits, and neither recharge them nor use them to charge devices on board.",
+      "scope": "Thailand CAAT Requirement 122 took effect on 3 June 2026. It applies to domestic and international flights departing from licensed aerodromes and temporary takeoff and landing areas in Thailand. Operators can impose additional conditions.",
+      "type": "Sourced travel guidance",
+      "authority": "Civil Aviation Authority of Thailand",
+      "url": "https://www.caat.or.th/laws-regulations/203003/",
+      "checked": "2026-12-02"
+    }
+  ],
+  "CV": [
+    {
+      "id": "stage-20261202-cv-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not take sea turtle parts or products out of Cabo Verde without prior permission from the environmental authority. The rule covers turtles, remains and derivatives.",
+      "scope": "Cabo Verde border; national sea turtle law article 5(1)(e)",
+      "type": "Sourced travel guidance",
+      "authority": "Cabo Verde Boletim Oficial",
+      "url": "https://boe.incv.cv/Bulletins/Download/2524#page=3",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-cv-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Cabo Verde restricts importing single-use plastic bags unless certified biodegradable. Its technical order calls for prior environmental authorization for importing single-use plastic objects.",
+      "scope": "Cabo Verde national import rules; commercial operator guidance is separate from personal-baggage enforcement",
+      "type": "Sourced travel guidance",
+      "authority": "Cabo Verde Boletim Oficial",
+      "url": "https://boe.incv.cv/Bulletins/Download/5659#page=28",
+      "checked": "2026-12-02"
+    }
+  ],
+  "MO": [
+    {
+      "id": "stage-20261202-mo-before_go-customs",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "At Macao Airport, declare goods exceeding the personal exemptions and goods subject to prior authorization or other reporting rules. Controlled goods can require a licence even in personal baggage.",
+      "scope": "Macao SAR; airport passenger baggage declarations",
+      "type": "Sourced travel guidance",
+      "authority": "Civil Aviation Authority of Macao, Aeronautical Information Publication",
+      "url": "https://www.aacm.gov.mo/static/2026/01/20/dd8759a5-3f36-47fe-aa64-02d3a7fd6aac.pdf#page=27",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mo-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Controlled radio equipment requires a CTT import licence unless an exemption applies. The regulator distinguishes ordinary public mobile-network terminal equipment from radio models subject to approval or station licensing.",
+      "scope": "Macao SAR; import of radio communication equipment subject to CTT control",
+      "type": "Sourced travel guidance",
+      "authority": "Macao Post and Telecommunications Bureau",
+      "url": "https://telecommunications.ctt.gov.mo/en/Services/FAQ",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mo-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Classified movable heritage cannot ordinarily be exported permanently. Temporary export requires the specified authorization, and the law provides a narrow public-interest exception for definitive export.",
+      "scope": "Macao SAR; classified movable heritage under Law 11/2013",
+      "type": "Sourced travel guidance",
+      "authority": "Macao Official Gazette, Cultural Heritage Protection Law 11/2013",
+      "url": "https://images.io.gov.mo/bo/i/2013/36/lei-11-2013.pdf",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202-mo-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Shops generally charge MOP 1 for each plastic bag supplied in a retail transaction, subject to statutory exemptions. Bring your own bag if shopping.",
+      "scope": "Macao SAR; retail plastic-bag charge",
+      "type": "Sourced travel guidance",
+      "authority": "Macao Environmental Protection Bureau",
+      "url": "https://www.dspa.gov.mo/richtext_pbcharging_en.aspx?a_id=1565229885",
+      "checked": "2026-12-02"
+    }
+  ],
+  "NU": [
+    {
+      "id": "stage-20261202b-nu-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Have a return or onward ticket, accommodation booked for the full stay, and sufficient funds. Niue Tourism says visitors without onward or return tickets will be refused entry.",
+      "scope": "Ordinary Niue visitors. A separate one-way process is published for eligible Niueans and descendants.",
+      "type": "Sourced travel guidance",
+      "authority": "Niue Tourism",
+      "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-nu-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare all food on arrival. Niue Tourism advises against bringing home-grown produce and herbs, honey or free-range eggs. Arrival passengers must complete the biosecurity declaration by law.",
+      "scope": "Passengers arriving in Niue by vessel or aircraft.",
+      "type": "Sourced travel guidance",
+      "authority": "Niue Tourism",
+      "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-nu-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Niue Tourism lists a traveler duty-free allowance of 50 cigarettes or 50 g of tobacco for ages 18 and older. It says beer in glass bottles is confiscated on arrival.",
+      "scope": "Accompanied baggage into Niue.",
+      "type": "Sourced travel guidance",
+      "authority": "Niue Tourism",
+      "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-nu-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Departing passengers must present items for biosecurity inspection and permit a baggage search when requested. Niue Tourism advises obtaining certificates for outbound food, animal products and plant material.",
+      "scope": "Niue international departures by vessel or aircraft. Certificate guidance refers to the airport quarantine office.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Niue",
+      "url": "https://www.gov.nu/media/pages/information/5977ee14d1-1764012821/niue_laws_vol1_il2022.pdf#page=114",
+      "checked": "2026-12-02"
+    }
+  ],
+  "CK": [
+    {
+      "id": "stage-20261202b-ck-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Have confirmed outbound or return travel and accommodation. At Rarotonga, be ready to show the immigration officer each confirmation. Customs also requires a passenger arrival card for arrivals by air or sea.",
+      "scope": "Ordinary visitors. The examples of proof at the counter are for Rarotonga air arrivals.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Tourism Corporation",
+      "url": "https://cookislands.travel/entry",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ck-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare all food and used outdoor equipment on arrival. Clean soil and debris off equipment before travel. The Ministry lists fresh fruit and vegetables and animal products from French Polynesia as prohibited.",
+      "scope": "International arrivals in the Cook Islands.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Ministry of Agriculture",
+      "url": "https://agriculture.gov.ck/biosecurity/arrival-passengers/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ck-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Turtle-shell artifacts, certain shells and corals, and other CITES-listed products require the applicable CITES permit from the origin country.",
+      "scope": "Cook Islands arrivals carrying protected specimens or items made from them.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Ministry of Agriculture",
+      "url": "https://agriculture.gov.ck/biosecurity/arrival-passengers/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ck-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Customs lists the duty-free alcohol concession for ages 18 and older and the tobacco concession for ages 21 and older. Declare excess allowances on the passenger arrival card.",
+      "scope": "Inbound Cook Islands passengers carrying personal goods or gifts.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Customs Service",
+      "url": "https://www.mfem.gov.ck/customs-airport",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ck-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Biosecurity says dogs, cats, birds and other animals aboard vessels cannot be landed anywhere in the Cook Islands.",
+      "scope": "Animals arriving aboard yachts, cruise ships and other sea vessels.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Ministry of Agriculture",
+      "url": "https://agriculture.gov.ck/biosecurity/sailing-to-the-cook-islands/",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ck-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Ask Biosecurity about certificates before taking plants, produce, crafts, shells or coral out. The Ministry says accompanied food needs a phytosanitary certificate and identifies CITES paperwork for relevant shells and coral.",
+      "scope": "International departures from the Cook Islands carrying souvenirs or food.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Ministry of Agriculture",
+      "url": "https://agriculture.gov.ck/departing-passengers/",
+      "checked": "2026-12-02"
+    }
+  ],
+  "AS": [
+    {
+      "id": "stage-20261202b-as-before_go-entry_documents",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "American Samoa has a separate, nonextendable 30-day visitor permit route for travelers with a valid U.S. visa or green card, or citizenship in a U.S. Visa Waiver Program country. Apply online and present the approval on arrival. A separate 10-day route applies to qualifying Samoa-born holders of Samoa-issued passports.",
+      "scope": "American Samoa territorial immigration. Eligibility applies only to the named permit routes.",
+      "type": "Sourced travel guidance",
+      "authority": "American Samoa Department of Legal Affairs",
+      "url": "https://legalaffairs.as.gov/usvisa30day",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-as-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Applications under the U.S. visa or waiver 30-day visitor permit route require a roundtrip ticket within the authorized 30-day period, verified accommodation and local contact information. The approved permit is presented to territorial immigration on arrival.",
+      "scope": "American Samoa 30-day visitor permit only.",
+      "type": "Sourced travel guidance",
+      "authority": "American Samoa Department of Legal Affairs",
+      "url": "https://legalaffairs.as.gov/usvisa30day",
+      "checked": "2026-12-02"
+    }
+  ],
+  "MP": [
+    {
+      "id": "stage-20261202b-mp-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Declare all food products on entry. CNMI Customs says packaged or processed foods can be brought in subject to controls, and lists restrictions for meat, dairy, eggs, poultry and products containing them.",
+      "scope": "CNMI inbound baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "CNMI Department of Finance",
+      "url": "https://dof.gov.mp/faq.php",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-mp-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "CNMI Customs describes duty-free tobacco and alcohol allowances for travelers aged 18 or older when the goods accompany the traveler, are for personal use, and are not carried for others.",
+      "scope": "CNMI inbound personal baggage. Tobacco and alcohol only.",
+      "type": "Sourced travel guidance",
+      "authority": "CNMI Department of Finance",
+      "url": "https://dof.gov.mp/faq.php",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-mp-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog or cat from the United States, obtain a CNMI entry permit, submit supporting records at least 14 days before arrival and obtain a veterinary health certificate within 10 days of travel. The CNMI lists vaccination and parasite treatment conditions.",
+      "scope": "CNMI dogs and cats arriving from the United States.",
+      "type": "Sourced travel guidance",
+      "authority": "CNMI Department of Lands and Natural Resources",
+      "url": "https://dlnr.cnmi.gov/animal-import.html",
+      "checked": "2026-12-02"
+    }
+  ],
+  "PR": [
+    {
+      "id": "stage-20261202b-pr-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Before leaving for the U.S. mainland, present all food, plants and other agricultural items to the USDA inspector at the airport. Most fresh fruits and vegetables and certain plants are prohibited or restricted.",
+      "scope": "Flights from Puerto Rico or the U.S. Virgin Islands to the U.S. mainland.",
+      "type": "Sourced travel guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/puerto-rico-usvi",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-pr-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Dogs and cats entering Puerto Rico must travel with an official health certificate. The official requirements also list external parasite treatment within 72 hours before entry, documented by the accredited veterinarian.",
+      "scope": "Imports of dogs and cats to Puerto Rico.",
+      "type": "Sourced travel guidance",
+      "authority": "Puerto Rico Department of Agriculture",
+      "url": "https://docs.pr.gov/files/Agricultura/Secretaria%20Auxiliar/State%20Regulations%20for%20Imports%20to%20Puerto%20Rico%20-%20UPDATE%2011.11.24.pdf",
+      "checked": "2026-12-02"
+    }
+  ],
+  "VI": [
+    {
+      "id": "stage-20261202b-vi-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Before leaving for the U.S. mainland, present all food, plants and other agricultural items to the USDA inspector at the airport. Most fresh fruits and vegetables and certain plants are prohibited or restricted.",
+      "scope": "Flights from Puerto Rico or the U.S. Virgin Islands to the U.S. mainland.",
+      "type": "Sourced travel guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/puerto-rico-usvi",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-vi-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Dogs or cats arriving directly from the U.S. or Puerto Rico need an accepted health certificate from an accredited veterinarian dated within 10 days of arrival. The department directs travelers to email it at least one business day before arrival and to document rabies status.",
+      "scope": "Direct domestic arrivals of dogs and cats into the U.S. Virgin Islands.",
+      "type": "Sourced travel guidance",
+      "authority": "Virgin Islands Department of Agriculture",
+      "url": "https://doa.vi.gov/animal-imports/",
+      "checked": "2026-12-02"
+    }
+  ],
+  "KY": [
+    {
+      "id": "stage-20261202b-ky-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Visitors need a paid return or onward ticket. Customs and Border Control may also ask visitors to show sufficient funds for themselves and accompanying dependants.",
+      "scope": "Visitor admission to the Cayman Islands.",
+      "type": "Sourced travel guidance",
+      "authority": "Cayman Islands Customs and Border Control",
+      "url": "https://otp.gov.ky/en/web/cbc/travel/entry-requirements",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ky-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The customs form lists alcohol and tobacco allowances for passengers over 18. Examples are up to one litre of spirits as one alcohol alternative and up to 200 cigarettes as one tobacco alternative.",
+      "scope": "Cayman Islands inbound passenger customs.",
+      "type": "Sourced travel guidance",
+      "authority": "Cayman Islands Customs and Border Control",
+      "url": "https://gov.ky/documents/1170153/0/New__Customs_Declaration_Card.pdf/f95cc8a1-b6a2-c0d8-0805-2b67dfd7426a?t=1764509350642#page=2",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202b-ky-during_visit-departure",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Customs and Border Control lists export of lobster, conch and conch meat as prohibited except for transit goods. It also lists export of turtles and turtle products as prohibited.",
+      "scope": "Departure with the specified wildlife products from the Cayman Islands.",
+      "type": "Sourced travel guidance",
+      "authority": "Cayman Islands Customs and Border Control",
+      "url": "https://otp.gov.ky/web/cbc/trade/visitors",
+      "checked": "2026-12-02"
+    }
+  ],
+  "HK": [
+    {
+      "id": "stage-20261202c-hk-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Hong Kong Immigration removed the visitor arrival and departure card requirement on 16 October 2024. It lists valid travel documents, sufficient means of support and re-entry arrangements as standard visitor conditions.",
+      "scope": "Immigration visitors entering or leaving Hong Kong.",
+      "type": "Sourced travel guidance",
+      "authority": "Hong Kong Immigration Department",
+      "url": "https://www.immd.gov.hk/publications/a_report_2024/en/chapter3.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "stage-20261202c-hk-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Hong Kong's phase-one disposable plastics rules restrict what restaurants and hotels can provide, including specified plastic cutlery and some complimentary hotel toiletries.",
+      "scope": "Hong Kong hospitality and dining businesses. Visitor-facing availability.",
+      "type": "Sourced travel guidance",
+      "authority": "Hong Kong Environmental Protection Department",
+      "url": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/news_events/legco/files/fc_26-27_eng.pdf",
+      "checked": "2026-12-02"
     }
   ]
 };

@@ -1,14 +1,14 @@
-# VisaBrowser v0.4.20
+# VisaBrowser v0.4.21
 
 **[Launch VisaBrowser on your phone or computer](https://kchorst.github.io/VisaBrowser/)**
 
 VisaBrowser is a mobile-first browser app for comparing tourist entry requirements for one traveler or a group with different passports. **The hosted browser link is the primary product**; no download, account, or installation is required. A secondary, optional Windows local-server package is available for people who prefer to run a copy on their own machine.
 
-## What's new in v0.4.20
+## What's new in v0.4.21
 
-Adds 289 sourced advisories across 120 destinations in **Border and baggage rules**.
+Adds 270 sourced border and baggage advisories across 104 destinations from the December 2 research batch.
 
-See the [release notes](docs/Release-Notes-v0.4.20.md).
+See the [release notes](docs/Release-Notes-v0.4.21.md).
 
 ## What's new in v0.4.19
 
