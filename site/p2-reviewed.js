@@ -97,7 +97,7 @@ function newZealandRule(passenger, facts, base) {
     status: eligible ? 'NZeTA visitor route via Australia' : undefined,
     stay: eligible ? 'Up to three months if granted' : undefined,
     flags: eligible ? ['Obtain an NZeTA before travel', 'Complete the New Zealand Traveller Declaration'] : undefined,
-    condition: 'This visitor route is for a qualifying visa holder departing directly from Australia after entering Australia. An airside connection does not qualify.',
+    condition: 'This visitor route is for a qualifying visa holder departing directly from Australia after entering Australia. An airside connection does not qualify. Immigration New Zealand extended this pathway until further notice.',
     routes: [routeLink('Immigration New Zealand eligibility and Australian visa subclasses', newZealandAustralia)],
     notes: !eligible && base?.reason ? [base.reason] : undefined,
     controls: [direct, visa]

@@ -45,7 +45,7 @@ test('UK ETA uses reviewed nationalities, current fee, and a distinct additional
   assert.notEqual(ni.options[0], 'free');
 });
 
-test('US Mexico arrival paperwork and Korea 2026 K-ETA exemption do not mean a tourist visa', ({ mock }) => {
+test('US Mexico arrival paperwork and Korea K-ETA exemption do not mean a tourist visa', ({ mock }) => {
   const mx = compare([person('US')], 'MX', data);
   assert.deepEqual(mx.rows[0].options, ['free']);
   assert.equal(classify(mx), 'steps');
@@ -57,7 +57,10 @@ test('US Mexico arrival paperwork and Korea 2026 K-ETA exemption do not mean a t
   assert.equal(classify(kr), 'steps');
   assert(kr.rows[0].flags.some(f => f.includes('e-Arrival')));
   mock.timers.setTime(Date.parse('2027-01-01T00:00:00+09:00'));
-  const expired = compare([person('US')], 'KR', data);
+  const withFreshSnapshot = () => ({ ...data, US: { ...data.US, lastSuccess: new Date().toISOString() } });
+  assert.equal(classify(compare([person('US')], 'KR', withFreshSnapshot())), 'steps');
+  mock.timers.setTime(Date.parse('2028-01-01T00:00:00+09:00'));
+  const expired = compare([person('US')], 'KR', withFreshSnapshot());
   assert.equal(classify(expired), 'review');
   assert.match(expired.rows[0].reason, /exemption ended/);
 });

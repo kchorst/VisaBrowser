@@ -18,7 +18,7 @@ const official = {
   ukBno: 'https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta',
   kenyaEta: 'https://etakenya.go.ke/general-information',
   kenyaHealth: 'https://health.go.ke/incoming-travellers',
-  koreaUs: 'https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html',
+  koreaUs: 'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN',
   mexicoUs: 'https://travel.state.gov/en/international-travel/travel-advisories/mexico.html',
   australiaUs: 'https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601',
   nzWaiverUs: 'https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/',
@@ -525,16 +525,16 @@ export function reviewedRule(passenger, destination, base, data) {
       routes: [{ title: 'Mexico: entry and exit requirements', url: official.mexicoUs }]
     });
     if (destination === 'KR' && base?.options?.includes('free')) {
-      const expires = Date.parse('2027-01-01T00:00:00+09:00');
+      const expires = Date.parse('2028-01-01T00:00:00+09:00');
       if (Date.now() < expires) return rule('free', official.koreaUs, {
         stay: base.stay,
         flags: ['Complete Korean e-Arrival card unless exempt'],
-        notes: ['U.S. ordinary passport holders are exempt from K-ETA through 31 December 2026 (Korea time).',
+        notes: ['U.S. ordinary passport holders are exempt from K-ETA through 31 December 2027 (Korea time).',
           'K-ETA-exempt visitors generally submit an e-Arrival card unless another exemption applies; check the official traveler navigator.'],
         routes: [{ title: 'Official Korean e-Arrival card', url: 'https://www.e-arrivalcard.go.kr/' }]
       });
-      return unknown('The published K-ETA exemption ended 31 December 2026. Check whether an extension applies or apply for K-ETA before travel.',
-        official.koreaUs, 'US passport South Korea K-ETA exemption January 2027');
+      return unknown('The published K-ETA exemption ended 31 December 2027. Check whether an extension applies or apply for K-ETA before travel.',
+        official.koreaUs, 'US passport South Korea K-ETA exemption after December 2027');
     }
     if (destination === 'AU' && base?.options?.includes('free')) return rule('evisa', official.australiaUs, {
       status: 'Electronic Travel Authority visa (subclass 601)',
