@@ -457,7 +457,11 @@ def real_country_journeys(browser, base):
     cards.first.locator('summary').first.click()
     cards.first.get_by_text('Border and baggage rules', exact=True).click()
     expect(cards.first.get_by_text('Cash declarations at the EU border', exact=True)).to_be_visible()
-    expect(cards.nth(2).get_by_text('Border and baggage rules', exact=True)).to_have_count(0)
+    croatia = cards.nth(2)
+    croatia.locator('summary').first.click()
+    croatia.get_by_text('Border and baggage rules', exact=True).click()
+    expect(croatia.get_by_role('link', name='Croatian Customs Administration')).to_be_visible()
+    expect(croatia.get_by_text('Cash declarations at the EU border', exact=True)).to_have_count(0)
 
     # Reopen a saved itinerary; changing a traveler's permit flags Needs Refresh.
     page.goto(base + '#saved')
