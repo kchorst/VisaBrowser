@@ -1,8 +1,14 @@
-# VisaBrowser v0.4.24
+# VisaBrowser v0.4.25
 
 **[Launch VisaBrowser on your phone or computer](https://kchorst.github.io/VisaBrowser/)**
 
 VisaBrowser is a mobile-first browser app for comparing tourist entry requirements for one traveler or a group with different passports. **The hosted browser link is the primary product**; no download, account, or installation is required. A secondary, optional Windows local-server package is available for people who prefer to run a copy on their own machine.
+
+## What's new in v0.4.25
+
+Adds 7 sourced travel advisories across 7 destinations from the December 4 backlog follow-up.
+
+See the [release notes](docs/Release-Notes-v0.4.25.md).
 
 ## What's new in v0.4.24
 

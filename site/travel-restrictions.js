@@ -4170,6 +4170,17 @@ export const travelRestrictions = {
       "authority": "Sint Maarten Customs Service",
       "url": "https://www.sintmaartengov.org/Documents/Official%20Publications/AB%2012%20Bijlagen%20Aangepaste%20formulieren%2023-03-2015%20Ministeri%C3%ABle%20regeling%20douane%20formulier.pdf#page=1",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "followup-20261204-sx-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Exporting or re-exporting CITES specimens",
+      "text": "Before taking a CITES-listed animal, plant or covered product out of Dutch Sint Maarten, confirm the document required for export or re-export. The nature conservation ordinance applies different rules and exceptions according to the CITES appendix.",
+      "scope": "Dutch Sint Maarten, CITES exports and re-exports",
+      "type": "Legal requirement",
+      "authority": "Sint Maarten Nature Conservation Ordinance, Articles 5 and 7–7B",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR142263",
+      "checked": "2026-12-04"
     }
   ],
   "GY": [
@@ -6731,6 +6742,17 @@ export const travelRestrictions = {
       "authority": "Aruba Airport Authority",
       "url": "https://www.airportaruba.com/index.php/frequently-asked-questions",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-aw-before_go-medicine",
+      "phase": "before_go",
+      "title": "Bringing narcotic medication into Aruba",
+      "text": "For personal medication containing narcotics, apply to Aruba’s Inspectorate of Public Health for a Declaration of No Objection at least 10 working days before arrival. Take the declaration and your passport. The supporting declaration differs for travelers coming from Schengen and non-Schengen countries.",
+      "scope": "Aruba, arriving travelers carrying personal medication containing narcotics",
+      "type": "Legal requirement",
+      "authority": "Aruba Inspectorate of Public Health",
+      "url": "https://www.iva.aw/traveling-with-narcotic-medication",
+      "checked": "2026-12-04"
     }
   ],
   "BQ": [
@@ -6787,6 +6809,17 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Bonaire International Airport",
       "url": "https://staging.bonaireinternationalairport.com/flight-information/information-before-departure/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-bq-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Exporting CITES specimens and products",
+      "text": "Obtain the applicable CITES documents before taking listed animals or plants, or covered parts or products, out of Bonaire, Saba or Sint Eustatius. Apply through the Netherlands Enterprise Agency and check the island’s rules, which may provide stricter protection.",
+      "scope": "Bonaire, Saba and Sint Eustatius, outbound CITES specimens and covered products",
+      "type": "Legal requirement",
+      "authority": "Netherlands Enterprise Agency",
+      "url": "https://english.rvo.nl/topics/cites/cites-caribbean-netherlands",
       "checked": "2026-12-04"
     }
   ],
@@ -7383,6 +7416,17 @@ export const travelRestrictions = {
       "authority": "Eurasian Economic Commission, EAEU Customs Code",
       "url": "https://eec.eaeunion.org/upload/medialibrary/9dd/Customs-Code-of-the-EAEU.pdf#page=598",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "followup-20261204-by-before_go-biosecurity",
+      "phase": "before_go",
+      "title": "Plant quarantine at the Belarus border",
+      "text": "When entering Belarus across the Eurasian Economic Union external border, obtain a phytosanitary certificate for seed and planting material and for potatoes, including food potatoes. A limited baggage exemption applies to some other plant products. Check the specific item with Belarus Customs before packing.",
+      "scope": "Belarus arrivals across the Eurasian Economic Union external border, accompanied or unaccompanied passenger baggage",
+      "type": "Legal requirement",
+      "authority": "Eurasian Economic Commission",
+      "url": "https://eec.eaeunion.org/upload/medialibrary/be2/ton9hifq5plsupsttkk8vct5sz8ll47f/EKFT-v-red.-Resh.-_101.pdf#page=2",
+      "checked": "2026-12-04"
     }
   ],
   "CM": [
@@ -7779,6 +7823,17 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Kiribati Ministry of Finance and Economic Development",
       "url": "https://kiribati.tradeportal.org/menu/4/l-en/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-ki-before_go-currency",
+      "phase": "before_go",
+      "title": "Declare cash over AUD 5,000",
+      "text": "When entering or leaving Kiribati, declare cash in any currency worth more than AUD 5,000 to an authorized officer. Ask Customs for the prescribed declaration form before crossing.",
+      "scope": "Kiribati, inbound and outbound cross-border cash",
+      "type": "Legal requirement",
+      "authority": "Kiribati Proceeds of Crime (Amendment) Act, section 115A",
+      "url": "https://www.paclii.org/ki/legis/num_act/poca20055267.pdf#page=2",
       "checked": "2026-12-04"
     }
   ],
@@ -10235,6 +10290,17 @@ export const travelRestrictions = {
       "authority": "Cuba Travel, official tourism portal",
       "url": "https://www.cuba.travel/en/useful-information/regulations-and-formalities/1000",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-cu-before_go-pets",
+      "phase": "before_go",
+      "title": "Veterinary documents for accompanied pets",
+      "text": "Obtain an official veterinary health certificate from the origin country identifying the animal. Present the pet and certificate at the agricultural health inspection office at the Cuban international airport or seaport. Confirm current origin- and species-specific requirements with Cuba’s animal health authority before travel.",
+      "scope": "Cuba, accompanied pet arrivals through international airports or seaports",
+      "type": "Official guidance",
+      "authority": "Consulate General of Spain in Havana, section 7",
+      "url": "https://www.exteriores.gob.es/Consulados/lahabana/es/ViajarA/Paginas/Establecerse.aspx",
+      "checked": "2026-12-04"
     }
   ],
   "FM": [
@@ -11390,6 +11456,17 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Timor-Leste Tourism",
       "url": "https://timorleste.tl/plan-your-trip/arrival-card",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "followup-20261204-tl-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Export of cultural objects",
+      "text": "Timor-Leste restricts taking movable cultural heritage out of the country, including items that have not been registered. A narrow temporary exception requires ministerial authorization for exhibitions or other cultural purposes. Ask Customs before attempting to take art or archaeological objects abroad.",
+      "scope": "Timor-Leste, exports of movable cultural heritage, art and archaeological objects",
+      "type": "Legal requirement",
+      "authority": "Timor-Leste Trade Information Portal",
+      "url": "https://tip.mci.gov.tl/en-gb/site/display/1157",
       "checked": "2026-12-04"
     }
   ],
