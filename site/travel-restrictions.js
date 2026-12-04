@@ -2665,6 +2665,17 @@ export const travelRestrictions = {
       "authority": "CITES Secretariat workshop report, Jordan authority response",
       "url": "https://cites.org/sites/default/files/eng/news/news-item/2020/CITES%20Meeting%20Report_V08.09.2020_FULL%20REPORT.pdf",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "pending-20261204-fcdo-intake-jo-drone-import-JO",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Obtain advance authorization before bringing a drone into Jordan. UK travel guidance says airport authorities may retain a drone until departure if you arrive without the permit. Check the Civil Aviation Regulatory Commission’s procedure before traveling.",
+      "scope": "Jordan, drone import by arriving passengers. Separate from authorization to fly.",
+      "type": "Sourced travel guidance",
+      "authority": "UK Foreign, Commonwealth & Development Office, corroborated by U.S. Department of State",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements",
+      "checked": "2026-12-04"
     }
   ],
   "MA": [
@@ -3464,6 +3475,17 @@ export const travelRestrictions = {
       "authority": "Iberia",
       "url": "https://www.iberia.com/es/luggage/hand-luggage/?language=en",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r3-ad-before_go-clothing",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "If clothing or accessories contain protected skins, furs or other covered animal materials, ask Andorra’s environment department whether you need prior import authorization. Personal effects containing protected species can remain subject to rules depending on the species and any CITES exemption.",
+      "scope": "Andorra, imports of clothing or accessories made with CITES-listed or nationally protected animal products.",
+      "type": "Sourced travel guidance",
+      "authority": "Andorra Decree 256/2022, Articles 6, 11 and 12",
+      "url": "https://faolex.fao.org/docs/pdf/and211730.pdf#page=5",
+      "checked": "2026-12-04"
     }
   ],
   "AL": [
@@ -3907,6 +3929,17 @@ export const travelRestrictions = {
       "authority": "UK legislation and Eastern Caribbean Civil Aviation Authority",
       "url": "https://www.legislation.gov.uk/uksi/2013/2870/article/111/made",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-ai-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Apply to Anguilla’s Department of Agriculture for an import permit before traveling with a pet. For dogs and cats traveling from the United States, USDA also lists a health certificate issued by an accredited veterinarian.",
+      "scope": "Anguilla pet arrivals, with U.S.-origin documentation corroborated separately.",
+      "type": "Sourced travel guidance",
+      "authority": "Anguilla Department of Agriculture",
+      "url": "https://gov.ai/service/agriculture/agriculture-pet-importexport-requirements",
+      "checked": "2026-12-04"
     }
   ],
   "CW": [
@@ -4124,6 +4157,28 @@ export const travelRestrictions = {
       "authority": "Saint Pierre and Miquelon Customs",
       "url": "https://www.douane975.fr/navigation-maritime/",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-world-4d8c21701cff85eb",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare covered cash totaling €10,000 or more when traveling between Saint Pierre and Miquelon and a foreign country. Check how the route is treated if it involves transfers through a French territory or other country.",
+      "scope": "Saint Pierre and Miquelon, covered cash movements to or from foreign countries.",
+      "type": "Sourced travel guidance",
+      "authority": "French Monetary and Financial Code, Article L722-6",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044065583/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-pm-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "For a dog, cat or ferret traveling from Canada to Saint Pierre and Miquelon, arrange the territory’s veterinary health certificate and confirm identification and rabies documentation. First-category dogs are prohibited and second-category dogs are subject to further controls.",
+      "scope": "Saint Pierre and Miquelon, Canada-origin pet dogs, cats and ferrets.",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Pierre and Miquelon Direction des Territoires, de l’Alimentation et de la Mer",
+      "url": "https://www.saint-pierre-et-miquelon.developpement-durable.gouv.fr/conditions-d-importation-ou-de-reintroduction-des-a1052.html",
+      "checked": "2026-12-04"
     }
   ],
   "SX": [
@@ -4180,6 +4235,17 @@ export const travelRestrictions = {
       "type": "Legal requirement",
       "authority": "Sint Maarten Nature Conservation Ordinance, Articles 5 and 7–7B",
       "url": "https://lokaleregelgeving.overheid.nl/CVDR142263",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-sx-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Dutch Sint Maarten requires an Animal Movement Permit, itinerary and international veterinary health certificate for covered pets. For dogs, cats and ferrets, check rabies documentation and first-entry endorsement requirements. Apply at least five business days before travel.",
+      "scope": "Dutch Sint Maarten, covered accompanied pet imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Sint Maarten",
+      "url": "https://www.sintmaartengov.org/services/Pages/Animals.aspx",
       "checked": "2026-12-04"
     }
   ],
@@ -4316,6 +4382,17 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Government of the Democratic Republic of the Congo",
       "url": "https://servicepublic.gouv.cd/service/4129",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r3-cd-before_go-arrival_forms",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Passengers on domestic or international flights to or from Kinshasa must complete a traveler health form before check-in, according to Belgian Foreign Affairs. Use the form provided by your airline or the DRC health institute’s online form.",
+      "scope": "Democratic Republic of the Congo, passengers on flights to or from Kinshasa.",
+      "type": "Sourced travel guidance",
+      "authority": "DRC National Institute of Public Health and Belgian Foreign Affairs",
+      "url": "https://pnhf.anicns.cd/voyageur",
       "checked": "2026-12-04"
     }
   ],
@@ -4694,6 +4771,17 @@ export const travelRestrictions = {
       "authority": "Afghanistan Ministry of Information and Culture, National Museum",
       "url": "https://moic.gov.af/en/node/14233",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "pending-20261204-r4-af-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The CITES Secretariat lists a recommendation that Parties suspend all trade in CITES specimens involving Afghanistan. Before taking a listed specimen or product across a border on an Afghanistan itinerary, ask the competent authorities how the recommendation applies to the item.",
+      "scope": "Afghanistan, CITES trade suspension recommendation, including covered cross-border movements.",
+      "type": "Sourced travel guidance",
+      "authority": "CITES Secretariat",
+      "url": "https://cites.org/eng/resources/ref/suspend.php",
+      "checked": "2026-12-04"
     }
   ],
   "BD": [
@@ -5977,6 +6065,17 @@ export const travelRestrictions = {
       "authority": "Government of Tuvalu",
       "url": "https://tuvalu.tradeportal.org/media/CustomsRevenueandBorderProtectionAct2014_1_2.pdf#page=136",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-tv-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Obtain a Tuvalu animal import permit before traveling with a dog or cat. The regulations limit eligible origins and call for shipper and veterinary documents. Ask Agriculture to confirm current eligibility and certificate timing for your route.",
+      "scope": "Tuvalu, import of dogs or cats under regulation 10.",
+      "type": "Sourced travel guidance",
+      "authority": "Tuvalu Importation of Animals Regulations and Tuvalu Trade Portal",
+      "url": "https://tuvalu.tradeportal.org/media/ImportationofAnimalsRegulations_1.pdf#page=10",
+      "checked": "2026-12-04"
     }
   ],
   "AQ": [
@@ -6753,6 +6852,17 @@ export const travelRestrictions = {
       "authority": "Aruba Inspectorate of Public Health",
       "url": "https://www.iva.aw/traveling-with-narcotic-medication",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-aw-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Get permission from Aruba’s Veterinary Service before traveling with a pet. Dogs and cats need current veterinary health and rabies documentation. Some origins are subject to restrictions with narrow exceptions, so confirm eligibility before booking.",
+      "scope": "Aruba, pet import approval and dog and cat entry documentation.",
+      "type": "Sourced travel guidance",
+      "authority": "Aruba Customs and Aruba Veterinary Service",
+      "url": "https://www.douane.aw/en/pets/",
+      "checked": "2026-12-04"
     }
   ],
   "BQ": [
@@ -6820,6 +6930,17 @@ export const travelRestrictions = {
       "type": "Legal requirement",
       "authority": "Netherlands Enterprise Agency",
       "url": "https://english.rvo.nl/topics/cites/cites-caribbean-netherlands",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-bq-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Bonaire, Sint Eustatius and Saba require veterinary health documentation and age-dependent rabies vaccination for dogs and cats. Special entry and transit restrictions apply to covered animals coming from mainland Central or South America other than Suriname. Confirm exceptions and route-specific conditions before departure.",
+      "scope": "Caribbean Netherlands, pet import and transit through Bonaire, Sint Eustatius and Saba.",
+      "type": "Sourced travel guidance",
+      "authority": "Caribbean Netherlands Customs",
+      "url": "https://www.belastingdienst-cn.nl/onderwerpen/douanezaken-particulieren/reizigersbagage/huisdieren",
       "checked": "2026-12-04"
     }
   ],
@@ -7835,6 +7956,17 @@ export const travelRestrictions = {
       "authority": "Kiribati Proceeds of Crime (Amendment) Act, section 115A",
       "url": "https://www.paclii.org/ki/legis/num_act/poca20055267.pdf#page=2",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r1-ki-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Communications equipment bought abroad and personally imported for private use is exempt from Kiribati type approval if it carries an accepted compliance mark, such as ACMA, CE, FCC or ITU. Check separate spectrum or operating requirements for the equipment.",
+      "scope": "Kiribati, personally imported communications equipment under paragraph 7 of the amended type approval rules.",
+      "type": "Sourced travel guidance",
+      "authority": "Communications Commission of Kiribati",
+      "url": "https://cck.ki/images/Type%20Approval%20Forms/Type%20Approval%20Rules_amended%2016%20May%202025.pdf#page=3",
+      "checked": "2026-12-04"
     }
   ],
   "KN": [
@@ -8105,6 +8237,17 @@ export const travelRestrictions = {
       "authority": "Nitijela of the Marshall Islands, legislation published through WHO",
       "url": "https://extranet.who.int/fctcapps/sites/default/files/2026-06/fctc_annex/MHL-9191799e-49e9-4ff0-8d66-9c90dde51847.pdf#page=4",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-mh-arrival-evidence-MH",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "The Marshall Islands’ visa-on-arrival route calls for a confirmed return or onward ticket, a visa for the onward destination if needed, and funds for the stay. Check which entry route applies to your passport.",
+      "scope": "Marshall Islands, travelers using the visa-on-arrival route.",
+      "type": "Sourced travel guidance",
+      "authority": "Marshall Islands Division of Immigration",
+      "url": "https://rmiimmigration.org/visit-rmi-visa-entry/",
+      "checked": "2026-12-04"
     }
   ],
   "NR": [
@@ -8251,6 +8394,17 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/myanmar",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r1-mm-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Myanmar’s embassy says accompanying pets need a veterinary health certificate and vaccination and undergo Customs processing and a veterinary examination on arrival. At Yangon, declare the pet to Animal Quarantine. For cats and dogs, the airport asks for a health certificate showing rabies vaccination at least one month before arrival.",
+      "scope": "Myanmar, accompanied pets arriving by air, with Yangon-specific certificate timing for cats and dogs.",
+      "type": "Sourced travel guidance",
+      "authority": "Myanmar Embassy in London and Yangon International Airport",
+      "url": "https://londonmyanmarembassy.com/index.php/visa-section/visa-information/71-the-myanmar-ministry-of-planning-finance-has-provided-information-regarding-import-of-pets-into-myanmar-as-accompanying-pets-or-via-cargo-routes",
       "checked": "2026-12-04"
     }
   ],
@@ -8662,15 +8816,26 @@ export const travelRestrictions = {
       "checked": "2026-11-28"
     },
     {
-      "id": "s2-20261128-c64-pf-before_go-customs",
+      "id": "pending-20261204-firstscan-20261123-PF-customs",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Declare goods brought into French Polynesia when required and pay applicable duties and taxes. Ordinary personal-use belongings can qualify under separate allowances.",
-      "scope": "French Polynesia passenger customs, distinct from metropolitan France allowances.",
-      "type": "Official guidance",
+      "text": "French Polynesia’s passenger goods value allowance is XPF 50,000 for travelers aged 15 and over and XPF 15,000 for children under 15. Declare goods above the allowance. Check separate product allowances for items such as alcohol and tobacco.",
+      "scope": "French Polynesia, passenger customs value allowance and separate product limits.",
+      "type": "Sourced travel guidance",
+      "authority": "French Polynesia Customs",
+      "url": "https://www.service-public.pf/douane/particuliers/je-voyage/les-franchises/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-firstscan-20261123-PF-cash",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash or covered monetary instruments totaling €10,000 or more (1,193,300 CFP in the territory’s guidance) when traveling between French Polynesia and a foreign country, including another EU country. French Customs excludes movements between mainland France and the overseas collectivity from this declaration duty.",
+      "scope": "French Polynesia, covered cash and instruments on applicable international routes.",
+      "type": "Sourced travel guidance",
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-en-polynesie-francaise",
-      "checked": "2026-11-28"
+      "checked": "2026-12-04"
     }
   ],
   "PG": [
@@ -9103,6 +9268,17 @@ export const travelRestrictions = {
       "authority": "The Bahamas Ministry of Tourism",
       "url": "https://www.bahamas.com/plan-your-trip/island-faq/visa-immigration?level=2&sectionid=60521&toplevel=59196",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-new-bs-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Get a Bahamas Department of Agriculture import permit before departure for a dog or cat and obtain the required veterinary health certificate. Follow the health and inspection conditions on the current permit.",
+      "scope": "Bahamas, accompanied dog and cat imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Bahamas Department of Agriculture",
+      "url": "https://cdn.bahamas.gov.bs/tenant/tenanttgotb/documents/TheBahamasAnimalImportRequirements-20250527063506.pdf#page=1",
+      "checked": "2026-12-04"
     }
   ],
   "BZ": [
@@ -9261,6 +9437,28 @@ export const travelRestrictions = {
       "authority": "Dominica telecommunications regulations",
       "url": "https://dominica.gov.dm/laws/2002/sro11-2002.pdf#page=5",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-world-7239636b9dfc0139",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On Dominica’s official nonresident arrival form, declare when carrying more than USD 10,000 or the equivalent in currency or monetary instruments.",
+      "scope": "Dominica, cash question on the nonresident arrival form.",
+      "type": "Sourced travel guidance",
+      "authority": "Dominica Immigration and Customs electronic declaration portal",
+      "url": "https://edcard.dominica.gov.dm/EDCard_arr/Create",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-world-d5d4e156efd8f58b",
+      "phase": "before_go",
+      "title": "Electronic entry card for air arrivals",
+      "text": "When traveling to Dominica by air, complete the official electronic entry card no more than three days before traveling. Save the QR confirmation to show with your travel document when requested.",
+      "scope": "Dominica electronic entry card, air arrivals.",
+      "type": "Sourced travel guidance",
+      "authority": "Dominica Immigration and Customs electronic declaration portal",
+      "url": "https://edcard.dominica.gov.dm/",
+      "checked": "2026-12-04"
     }
   ],
   "EC": [
@@ -9693,6 +9891,17 @@ export const travelRestrictions = {
       "authority": "Turks and Caicos Islands immigration authority",
       "url": "https://www.gov.tc/bordercontrol/faqs",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-tc-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a Turks and Caicos Department of Agriculture import permit and an international health certificate endorsed by the exporting authority before traveling with a pet. First visits use a single-entry permit. Conditions depend on the origin’s rabies classification.",
+      "scope": "Turks and Caicos, accompanied pet imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Turks and Caicos Border Force and Department of Agriculture",
+      "url": "https://borderforce.gov.tc/pets-food-plants",
+      "checked": "2026-12-04"
     }
   ],
   "TO": [
@@ -9787,15 +9996,15 @@ export const travelRestrictions = {
   ],
   "VG": [
     {
-      "id": "s2-20261127-c58-vg-before_go-biosecurity",
+      "id": "pending-20261204-world-21cc7ade22b0f122",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "UK guidance reports that importing or exporting plants, agricultural products or animals requires a permit.",
-      "scope": "BVI agricultural and animal movement.",
-      "type": "Official guidance",
-      "authority": "UK Foreign, Commonwealth & Development Office",
-      "url": "https://www.gov.uk/foreign-travel-advice/british-virgin-islands/entry-requirements",
-      "checked": "2026-11-27"
+      "text": "For covered plant imports, obtain the British Virgin Islands’ Plant Import Permit and notify the Plant Quarantine Officer of the arrival date, time and port. Check which certificates or inspections apply to the item. Check separate rules for exports, other agricultural products and animals.",
+      "scope": "British Virgin Islands, covered plant imports.",
+      "type": "Sourced travel guidance",
+      "authority": "British Virgin Islands Government",
+      "url": "https://bvi.gov.vg/content/so-once-i-get-plant-import-permit-i-am-good-go",
+      "checked": "2026-12-04"
     },
     {
       "id": "s2-20261127-c58-vg-before_go-currency",
@@ -10301,6 +10510,17 @@ export const travelRestrictions = {
       "authority": "Consulate General of Spain in Havana, section 7",
       "url": "https://www.exteriores.gob.es/Consulados/lahabana/es/ViajarA/Paginas/Establecerse.aspx",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r2-cu-before_go-medicine",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Under Cuba’s exceptional customs measure, medicines for noncommercial use carried in accompanied baggage may enter duty-free without a customs value ceiling when in their original packaging. Check whether the measure is still in force before travel and verify any separate permissions for controlled medicines.",
+      "scope": "Cuba, customs treatment for noncommercial medicines in accompanied baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Cuba Ministry of Public Health Resolution 4/2026 and Ministry of Finance and Prices Resolution 9/2026, as published in the Official Gazette",
+      "url": "https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-ex7_1.pdf#page=5",
+      "checked": "2026-12-04"
     }
   ],
   "FM": [
@@ -10369,6 +10589,28 @@ export const travelRestrictions = {
       "authority": "Congress of the Federated States of Micronesia",
       "url": "https://www.cfsm.gov.fm/congress-enacts-ban-on-importation-of-one-time-use-items/",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-r2-fm-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Federated States of Micronesia law restricts exports of listed protected plants, animals and parts, and imports of covered CITES-listed endangered or threatened species. Ask the relevant authorities about the exact item and what documentation the receiving country accepts.",
+      "scope": "Federated States of Micronesia, statutory protected-specimen import and export controls.",
+      "type": "Sourced travel guidance",
+      "authority": "Federated States of Micronesia Code, Title 23, and CITES Secretariat",
+      "url": "https://www.fsmlaw.org/fsm/code/PDF/FSMCA2014Tit23.pdf#page=9",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r2-fm-before_go-health",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "The Federated States of Micronesia repealed its earlier blanket COVID-19 vaccination entry mandate. Health authorities can impose new entry requirements by regulation, so check current health rules for your route before traveling.",
+      "scope": "Federated States of Micronesia, repeal of the prior COVID-19 vaccination mandate only.",
+      "type": "Sourced travel guidance",
+      "authority": "Federated States of Micronesia Congress, Public Law 23-15",
+      "url": "https://www.cfsm.gov.fm/wp-content/uploads/2024/07/PUBLIC_LAW_NO__23-15.pdf#page=1",
+      "checked": "2026-12-04"
     }
   ],
   "GE": [
@@ -11207,6 +11449,17 @@ export const travelRestrictions = {
       "authority": "Government of the Pitcairn Islands, Biosecurity Ordinance",
       "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-pitcairn-arrival-form-PN",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Eligible visitors staying up to 14 days who arrive and depart on the same ship can apply on arrival using the combined immigration and biosecurity declaration. Check eligibility, including health, insurance, character and available funds, before departure.",
+      "scope": "Pitcairn Islands, eligible same-ship short visits.",
+      "type": "Sourced travel guidance",
+      "authority": "Pitcairn Islands Government",
+      "url": "https://www.government.pn/immigration",
+      "checked": "2026-12-04"
     }
   ],
   "PW": [
@@ -11263,6 +11516,39 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "UK Foreign, Commonwealth & Development Office and US Department of State",
       "url": "https://www.gov.uk/foreign-travel-advice/palau/health",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-r3-pw-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Palau Customs restricts bringing endangered or protected animals, plants and their products into Palau. Before taking an animal, plant or product out, confirm the required clearance or permit with Palau Customs and check the receiving country’s rules.",
+      "scope": "Palau, protected specimens and covered products in inbound or outbound baggage.",
+      "type": "Sourced travel guidance",
+      "authority": "Palau Bureau of Customs and Border Protection",
+      "url": "https://bcbp.pw/?page_id=159",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-pw-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a Palau Biosecurity import permit in advance for a dog or cat. Palau Customs also specifies an international health certificate issued or endorsed within 48 hours of departure. Confirm conditions for the animal’s origin when applying.",
+      "scope": "Palau, dog and cat imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Palau Bureau of Customs and Border Protection",
+      "url": "https://bcbp.pw/?page_id=166",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-world-f98ea392539dd840",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare currency and negotiable bearer instruments totaling USD 10,000 or more, or the equivalent, on arrival in or departure from Palau. Complete the written declaration, including covered amounts carried in baggage.",
+      "scope": "Palau, inbound and outbound cash and negotiable bearer instruments.",
+      "type": "Sourced travel guidance",
+      "authority": "Palau Bureau of Customs and Border Protection",
+      "url": "https://bcbp.pw/?page_id=3153",
       "checked": "2026-12-04"
     }
   ],
@@ -11328,6 +11614,17 @@ export const travelRestrictions = {
       "title": "Drones, satellite phones, radio and GPS",
       "text": "French Customs publishes separate Réunion allowances for newly purchased or gifted goods from mainland France or another EU country and from outside the EU. Its illustrative examples include digital cameras and camcorders. Items above the applicable allowance must be declared.",
       "scope": "Réunion, customs and local taxes on purchases and gifts carried by arriving travelers.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-la-reunion",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-fr-overseas-customs-RE",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "When entering Réunion from a non-EU country, the general passenger allowance for purchases and gifts is €430 from age 15 and €150 under age 15. Separate allowances apply to travelers from mainland France or elsewhere in the EU and to products such as alcohol and tobacco.",
+      "scope": "Réunion, passenger purchases and gifts from non-EU countries.",
       "type": "Sourced travel guidance",
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-la-reunion",
@@ -12567,6 +12864,17 @@ export const travelRestrictions = {
       "authority": "Falkland Islands Government",
       "url": "https://www.falklands.gov.fk/policy/downloads?catid=11&id=66%3Acountryside-code&task=download.send#page=2",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-new-fk-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The Falkland Islands require a live animal import license and valid veterinary health documentation. Contact the Veterinary Service before booking to confirm conditions for your pet, origin and route.",
+      "scope": "Falkland Islands, accompanied live animal imports.",
+      "type": "Sourced travel guidance",
+      "authority": "Falkland Islands Department of Agriculture",
+      "url": "https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/Importers-Guide-2026.pdf#page=3",
+      "checked": "2026-12-04"
     }
   ],
   "ME": [
@@ -13297,6 +13605,17 @@ export const travelRestrictions = {
       "authority": "Civil Aeronautics Administration, traveler FAQ",
       "url": "https://www.caa.gov.tw/Article.aspx?a=4462&lang=1",
       "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-tw-arrival-card-seven-day-window-TW",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Travelers who need a Taiwan Arrival Card can submit it free on the official TWAC portal within seven days before arrival. Check the portal for exemptions applicable to your travel documents.",
+      "scope": "Taiwan, arrival declaration for covered travelers, separate from visa or entry permission.",
+      "type": "Sourced travel guidance",
+      "authority": "Taiwan National Immigration Agency",
+      "url": "https://www.immigration.gov.tw/5385/7229/7238/415735/",
+      "checked": "2026-12-04"
     }
   ],
   "UA": [
@@ -13538,6 +13857,28 @@ export const travelRestrictions = {
       "authority": "Niue Tourism",
       "url": "https://www.niueisland.com/discover-niue/travelling-to-niue",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-new-nu-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Dogs and cats traveling from New Zealand to Niue need a Niue import permit and an authorized New Zealand zoosanitary certificate. Arrange both before departure.",
+      "scope": "Niue, dogs and cats entering from New Zealand.",
+      "type": "Sourced travel guidance",
+      "authority": "New Zealand Ministry for Primary Industries, consulting Niue Agriculture, Forestry and Fisheries",
+      "url": "https://www.mpi.govt.nz/dmsdocument/14005/direct#page=6",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-niue-digital-and-physical-arrival-NU",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Niue Immigration describes an express lane for eligible residents and returning travelers who file online. Eligible travelers still complete the specified identity fields and sections D–F of the paper arrival card. Confirm your eligibility before relying on the express lane.",
+      "scope": "Niue, eligible express-lane travelers under Immigration’s notice.",
+      "type": "Sourced travel guidance",
+      "authority": "Niue Immigration Department",
+      "url": "https://gov.nu/notice-board/niue-immigration-department",
+      "checked": "2026-12-04"
     }
   ],
   "CK": [
@@ -13617,6 +13958,17 @@ export const travelRestrictions = {
       "authority": "Cook Islands Customs Service",
       "url": "https://www.mfem.gov.ck/customs-airport",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-ck-airport-baggage-CK",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete the Cook Islands Passenger Arrival Card when arriving by air or sea. Declare restricted goods, commercial goods, items carried for another person, and alcohol, tobacco or purchases above applicable allowances.",
+      "scope": "Cook Islands Customs, arrival by air or sea.",
+      "type": "Sourced travel guidance",
+      "authority": "Cook Islands Ministry of Finance and Economic Management",
+      "url": "https://www.mfem.gov.ck/customs-airport",
+      "checked": "2026-12-04"
     }
   ],
   "AS": [
@@ -13651,6 +14003,17 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "American Samoa Code Annotated, hosted by the American Samoa Bar Association",
       "url": "https://asbar.org/code-annotated/27-1005-customs-entry-and-declaration/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-new-as-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "American Samoa restricts entry of dogs and cats under origin-specific rules. Ask Agriculture to confirm eligibility, permit conditions and any quarantine requirements along the route before booking.",
+      "scope": "American Samoa, canine and feline imports under Administrative Code 24.0317.",
+      "type": "Sourced travel guidance",
+      "authority": "American Samoa Administrative Code",
+      "url": "https://www.osas.as/_files/ugd/4c56eb_4230571f871d4c7590fbe5ae9b1f771b.pdf#page=560",
       "checked": "2026-12-04"
     }
   ],
@@ -13687,6 +14050,17 @@ export const travelRestrictions = {
       "authority": "CNMI Department of Lands and Natural Resources",
       "url": "https://dlnr.cnmi.gov/animal-import.html",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-followup-8528d443d9f6d672",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "The Northern Mariana Islands exempts eligible nonbusiness personal goods worth USD 1,000 or less from its local excise tax. Check item-specific permit and declaration requirements separately.",
+      "scope": "Northern Mariana Islands, qualifying personal goods under the local excise exemption.",
+      "type": "Sourced travel guidance",
+      "authority": "CNMI Department of Finance",
+      "url": "https://dof.gov.mp/cus-import-requirements.php",
+      "checked": "2026-12-04"
     }
   ],
   "PR": [
@@ -13770,6 +14144,28 @@ export const travelRestrictions = {
       "authority": "Cayman Islands Customs and Border Control",
       "url": "https://otp.gov.ky/web/cbc/trade/visitors",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "pending-20261204-cayman-pets-KY",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Obtain a Cayman Islands Department of Agriculture import permit before traveling with a dog or cat. Follow its current requirements for microchipping, vaccination, rabies antibody testing, parasite treatment and veterinary certification.",
+      "scope": "Cayman Islands, dog and cat import procedures.",
+      "type": "Sourced travel guidance",
+      "authority": "Cayman Islands Department of Agriculture",
+      "url": "https://doa.gov.ky/wp-content/uploads/2026/09/Cayman-Islands-Importation-Conditions-DOGS-AND-CATS-2026-Final.pdf#page=1",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pending-20261204-cayman-currency-arrival-KY",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On arrival in the Cayman Islands, declare cash and other negotiable monetary instruments totaling CI$10,000 or more, or the equivalent. Complete the Customs money declaration form.",
+      "scope": "Cayman Islands, inbound passenger currency declaration.",
+      "type": "Sourced travel guidance",
+      "authority": "Cayman Islands Customs and Border Control",
+      "url": "https://otp.gov.ky/documents/1170153/0/Money%2BDeclaration%2BForm%2BUpdated%2B2019%2BNew.pdf/487927fb-4eab-9498-14af-89d6145f334e?t=1764020331948#page=1",
+      "checked": "2026-12-04"
     }
   ],
   "HK": [
@@ -13912,6 +14308,17 @@ export const travelRestrictions = {
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-mayotte",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "pending-20261204-fr-overseas-customs-YT",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "When entering Mayotte from a non-EU country, the general passenger allowance for purchases and gifts is €430 from age 15 and €150 under age 15. Separate allowances apply to travelers from mainland France or elsewhere in the EU and to products such as alcohol and tobacco.",
+      "scope": "Mayotte, passenger purchases and gifts from non-EU countries.",
+      "type": "Sourced travel guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-mayotte",
+      "checked": "2026-12-04"
     }
   ],
   "NF": [
@@ -14158,6 +14565,32 @@ export const travelRestrictions = {
       "type": "Sourced travel guidance",
       "authority": "Croatian Customs Administration",
       "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/temporary-import-and-export/6719",
+      "checked": "2026-12-04"
+    }
+  ],
+  "AX": [
+    {
+      "id": "pending-20261204-special-b639818a1e6713c0",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Åland has a separate tax border. Qualifying goods in personal baggage may receive a value allowance of €430 or €300, depending on the transport mode. Confirm the allowance for your journey and separate rules for alcohol, tobacco, food or other regulated products.",
+      "scope": "Åland, personal baggage crossing the tax border.",
+      "type": "Sourced travel guidance",
+      "authority": "Nordic Council of Ministers Info Norden and Finnish Customs",
+      "url": "https://www.norden.org/en/info-norden/customs-regulations-aland",
+      "checked": "2026-12-04"
+    }
+  ],
+  "GU": [
+    {
+      "id": "pending-20261204-new-gu-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a Guam Department of Agriculture entry permit before traveling with a pet. Confirm the required documents and quarantine process for the origin and itinerary. A separate transit permit may apply.",
+      "scope": "Guam, pet entry and any separately applicable transit permit.",
+      "type": "Sourced travel guidance",
+      "authority": "Guam Customs and Quarantine Agency and Department of Agriculture",
+      "url": "https://cqa.guam.gov/pet-import-requirements-3/",
       "checked": "2026-12-04"
     }
   ]
