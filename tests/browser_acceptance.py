@@ -462,6 +462,12 @@ def real_country_journeys(browser, base):
     croatia.get_by_text('Border and baggage rules', exact=True).click()
     expect(croatia.get_by_role('link', name='Croatian Customs Administration')).to_be_visible()
     expect(croatia.get_by_text('Cash declarations at the EU border', exact=True)).to_have_count(0)
+    registration = croatia.get_by_text('In Croatia, covered paid lodging operators register guests in eVisitor within 24 hours', exact=False)
+    expect(registration).to_be_visible()
+    expect(croatia.get_by_role('link', name='Government of Croatia', exact=True)).to_be_visible()
+    expect(cards.first.get_by_text('eVisitor', exact=False)).to_have_count(0)
+    expect(cards.nth(1).get_by_text('eVisitor', exact=False)).to_have_count(0)
+
 
     # Reopen a saved itinerary; changing a traveler's permit flags Needs Refresh.
     page.goto(base + '#saved')
