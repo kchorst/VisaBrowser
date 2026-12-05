@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.26
+# VisaBrowser v0.4.27
 Problem: Route planning, visa checks, and trip prep fail or stall when connectivity drops in transit or remote areas.
 
 Architecture: Offline-first tools combining local LLM + offline wiki/map lookups (TravelAgent), passport-specific entry rules (VisaBrowser), and sourced destination itineraries (Travel-Prep).
@@ -8,6 +8,12 @@ Metric: 100% core lookup and planning capability with zero live network dependen
 **[Launch VisaBrowser on your phone or computer](https://kchorst.github.io/VisaBrowser/)**
 
 VisaBrowser is a mobile-first browser app for comparing tourist entry requirements for one traveler or a group with different passports. **The hosted browser link is the primary product**; no download, account, or installation is required. A secondary, optional Windows local-server package is available for people who prefer to run a copy on their own machine.
+
+## What's new in v0.4.27
+
+Adds or updates 118 sourced travel advisories across 94 destinations from the December 4 before-you-go review. Guidance with unresolved details is marked Check before travel.
+
+See the [release notes](docs/Release-Notes-v0.4.27.md).
 
 ## What's new in v0.4.26
 
