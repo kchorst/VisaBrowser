@@ -1,9 +1,7 @@
 # VisaBrowser v0.4.27
-Problem: Route planning, visa checks, and trip prep fail or stall when connectivity drops in transit or remote areas.
-
-Architecture: Offline-first tools combining local LLM + offline wiki/map lookups (TravelAgent), passport-specific entry rules (VisaBrowser), and sourced destination itineraries (Travel-Prep).
-
-Metric: 100% core lookup and planning capability with zero live network dependency.
+- **Problem:** Travelers with different passports need to compare entry requirements and identify rules requiring confirmation.
+- **Architecture:** A mobile-first browser app compares passport-specific data and can save a data pack for offline use.
+- **Verified scope:** The November 2026 [P2 closeout](docs/verification/P2-CLOSEOUT-2026-11-21.md) screened 5,871 flagged passport–destination pairs; this is not complete verification of all rules.
 
 **[Launch VisaBrowser on your phone or computer](https://kchorst.github.io/VisaBrowser/)**
 
