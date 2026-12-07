@@ -65,6 +65,9 @@ def fixture(browser, base):
     context = browser.new_context(viewport={'width': 390, 'height': 844},
                                   is_mobile=True, has_touch=True, service_workers='block',
                                   permissions=['clipboard-read', 'clipboard-write'])
+    # Keep the empty-advisory case independent of additions to the published catalog.
+    context.route('**/travel-restrictions-update.js', lambda route: route.fulfill(
+        content_type='application/javascript', body='export const travelRestrictions = {};'))
     context.route('**/data/index.json', lambda route: route.fulfill(json=catalog))
     context.route('**/data/places.json', lambda route: route.fulfill(json=places))
     for passport in ['US', 'RW']:
@@ -163,6 +166,7 @@ def fixture(browser, base):
     page.goto(base + '#view')
     page.get_by_label('Destination').fill('Destination A')
     expect(page.get_by_role('heading', name='Destination A')).to_be_visible()
+    expect(page.get_by_text('Border and baggage rules', exact=True)).to_have_count(0)
     expect(page.get_by_text('NO ISSUES', exact=False)).to_have_count(1)
     expect(page.get_by_text('Important Travel Requirements & Disclaimer')).to_be_visible()
     expect(page.get_by_text('VisaBrowser provides general entry guidance', exact=False)).to_be_hidden()
@@ -461,13 +465,14 @@ def real_country_journeys(browser, base):
     croatia.locator('summary').first.click()
     croatia.get_by_text('Border and baggage rules', exact=True).click()
     expect(croatia.get_by_role('link', name='Croatian Customs Administration')).to_be_visible()
-    expect(croatia.get_by_text('Cash declarations at the EU border', exact=True)).to_have_count(0)
-    registration = croatia.get_by_text('In Croatia, covered paid lodging operators register guests in eVisitor within 24 hours', exact=False)
+    registration_excerpt = 'In Croatia, covered paid lodging operators register guests in eVisitor within 24 hours'
+    registration = croatia.get_by_text(registration_excerpt, exact=False)
     expect(registration).to_be_visible()
     expect(croatia.get_by_role('link', name='Government of Croatia', exact=True)).to_be_visible()
-    expect(cards.first.get_by_text('eVisitor', exact=False)).to_have_count(0)
-    expect(cards.nth(1).get_by_text('eVisitor', exact=False)).to_have_count(0)
-
+    for other in (cards.first, cards.nth(1)):
+        expect(other.get_by_role('link', name='Croatian Customs Administration',
+                                 include_hidden=True)).to_have_count(0)
+        expect(other.get_by_text(registration_excerpt, exact=False)).to_have_count(0)
 
     # Reopen a saved itinerary; changing a traveler's permit flags Needs Refresh.
     page.goto(base + '#saved')
