@@ -4,7 +4,7 @@ import { actions, compare, groupDetail, issueLabel, noAdvanceVisa, rank, require
   resultSnapshot, sixMonthsFrom, sourceDelayed, statuses } from './rules.js';
 import { offlineStatus, onlineManifest, saveOffline } from './offline.js';
 import { version } from './version.js';
-import { travelRestrictions } from './travel-restrictions.js';
+import { travelRestrictions } from './travel-restrictions-update.js';
 import { firstScanEntryAlerts } from './first-scan-alerts.js';
 
 const main = document.querySelector('main');
