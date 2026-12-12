@@ -1,4 +1,6 @@
-# VisaBrowser v0.4.31 — User Guide
+# VisaBrowser v0.4.32 — User Guide
+
+Open **Border and baggage rules** in a destination result to see baggage and border advisories with their sources and check dates. A carrier policy applies to the named airline or route. Check your operating carrier for each leg.
 
 In v0.4.7, the UK result reflects the visitor visa and ETA exemption for British National (Overseas) passports. For the reviewed Kenyan results, the stay line shows the eTA exemption window and reminds travelers to confirm the permitted stay on arrival.
 
