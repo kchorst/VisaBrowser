@@ -99,6 +99,17 @@ const additions = {
       "authority": "Tuvalu Penal Code, 2022 Revised Edition",
       "url": "https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1965/1965-0007/1965-0007_2.pdf#page=80",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "review-20261212-r8-tv-before_go-driving_docs",
+      "phase": "before_go",
+      "title": "Driving permits and vehicle documentation",
+      "text": "Section 19 recognizes qualifying foreign licences for visitors within two weeks of arrival, provided the Chief of Police is satisfied that the licence is valid in a country and authorizes driving the vehicle concerned.",
+      "scope": "Visitors driving in Tuvalu on a foreign licence",
+      "type": "Sourced travel guidance",
+      "authority": "Tuvalu legislation, Traffic Act section 19",
+      "url": "https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1952/1952-0002/1952-0002_2.pdf#page=12",
+      "checked": "2026-12-12"
     }
   ],
   "UA": [
@@ -243,6 +254,17 @@ const additions = {
       "authority": "Taiwan Civil Aviation Administration",
       "url": "https://www.caa.gov.tw/Article.aspx?a=4462&lang=1",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261212-rb-tw-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Taiwan’s finance ministry says covered cash and valuables must be presented for customs inspection even when the declaration information was pre-filed online.",
+      "scope": "Departing passengers carrying regulated cash or valuables from Taiwan",
+      "type": "Sourced travel guidance",
+      "authority": "Taiwan Ministry of Finance",
+      "url": "https://www.mof.gov.tw/eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=a842154d9f5840bcb0623dcb8a4c767e",
+      "checked": "2026-12-12"
     }
   ],
   "BY": [
@@ -470,6 +492,17 @@ const additions = {
       "authority": "Anguilla Department of Natural Resources",
       "url": "https://gov.ai/document/nationalresources/CITES%20Application%20Process-%20Anguilla.pdf",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261212-ra-ai-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "American Airlines keeps portable chargers out of checked baggage and restricts large portable power sources.",
+      "scope": "American Airlines services involving Anguilla",
+      "type": "Carrier policy",
+      "authority": "American Airlines",
+      "url": "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html",
+      "checked": "2026-12-12"
     }
   ],
   "GS": [
@@ -544,6 +577,17 @@ const additions = {
       "authority": "Ghana Forestry Commission, CITES Management Authority",
       "url": "https://cites.gov.gh/services",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261212-ra-gh-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Emirates allows one marked power bank under 100 Wh in the cabin, accessible in the seat pocket or under the seat. Onboard use and charging are prohibited.",
+      "scope": "Emirates-operated sectors serving Ghana",
+      "type": "Sourced travel guidance",
+      "authority": "Emirates",
+      "url": "https://www.emirates.com/media-centre/emirates-safety-rules-for-customer-usage-of-power-banks-onboard---now-in-full-effect/",
+      "checked": "2026-12-12"
     }
   ],
   "GQ": [
@@ -609,6 +653,17 @@ const additions = {
       "authority": "Australian DFAT",
       "url": "https://www.smartraveller.gov.au/destinations/asia/cambodia",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261212-ra-kh-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Air Cambodia places removable batteries and power banks in carry-on baggage only. Its table lists separate conditions above 100 Wh and prohibits power banks over 160 Wh.",
+      "scope": "Air Cambodia only",
+      "type": "Sourced travel guidance",
+      "authority": "Air Cambodia",
+      "url": "https://www.aircambodia.com/en/baggage",
+      "checked": "2026-12-12"
     }
   ],
   "CY": [
@@ -648,6 +703,17 @@ const additions = {
       "authority": "Ethiopian Airlines Eritrea site",
       "url": "https://www.ethiopianairlines.com/er/information/baggage-information/restricted-items/restricted-items",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261212-rd-er-before_go-plastics",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "The published rule prohibits importing covered high-density or low-density polyethylene bags with thickness of two millimetres or less.",
+      "scope": "Specified polyethylene bags imported into Eritrea",
+      "type": "Sourced travel guidance",
+      "authority": "Eritrean legal notice 63 of 2002 as archived by FAO, UNEP and IUCN ECOLEX",
+      "url": "https://www.ecolex.org/details/legislation/regulations-to-prohibit-the-production-sale-or-distribution-of-plastic-bags-in-eritrea-ln-no-63-of-2002-lex-faoc042429/",
+      "checked": "2026-12-12"
     }
   ],
   "MM": [
@@ -739,6 +805,17 @@ const additions = {
       "authority": "FLYONE",
       "url": "https://flyone.eu/ro/Before-flights/Security-articles-prohibited",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261212-re-md-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Moldova Customs reports enforcing declaration requirements for specific drones in accompanied baggage at the airport, including in the case of a foreign traveler.",
+      "scope": "Moldova airport baggage cases involving drones subject to declaration",
+      "type": "Sourced travel guidance",
+      "authority": "Customs Service of Moldova",
+      "url": "https://customs.gov.md/en/articles/3910-ro",
+      "checked": "2026-12-12"
     }
   ],
   "PW": [
@@ -895,6 +972,364 @@ const additions = {
       "authority": "Ryanair",
       "url": "https://help.ryanair.com/hc/en-gb/articles/12890774807569-What-items-are-permitted-on-board",
       "checked": "2026-12-11"
+    }
+  ],
+  "ML": [
+    {
+      "id": "review-20261212-ra-ml-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Royal Air Maroc lists a maximum of two power banks per passenger in the cabin. Its route site lists flights from Bamako.",
+      "scope": "Royal Air Maroc-operated flights serving Mali",
+      "type": "Sourced travel guidance",
+      "authority": "Royal Air Maroc",
+      "url": "https://www.royalairmaroc.com/cm-en/baggage-information",
+      "checked": "2026-12-12"
+    }
+  ],
+  "NI": [
+    {
+      "id": "review-20261212-ra-ni-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Avianca allows a maximum of two power banks, carried with the passenger in the cabin. The airline lists flights serving Managua.",
+      "scope": "Avianca-operated flights serving Nicaragua",
+      "type": "Sourced travel guidance",
+      "authority": "Avianca",
+      "url": "https://ayuda.avianca.com/hc/en-us/articles/13522878045467-What-items-should-I-carry-in-my-carry-on-baggage",
+      "checked": "2026-12-12"
+    }
+  ],
+  "AM": [
+    {
+      "id": "review-20261212-ra-am-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Armenian Customs’ guide lists adult traveler concessions including 200 cigarettes or 200 heated tobacco sticks as alternatives, with separate limits for cigars and tobacco.",
+      "scope": "Armenia customs baggage concessions, travelers age 18 or older",
+      "type": "Sourced travel guidance",
+      "authority": "Armenia State Revenue Committee",
+      "url": "https://src.am/storage/menu_contents_266/tv_without_payment_taxes_670fb8cf8e06c.pdf#page=3",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261212-rb-am-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Armenian Customs distinguishes listed or registered civil radio-electronic and high-frequency devices from equipment that may need specific authorization. Check the exact model, frequency, and any temporary import paperwork before carrying specialized gear.",
+      "scope": "Armenia entry with specialist personal-use radio equipment",
+      "type": "Sourced travel guidance",
+      "authority": "Armenia State Revenue Committee",
+      "url": "https://src.am/storage/menu_contents_266/tv_non_personal_goods_670fb8cf91c62.pdf#page=13",
+      "checked": "2026-12-12"
+    }
+  ],
+  "CW": [
+    {
+      "id": "review-20261212-ra-cw-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Curaçao Customs distinguishes tax-free tobacco allowances for residents and nonresidents. Its guide lists up to 200 cigarettes or 125 g of smoking tobacco for nonresidents as alternatives.",
+      "scope": "Curaçao arrivals, nonresident tobacco allowance",
+      "type": "Sourced travel guidance",
+      "authority": "Douane Curaçao",
+      "url": "https://douane.cw/wp-content/uploads/2019/05/Aiport_folder_DUTCH_2.pdf#page=1",
+      "checked": "2026-12-12"
+    }
+  ],
+  "BD": [
+    {
+      "id": "review-20261212-ra-bd-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Bangladesh’s import-policy amendment lists e-cigarettes and electronic nicotine delivery systems as prohibited imports. Confirm personal baggage and transit applicability before packing.",
+      "scope": "Bangladesh, published import prohibition",
+      "type": "Sourced travel guidance",
+      "authority": "Bangladesh Ministry of Commerce, SRO 426 of 2024",
+      "url": "https://www.dpp.gov.bd/upload_file/gazettes/56596_41334.pdf",
+      "checked": "2026-12-12"
+    }
+  ],
+  "VC": [
+    {
+      "id": "review-20261212-ra-vc-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "American Airlines allows up to two portable chargers per passenger, each up to 100 Wh, with cabin stowage and use restrictions.",
+      "scope": "American Airlines-operated sectors serving Saint Vincent",
+      "type": "Sourced travel guidance",
+      "authority": "American Airlines",
+      "url": "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html",
+      "checked": "2026-12-12"
+    }
+  ],
+  "IR": [
+    {
+      "id": "review-20261212-ra-ir-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Turkish Airlines permits up to two power banks per passenger in the cabin, up to 100 Wh each for lithium-ion units or up to 2 g lithium metal.",
+      "scope": "Turkish Airlines-operated sectors serving Iran when operating",
+      "type": "Sourced travel guidance",
+      "authority": "Turkish Airlines",
+      "url": "https://www.turkishairlines.com/en-us/any-questions/restrictions/",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261212-re-ir-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "France's foreign ministry strongly advises travelers against taking a drone to Iran and against capturing images with one there.",
+      "scope": "Iran drone carriage risk in French consular advice",
+      "type": "Government travel advisory",
+      "authority": "France Ministry for Europe and Foreign Affairs",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/iran/conseils-aux-voyageurs-informations-utiles",
+      "checked": "2026-12-12"
+    }
+  ],
+  "WS": [
+    {
+      "id": "review-20261212-ra-ws-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Fiji's aviation bulletin requires power banks in carry-on and limits them to two per person. Apply this only to sectors governed by Fiji rules, such as a departure from Fiji to Samoa.",
+      "scope": "Fiji-regulated flight sectors on Samoa itineraries",
+      "type": "Sourced travel guidance",
+      "authority": "Civil Aviation Authority of Fiji",
+      "url": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Aviation-Safety-Bulletin-Qtr-2-2026.pdf#page=17",
+      "checked": "2026-12-12"
+    }
+  ],
+  "AD": [
+    {
+      "id": "review-20261212-ra-ad-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Iberia limits portable chargers to two per passenger, each up to 100 Wh. Check the operating airline for a flight into Spain or France used to reach Andorra.",
+      "scope": "Iberia sectors on an itinerary to Andorra",
+      "type": "Sourced travel guidance",
+      "authority": "Iberia",
+      "url": "https://www.iberia.com/es/luggage/hand-luggage/?language=en",
+      "checked": "2026-12-12"
+    }
+  ],
+  "GI": [
+    {
+      "id": "review-20261212-ra-gi-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "British Airways permits up to two power banks up to 100 Wh each within its spare battery allowance. Carry them in cabin baggage and protect against short circuits.",
+      "scope": "British Airways-operated flights serving Gibraltar",
+      "type": "Carrier policy",
+      "authority": "British Airways",
+      "url": "https://www.britishairways.com/content/information/baggage-essentials/liquids-and-restrictions",
+      "checked": "2026-12-12"
+    }
+  ],
+  "DM": [
+    {
+      "id": "review-20261212-ra-dm-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "American Airlines lists a maximum of two power banks rated up to 100 Wh each in carry-on baggage.",
+      "scope": "American Airlines-operated flights serving Dominica",
+      "type": "Carrier policy",
+      "authority": "American Airlines",
+      "url": "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html?locale=en_US",
+      "checked": "2026-12-12"
+    }
+  ],
+  "TO": [
+    {
+      "id": "review-20261212-ra-to-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "ICAO’s 2026 Technical Instructions addendum limits passengers to two power banks, requires cabin carriage and short-circuit protection, and prohibits recharging a power bank in flight.",
+      "scope": "International passenger air journeys to and from Tonga",
+      "type": "Sourced travel guidance",
+      "authority": "International Civil Aviation Organization",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
+      "checked": "2026-12-12"
+    }
+  ],
+  "YE": [
+    {
+      "id": "review-20261212-ra-ye-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "ICAO’s 2026 Technical Instructions addendum limits passengers to two power banks, requires cabin carriage and short-circuit protection, and prohibits recharging a power bank in flight.",
+      "scope": "International passenger air journeys to and from Yemen",
+      "type": "Sourced travel guidance",
+      "authority": "International Civil Aviation Organization",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
+      "checked": "2026-12-12"
+    }
+  ],
+  "PS": [
+    {
+      "id": "review-20261212-ra-ps-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "The ICAO 2026 Technical Instructions addendum limits passengers to two cabin power banks, with short-circuit protection and no recharging of the power bank during flight.",
+      "scope": "International flight segments used to reach the Palestinian Territories via regional airports",
+      "type": "Sourced travel guidance",
+      "authority": "International Civil Aviation Organization",
+      "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
+      "checked": "2026-12-12"
+    }
+  ],
+  "AQ": [
+    {
+      "id": "review-20261212-ra-aq-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "The program requires power banks in carry-on baggage or on the person and prohibits their use during flight.",
+      "scope": "Australian Antarctic Program intercontinental passenger flights",
+      "type": "Sourced travel guidance",
+      "authority": "Australian Antarctic Program",
+      "url": "https://www.antarctica.gov.au/antarctic-operations/travel-and-logistics/aviation/intercontinental-operations/passenger-flight-information/",
+      "checked": "2026-12-12"
+    }
+  ],
+  "FK": [
+    {
+      "id": "review-20261212-ra-fk-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "The RAF publishes power-bank carriage restrictions and says any use to charge devices is under crew direction and must be monitored.",
+      "scope": "RAF passenger service into or out of Mount Pleasant",
+      "type": "Sourced travel guidance",
+      "authority": "Royal Air Force Mount Pleasant Complex",
+      "url": "https://www.raf.mod.uk/our-organisation/stations/mount-pleasant-complex/passenger-info1/?pubDate=20260506",
+      "checked": "2026-12-12"
+    }
+  ],
+  "LA": [
+    {
+      "id": "review-20261212-ra-la-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "Lao Airlines lists power banks with individually protected spare batteries in carry-on only. Remove them from bags before gate-checking.",
+      "scope": "Lao Airlines dangerous-goods guidance",
+      "type": "Carrier policy",
+      "authority": "Lao Airlines",
+      "url": "https://www.laoairlines.com/dangerous-goods/",
+      "checked": "2026-12-12"
+    }
+  ],
+  "CU": [
+    {
+      "id": "review-20261212-ra-cu-before_go-power_bank_air",
+      "phase": "before_go",
+      "title": "Power banks and lithium batteries: flight route, carrier, safety and markings",
+      "text": "FAA guidance requires power banks and spare lithium batteries in carry-on baggage, with gate-checked baggage emptied of those devices.",
+      "scope": "U.S.-regulated Cuba flight segments",
+      "type": "Sourced travel guidance",
+      "authority": "U.S. Federal Aviation Administration",
+      "url": "https://www.faa.gov/newsroom/lithium-batteries-baggage",
+      "checked": "2026-12-12"
+    }
+  ],
+  "CD": [
+    {
+      "id": "review-20261212-rb-cd-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "DRC Customs tells departing travelers to present a Ministry of Culture export authorization for covered art, craft and ethnographic items. It describes a separate temporary authorization for qualifying cultural heritage goods.",
+      "scope": "Democratic Republic of the Congo outbound cultural goods",
+      "type": "Sourced travel guidance",
+      "authority": "DRC Directorate General of Customs and Excise",
+      "url": "https://douane.gouv.cd/particulier/vous-voyagez/biens-culturels/",
+      "checked": "2026-12-12"
+    }
+  ],
+  "HR": [
+    {
+      "id": "review-20261212-rb-hr-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Croatian Customs allows eligible visitors resident outside the EU to temporarily bring personal items such as cameras and laptops with duty relief, subject to re-export and the stated declaration procedure.",
+      "scope": "Croatia temporary admission into the EU for eligible non-EU residents",
+      "type": "Sourced travel guidance",
+      "authority": "Croatia Customs Administration",
+      "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/temporary-import-and-export/6719",
+      "checked": "2026-12-12"
+    }
+  ],
+  "BA": [
+    {
+      "id": "review-20261212-rb-ba-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "The Federation's culture ministry publishes an approval procedure for export permits for works of art and antiques. Ask before taking protected objects out.",
+      "scope": "Works of art and antiques under Federation of Bosnia and Herzegovina export procedures",
+      "type": "Sourced travel guidance",
+      "authority": "Federal Ministry of Culture and Sport",
+      "url": "https://fmks.gov.ba/en/documents/rulebook-on-the-procedure-for-granting-approvals-for-the-issuance-of-permits-for-the-export-of-works-of-art-and-antiques/",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261212-re-ba-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The ministry describes permits and trade controls for listed wildlife species, including covered parts and derivatives that may be found in souvenirs.",
+      "scope": "CITES-controlled wildlife materials moving into or out of Bosnia and Herzegovina",
+      "type": "Sourced travel guidance",
+      "authority": "Bosnia and Herzegovina Ministry of Foreign Trade and Economic Relations",
+      "url": "https://mvteo.vijeceministara.gov.ba/bs/cites",
+      "checked": "2026-12-12"
+    }
+  ],
+  "MZ": [
+    {
+      "id": "review-20261212-rb-mz-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Mozambique's cultural industries institute lists a regulation governing licences for export of works of art and handicrafts. Check whether your item needs export authorization.",
+      "scope": "Works of art and handicrafts exported from Mozambique",
+      "type": "Sourced travel guidance",
+      "authority": "Mozambique National Institute of Cultural and Creative Industries",
+      "url": "https://inicc.gov.mz/en/decretos",
+      "checked": "2026-12-12"
+    }
+  ],
+  "MW": [
+    {
+      "id": "review-20261212-rb-mw-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "The Act provides for import restrictions on publications, pictures and certain other material falling within its prohibited categories.",
+      "scope": "Malawi imports of legally prohibited publications and certain other content",
+      "type": "Sourced travel guidance",
+      "authority": "Malawi Trade Portal, Censorship and Control of Entertainments Act",
+      "url": "https://portal.trade.gov.mw/upload/files/Censorship%20%26%20Control%20of%20Entertainment%20Act--SECTION%2023_.pdf#page=15",
+      "checked": "2026-12-12"
+    }
+  ],
+  "GW": [
+    {
+      "id": "review-20261212-re-gw-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Guinea-Bissau Customs lists 200 cigarettes or 200 g of tobacco among its passenger duty-free alternatives and instructs travelers to declare amounts above the applicable limits.",
+      "scope": "Guinea-Bissau passenger tobacco allowance",
+      "type": "Sourced travel guidance",
+      "authority": "Guinea-Bissau Directorate-General of Customs",
+      "url": "https://dga.mef.gw/viajar-para-guine-bissau",
+      "checked": "2026-12-12"
+    }
+  ],
+  "NR": [
+    {
+      "id": "review-20261212-re-nr-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Nauru’s published rules and related form establish a drone import permit tied to the specified shipment for presentation to customs.",
+      "scope": "Drone imports into Nauru by sea or air",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Nauru Gazette",
+      "url": "https://www.nauru.gov.nr/media/133682/gazette_177_-20.pdf#page=9",
+      "checked": "2026-12-12"
     }
   ]
 };
