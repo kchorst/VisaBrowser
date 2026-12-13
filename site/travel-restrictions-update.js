@@ -298,6 +298,28 @@ const additions = {
       "authority": "Taiwan Ministry of Finance",
       "url": "https://www.mof.gov.tw/eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=a842154d9f5840bcb0623dcb8a4c767e",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r5-tw-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Taroko’s official FAQ explains separate park-entry and police mountain-entry permits for routes where both apply.",
+      "scope": "Applicable Taiwanese national park and mountain routes",
+      "type": "Sourced travel guidance",
+      "authority": "Taroko National Park",
+      "url": "https://www.taroko.gov.tw/en/listicle/faq/519",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-tw-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Taipei Customs says protected wildlife and its products may not be imported or exported by passengers without a CITES permit.",
+      "scope": "Travelers moving protected wildlife or its products into or out of Taiwan",
+      "type": "Sourced travel guidance",
+      "authority": "Taipei Customs",
+      "url": "https://web.customs.gov.tw/etaipei/singlehtml/1367?cntId=cus12_86127_1367",
+      "checked": "2026-12-13"
     }
   ],
   "BY": [
@@ -682,6 +704,17 @@ const additions = {
       "authority": "US Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.lby.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r7-ly-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Libya’s decision restricts hunting, possession, trade and certain cross-border movements for covered wild animals and birds.",
+      "scope": "Trade in covered wild animals and birds in Libya",
+      "type": "Sourced travel guidance",
+      "authority": "Libyan Ministry of Environment decision, via FAOLEX",
+      "url": "https://www.fao.org/faolex/ar/documents/LEX-FAOC242843/minister-of-environment-decision-no-1046-of-2024-establishin-lby-2024",
+      "checked": "2026-12-13"
     }
   ],
   "TC": [
@@ -729,6 +762,17 @@ const additions = {
       "type": "Sourced travel guidance",
       "authority": "Angkor Enterprise",
       "url": "https://www.angkorenterprise.gov.kh/en/group-help-center/6837c62019ea3a8905440140/help-center?id=682d4cc694e04eb3eb8fc946",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-kh-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Cambodia’s restricted-goods schedule says toy drones classified under subheading 9503.00.99 require authorization from the Ministries of National Defense and Post and Telecommunications.",
+      "scope": "Cambodia import of toy drones in the named tariff classification",
+      "type": "Sourced travel guidance",
+      "authority": "Cambodia General Department of Customs and Excise, restricted-goods schedule",
+      "url": "https://tools.customs.gov.kh/documents/reader/16357/17170663763358226/THE%20ENFORCEMENT%20OF%20THE%20LIST%20OF%20PROHIBETED%20AND%20RESTRICTED%20GOODS#page=108",
       "checked": "2026-12-13"
     }
   ],
@@ -858,6 +902,28 @@ const additions = {
       "authority": "Air France",
       "url": "https://wwws.airfrance.fr/en/information/bagages/popin_produits-interdits-et-reglementes/produits-interdits-et-reglementes-3",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r7-gn-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The ministry’s veterinary services guide specifies vaccination booklets for animals entering or leaving and describes an application through the national veterinary authority.",
+      "scope": "Republic of Guinea animal border paperwork",
+      "type": "Sourced travel guidance",
+      "authority": "Guinea Ministry of Agriculture and Livestock",
+      "url": "https://magel.gov.gn/wp-content/uploads/2023/02/Identification-des-services-offert-par-le-MAGEL-aux-citoyens.pdf#page=6",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-gn-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "CITES maintains a recommendation to suspend commercial trade with Guinea in specimens of all listed species. Travelers should check the item’s listing, noncommercial treatment and authorizations before buying or carrying it across borders.",
+      "scope": "Republic of Guinea, CITES commercial trade recommendation",
+      "type": "Sourced travel guidance",
+      "authority": "CITES Secretariat, notification 2023/128",
+      "url": "https://cites.org/sites/default/files/notifications/E-Notif-2023-128.pdf#page=1",
+      "checked": "2026-12-13"
     }
   ],
   "MD": [
@@ -919,6 +985,39 @@ const additions = {
       "authority": "Qatar Airways",
       "url": "https://www.qatarairways.com/tradeportal/en-us/news-updates/2023/Restrictions-on-the-carriage-of-power-banks.html",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r5-iq-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The Kurdistan Region portal publishes entry document and visa requirements for its territory.",
+      "scope": "Kurdistan Region of Iraq only",
+      "type": "Sourced travel guidance",
+      "authority": "Kurdistan Regional Government",
+      "url": "https://visit.gov.krd/travel-to-kri",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-iq-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "The US State Department says travelers may not enter Iraq with drones through an airport.",
+      "scope": "Iraq airport passenger entry with drones",
+      "type": "Government travel advisory",
+      "authority": "US Department of State",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-iq-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "USDA APHIS posts pet travel instructions from the US to Iraq, including a health certificate and no USDA endorsement requirement under the published procedure.",
+      "scope": "Covered pet movements from the United States to Iraq",
+      "type": "Sourced travel guidance",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-iraq",
+      "checked": "2026-12-13"
     }
   ],
   "BB": [
@@ -1030,6 +1129,17 @@ const additions = {
       "authority": "Air France",
       "url": "https://wwws.airfrance.dj/information/bagages/produits-interdits-et-reglementes",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r7-dj-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Article 8 prohibits the capture, trade and export of coral and the collection of shells, with the decree addressing scientific activity separately.",
+      "scope": "Protected wildlife products and souvenirs in Djibouti",
+      "type": "Sourced travel guidance",
+      "authority": "Djibouti Official Gazette",
+      "url": "https://www.journalofficiel.dj/texte-juridique/decret-n2004-0065-pr-mhueat-portant-protection-de-la-biodiversite/",
+      "checked": "2026-12-13"
     }
   ],
   "HN": [
@@ -1271,6 +1381,17 @@ const additions = {
       "authority": "International Civil Aviation Organization",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r7-to-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The traveler page lists adult alcohol alternatives of 2.25 L spirits, 4.5 L wine or 4.5 L beer, and 250 g for tobacco products. Verify the separate cigar and cigarette counts before packing.",
+      "scope": "Tonga arrivals, adult tobacco and alcohol allowances",
+      "type": "Sourced travel guidance",
+      "authority": "Tonga Ministry of Revenue and Customs",
+      "url": "https://www.revenue.gov.to/duty-%20free-allowances",
+      "checked": "2026-12-13"
     }
   ],
   "YE": [
@@ -1347,6 +1468,28 @@ const additions = {
       "authority": "Lao Trade Portal and Department of Civil Aviation",
       "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1861",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-la-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Laos publishes an animal health certificate specifically for importing dogs and cats.",
+      "scope": "Dogs and cats imported into Laos",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Trade Portal",
+      "url": "https://www.laotradeportal.gov.la/en-gb/search-form/view/45",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-la-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The government’s trade portal lists an import prohibition for the covered wild fauna in its CITES Type I measure.",
+      "scope": "Covered wildlife imports into Laos",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Trade Portal",
+      "url": "https://laotradeportal.gov.la/en-gb/search-measure/view/894",
+      "checked": "2026-12-13"
     }
   ],
   "CU": [
@@ -1373,6 +1516,28 @@ const additions = {
       "authority": "DRC Directorate General of Customs and Excise",
       "url": "https://douane.gouv.cd/particulier/vous-voyagez/biens-culturels/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r7-cd-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "The Democratic Republic of the Congo publishes an international sanitary certificate service for domestic animals. Confirm the certificate the veterinary authorities require for the pet’s itinerary.",
+      "scope": "Domestic animals traveling to or from the Democratic Republic of the Congo",
+      "type": "Sourced travel guidance",
+      "authority": "Democratic Republic of the Congo public services catalogue",
+      "url": "https://servicepublic.gouv.cd/service/4129",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r7-cd-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "The Democratic Republic of the Congo customs authority publishes border requirements for protected plant and animal species and specimens. Check permits before bringing protected wildlife products across the border.",
+      "scope": "Protected species, specimens and derived goods crossing Democratic Republic of the Congo borders",
+      "type": "Sourced travel guidance",
+      "authority": "Democratic Republic of the Congo Directorate General of Customs and Excise",
+      "url": "https://douane.gouv.cd/particulier/vous-voyagez/especes-protegees-de-faune-et-de-flore-et-vegetaux/",
+      "checked": "2026-12-13"
     }
   ],
   "HR": [
@@ -1423,6 +1588,17 @@ const additions = {
       "authority": "Mozambique National Institute of Cultural and Creative Industries",
       "url": "https://inicc.gov.mz/en/decretos",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r7-mz-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Mozambique's conservation administration describes CITES permits for import, export or re-export of listed specimens.",
+      "scope": "Mozambique protected-specimen border documentation",
+      "type": "Sourced travel guidance",
+      "authority": "Mozambique National Administration of Conservation Areas",
+      "url": "https://www.anac.gov.mz/turismo/turismo-cinegetico/",
+      "checked": "2026-12-13"
     }
   ],
   "MW": [
@@ -1547,6 +1723,17 @@ const additions = {
       "authority": "Brunei Department of Civil Aviation",
       "url": "https://www.dca.gov.bn/Forms/Registration%20Operation%20Guidelines%20for%20UA%20Drone.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r5-bn-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The government portal lists a park entry-pass application and a separate travel-agent permit application.",
+      "scope": "Visits to Ulu Temburong National Park",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Brunei Darussalam",
+      "url": "https://www.gov.bn/services/Home.aspx/?lang=en",
+      "checked": "2026-12-13"
     }
   ],
   "AG": [
@@ -1650,6 +1837,136 @@ const additions = {
       "type": "Sourced travel guidance",
       "authority": "Nigeria Customs Service, CET Schedule 4 absolute import prohibitions",
       "url": "https://customs.gov.ng/wp-content/uploads/2025/12/CET-Schedules.pdf#page=5",
+      "checked": "2026-12-13"
+    }
+  ],
+  "MH": [
+    {
+      "id": "review-20261213-r7-mh-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "USDA publishes health certificate guidance for pets traveling from the United States to the Marshall Islands. Obtain the applicable permit and certificate before travel.",
+      "scope": "Dogs and cats traveling from the United States to the Marshall Islands",
+      "type": "Government travel advisory",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-marshall-islands",
+      "checked": "2026-12-13"
+    }
+  ],
+  "UZ": [
+    {
+      "id": "review-20261213-r7-uz-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Uzbekistan publishes separate authorization guidance for importing and exporting wild animals and their parts and products. Verify the CITES procedure for a listed specimen before travel.",
+      "scope": "Regulated wildlife items crossing Uzbekistan’s border",
+      "type": "Sourced travel guidance",
+      "authority": "Uzbekistan Ministry of Justice information service",
+      "url": "https://advice.adliya.uz/ru/document/409",
+      "checked": "2026-12-13"
+    }
+  ],
+  "PN": [
+    {
+      "id": "review-20261213-r7-pn-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Pitcairn's Biosecurity Ordinance establishes prohibited and controlled import classes and allows the Chief Biosecurity Officer to specify licensing and clearance conditions for regulated articles.",
+      "scope": "Pitcairn Islands import clearance for regulated animals",
+      "type": "Sourced travel guidance",
+      "authority": "Government of the Pitcairn Islands",
+      "url": "https://static1.squarespace.com/static/6526ff6fef608a3828c13d05/t/65e7ca6ff9453c3a0135d826/1709689480959/2024-03-03_Biosecurity_Ordinance_signed_and_dated_with_legal_report.pdf#page=10",
+      "checked": "2026-12-13"
+    }
+  ],
+  "KN": [
+    {
+      "id": "review-20261213-r7-kn-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Section 34 provides a conditional exemption for legally acquired noncommercial personal effects consisting of dead specimens, parts or derivatives already exempt under CITES and compliant with regulations.",
+      "scope": "CITES-listed wildlife souvenirs and personal effects imported or exported by travellers",
+      "type": "Sourced travel guidance",
+      "authority": "Saint Kitts and Nevis Law Commission",
+      "url": "https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2020/Ch-11_08-International-trade-in-wild-Fauna-and-Flora-Act.pdf",
+      "checked": "2026-12-13"
+    }
+  ],
+  "ET": [
+    {
+      "id": "review-20261213-r7-et-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The proclamation makes importing electronic nicotine delivery systems and related cigarette-like technology punishable. The cited clause provides no explicit traveller exemption.",
+      "scope": "Import of electronic nicotine delivery systems and related cigarette-like products into Ethiopia",
+      "type": "Sourced travel guidance",
+      "authority": "Ethiopian Food and Drug Authority, Federal Negarit Gazette",
+      "url": "https://www.efda.gov.et/wp-content/uploads/2020/06/Food-and-Medicine-Administration-Proclamation-1112.pdf#page=70",
+      "checked": "2026-12-13"
+    }
+  ],
+  "MO": [
+    {
+      "id": "review-20261213-r8-mo-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Macao Customs states that outgoing travelers must submit a cash or bearer-instrument declaration form if requested by the customs officer.",
+      "scope": "Macao departure cash and bearer negotiable instrument declarations",
+      "type": "Sourced travel guidance",
+      "authority": "Macao Customs Service",
+      "url": "https://www.customs.gov.mo/download/form/en_SA213.pdf#page=2",
+      "checked": "2026-12-13"
+    }
+  ],
+  "PM": [
+    {
+      "id": "review-20261213-r8-pm-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Saint-Pierre-et-Miquelon Customs requires vessel operators to contact Customs and provide a departure manifest for covered maritime departures.",
+      "scope": "Departing vessels from Saint-Pierre-et-Miquelon",
+      "type": "Sourced travel guidance",
+      "authority": "Saint-Pierre-et-Miquelon Customs",
+      "url": "https://www.douane975.fr/navigation-maritime/",
+      "checked": "2026-12-13"
+    }
+  ],
+  "LI": [
+    {
+      "id": "review-20261213-r8-li-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Liechtenstein is within the Swiss customs territory. Swiss federal customs handles export clearance under the customs treaty, so verify controls and documentation if departing that common customs territory with a restricted item.",
+      "scope": "Liechtenstein departures across the Swiss customs territory’s external border",
+      "type": "Sourced travel guidance",
+      "authority": "Liechtenstein National Administration",
+      "url": "https://www.llv.li/en/individuals/mobility-travel-and-abroad/border-crossing-and-goods-traffic",
+      "checked": "2026-12-13"
+    }
+  ],
+  "VE": [
+    {
+      "id": "review-20261213-r8-ve-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "The published tariff decree prohibits the import and transit of pornographic material.",
+      "scope": "Venezuela import and transit of covered pornographic material",
+      "type": "Sourced travel guidance",
+      "authority": "Venezuelan Official Gazette, issue 6.804",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2024-04-24_Gaceta_Oficial_de_Venezuela_%28Extraordinaria%29.pdf#page=4",
+      "checked": "2026-12-13"
+    }
+  ],
+  "EC": [
+    {
+      "id": "review-20261213-r8-ec-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Ecuador Customs lists one drone, new or used, valued up to USD 1,000 as a personal effect in the covered air passenger process.",
+      "scope": "Passenger air baggage entering Ecuador",
+      "type": "Sourced travel guidance",
+      "authority": "Ecuador National Customs Service",
+      "url": "https://www.aduana.gob.ec/servicio-al-ciudadano/viajeros-por-via-aerea/",
       "checked": "2026-12-13"
     }
   ]
