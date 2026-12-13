@@ -123,6 +123,39 @@ const additions = {
       "authority": "Ministry of Foreign Affairs of Ukraine; foreign national legal status law, Article 16",
       "url": "https://mfa.gov.ua/consul/foreigners/entry-and-stay/pravila-vyizdu-ta-perebuvannya-v-ukrayini",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "review-20261213-r3-ua-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ukraine's government service portal publishes a process for permits or certificates for import, export and re-export of covered wild fauna and flora specimens.",
+      "scope": "Ukraine CITES documents for covered specimens",
+      "type": "Sourced travel guidance",
+      "authority": "Ukraine Diia services portal",
+      "url": "https://guide.diia.gov.ua/view/dozvil-na-import-ta-eksport-zrazkiv-vydiv-dykoi-fauny-i-flory-sertyfikata-na-peresuvni-vystavky-reeksport-ta-introduktsiiu-z-mor-d4127234-2d4f-4dd1-a328-7b6e172f3b7a",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r4-ua-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Ukraine's Customs training department describes controls against illegal export of cultural property across the state border.",
+      "scope": "Ukraine outbound cultural property controls",
+      "type": "Sourced travel guidance",
+      "authority": "Ukraine State Customs Service training department",
+      "url": "https://dspkz.customs.gov.ua/en/movement-of-cultural-values-across-the-state-border-of-ukraine-what-to-pay-attention-to-when-performing-customs-control/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r4-ua-before_go-electronics",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Ukraine Customs publishes guidance distinguishing personal phones from new purchases subject to general traveler allowances and declaration rules.",
+      "scope": "Ukraine accompanied passenger mobile phones",
+      "type": "Sourced travel guidance",
+      "authority": "State Customs Service of Ukraine",
+      "url": "https://customs.gov.ua/news/zagalne-20/post/planuiete-pridbati-novii-iphone-shcho-potribno-znati-pro-iogo-vvezennia-v-ukrayinu-2989",
+      "checked": "2026-12-13"
     }
   ],
   "UG": [
@@ -540,6 +573,17 @@ const additions = {
       "authority": "Eswatini legislation, Proscribed Publications Act via EswatiniLII",
       "url": "https://eswatinilii.org/akn/sz/act/1968/17/eng%401998-12-01",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r3-sz-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Eswatini Revenue Service publishes tobacco and alcohol allowances for personal imports by bona fide travelers coming from outside the customs union.",
+      "scope": "Personal customs allowances on entry to Eswatini from outside the Southern African Customs Union",
+      "type": "Sourced travel guidance",
+      "authority": "Eswatini Revenue Service",
+      "url": "https://ers.org.sz/CustomExcise/GeneralRules",
+      "checked": "2026-12-13"
     }
   ],
   "KZ": [
@@ -601,6 +645,17 @@ const additions = {
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/equatorial-guinea",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r1-gq-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Canadian consular guidance identifies a security permit requirement for visits to these three areas.",
+      "scope": "Visitors planning travel to Moka, Pico Basilé or San Antonio de Ureca on Bioko Island",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/equatorial-guinea",
+      "checked": "2026-12-13"
     }
   ],
   "PY": [
@@ -664,6 +719,17 @@ const additions = {
       "authority": "Air Cambodia",
       "url": "https://www.aircambodia.com/en/baggage",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r1-kh-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The official site offers a dated Angkor Pass for entry, available through its digital ticketing service or official ticket office.",
+      "scope": "Admission to Angkor visitor sites covered by the Angkor Pass in Cambodia",
+      "type": "Sourced travel guidance",
+      "authority": "Angkor Enterprise",
+      "url": "https://www.angkorenterprise.gov.kh/en/group-help-center/6837c62019ea3a8905440140/help-center?id=682d4cc694e04eb3eb8fc946",
+      "checked": "2026-12-13"
     }
   ],
   "CY": [
@@ -816,6 +882,17 @@ const additions = {
       "authority": "Customs Service of Moldova",
       "url": "https://customs.gov.md/en/articles/3910-ro",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r1-md-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Border Police says nonresidents need an access permit for the covered border area. The permit identifies the authorized sector, dates and activities.",
+      "scope": "Nonresidents of designated Moldovan border areas",
+      "type": "Sourced travel guidance",
+      "authority": "Moldovan Border Police",
+      "url": "https://www.border.gov.md/en/en/border-zone-access",
+      "checked": "2026-12-13"
     }
   ],
   "PW": [
@@ -855,6 +932,17 @@ const additions = {
       "authority": "British Airways",
       "url": "https://www.britishairways.com/content/information/baggage-essentials/liquids-and-restrictions",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r3-bb-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Barbados’s Telecommunications Unit publishes a temporary exemption process for visiting drone owners and instructs applicants to declare their drone to a customs officer at entry.",
+      "scope": "Temporary visitor drones entering Barbados",
+      "type": "Sourced travel guidance",
+      "authority": "Barbados Telecommunications Unit",
+      "url": "https://www.telecoms.gov.bb/indexe9ba.html?catid=8%3Apages&id=95%3Adrones-how-to-apply-for-a-temporary-exemption&option=com_content&view=article",
+      "checked": "2026-12-13"
     }
   ],
   "CV": [
@@ -894,6 +982,17 @@ const additions = {
       "authority": "LATAM Airlines",
       "url": "https://www.latamairlines.com/us/en/help-center/faq/baggage/restricted-articles/restricted-cabin",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r4-bo-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Bolivia’s passenger baggage guide lists books, magazines and printed matter among items that may be brought in accompanied baggage, including business travelers’ promotional documents.",
+      "scope": "Bolivia accompanied baggage, ordinary printed matter",
+      "type": "Sourced travel guidance",
+      "authority": "Bolivia National Customs",
+      "url": "https://www.aduana.gob.bo/sites/default/files/orientacionAduanera/RegimenViajeros.pdf#page=2",
+      "checked": "2026-12-13"
     }
   ],
   "SD": [
@@ -907,6 +1006,17 @@ const additions = {
       "authority": "International Civil Aviation Organization (ICAO)",
       "url": "https://www.icao.int/sites/default/files/publications/DocSeries/9284_2025_2026_add_01_en.pdf#page=4",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "review-20261213-r3-sd-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Canada advises that importing alcohol into Sudan is prohibited.",
+      "scope": "Alcohol in passenger baggage to Sudan",
+      "type": "Government travel advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/sudan",
+      "checked": "2026-12-13"
     }
   ],
   "DJ": [
@@ -1061,6 +1171,17 @@ const additions = {
       "authority": "American Airlines",
       "url": "https://www.aa.com/web/i18n/travel-info/baggage/restricted-items.html",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r1-vc-before_go-area_permits",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "The government says visitors can pay Tobago Cays Marine Park user and mooring fees online before arrival.",
+      "scope": "Tobago Cays Marine Park visitor and mooring fees",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Saint Vincent and the Grenadines",
+      "url": "https://www.gov.vc/index.php/media-center/2814-tobago-cays-marine-park-launches-electronic-payment-system",
+      "checked": "2026-12-13"
     }
   ],
   "IR": [
@@ -1215,6 +1336,17 @@ const additions = {
       "authority": "Lao Airlines",
       "url": "https://www.laoairlines.com/dangerous-goods/",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "review-20261213-r3-la-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Laos requires the Department of Civil Aviation’s permission to import drones weighing more than 200 g, including for personal use.",
+      "scope": "Lao PDR, import of drones over 200 g",
+      "type": "Sourced travel guidance",
+      "authority": "Lao Trade Portal and Department of Civil Aviation",
+      "url": "https://www.laotradeportal.gov.la/en-gb/site/display/1861",
+      "checked": "2026-12-13"
     }
   ],
   "CU": [
@@ -1330,6 +1462,195 @@ const additions = {
       "authority": "Government of Nauru Gazette",
       "url": "https://www.nauru.gov.nr/media/133682/gazette_177_-20.pdf#page=9",
       "checked": "2026-12-12"
+    }
+  ],
+  "KW": [
+    {
+      "id": "review-20261213-r3-kw-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "USDA publishes Kuwait’s current health certificate and lists prohibited dog breeds. Travelers bringing a pet from the United States should follow the Kuwaiti certificate and import requirements before departure.",
+      "scope": "Pet dogs and cats from the United States to Kuwait",
+      "type": "Government travel advisory",
+      "authority": "USDA Animal and Plant Health Inspection Service",
+      "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kuwait",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r3-kw-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Kuwait’s report to CITES describes a prior Kuwaiti CITES import permit and the corresponding export document for regulated specimens.",
+      "scope": "CITES-covered wildlife and plant specimens entering Kuwait",
+      "type": "Sourced travel guidance",
+      "authority": "Kuwait national report to CITES",
+      "url": "https://cites.org/sites/default/files/reports/07-08Kuwait.pdf#page=40",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r4-kw-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Kuwait Customs provides a disclosure form for travelers entering or leaving with reportable cash or other covered instruments. Submit the form when the applicable threshold is met.",
+      "scope": "Currency and covered instruments leaving Kuwait",
+      "type": "Sourced travel guidance",
+      "authority": "Kuwait General Administration of Customs",
+      "url": "https://www.customs.gov.kw/Currency",
+      "checked": "2026-12-13"
+    }
+  ],
+  "TJ": [
+    {
+      "id": "review-20261213-r3-tj-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Tajikistan’s October 2026 tobacco-control amendment restricts importing electronic cigarettes and related vaping products. Check which devices and liquids the rule covers before travel.",
+      "scope": "Vaping products entering Tajikistan under Law No. 2331",
+      "type": "Sourced travel guidance",
+      "authority": "Tajikistan Ministry of Justice legal database",
+      "url": "https://mmih.adlia.tj/Search/DocumentView?DocumentId=174662",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "review-20261213-r4-tj-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "Australian government guidance warns that exporting Tajik artifacts or cultural items requires official permission.",
+      "scope": "Artifacts and cultural goods taken out of Tajikistan",
+      "type": "Government travel advisory",
+      "authority": "Australian Department of Foreign Affairs and Trade",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/tajikistan",
+      "checked": "2026-12-13"
+    }
+  ],
+  "KI": [
+    {
+      "id": "review-20261213-r3-ki-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Kiribati’s agriculture ministry requires an import permit before importing live animals and states that consignments are inspected on arrival.",
+      "scope": "Live animals arriving in Kiribati",
+      "type": "Sourced travel guidance",
+      "authority": "Kiribati Ministry of Environment, Lands and Agricultural Development",
+      "url": "https://www.melad.gov.ki/images/ald/applications/application_1.pdf#page=1",
+      "checked": "2026-12-13"
+    }
+  ],
+  "BN": [
+    {
+      "id": "review-20261213-r3-bn-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Brunei's Civil Aviation drone guidelines list the AITI import permit among required drone registration documents. AITI provides a personal-import permit procedure for covered equipment.",
+      "scope": "Brunei drone import authorization and its relationship to DCA registration",
+      "type": "Sourced travel guidance",
+      "authority": "Brunei Department of Civil Aviation",
+      "url": "https://www.dca.gov.bn/Forms/Registration%20Operation%20Guidelines%20for%20UA%20Drone.pdf#page=1",
+      "checked": "2026-12-13"
+    }
+  ],
+  "AG": [
+    {
+      "id": "review-20261213-r3-ag-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Antigua and Barbuda's Environmental Protection and Management Act designates the Department to receive CITES applications and administer related permit matters.",
+      "scope": "Antigua and Barbuda national CITES administration for covered specimens",
+      "type": "Sourced travel guidance",
+      "authority": "Antigua and Barbuda official legislation",
+      "url": "https://laws.gov.ag/wp-content/uploads/2025/03/No.-10-of-2019-Environmental-Protection-and-Management-2019.pdf#page=57",
+      "checked": "2026-12-13"
+    }
+  ],
+  "MS": [
+    {
+      "id": "review-20261213-r3-ms-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Section 37 provides a personal-effects exemption with exceptions, including Appendix I specimens acquired abroad and specified Appendix II specimens acquired abroad under the stated conditions.",
+      "scope": "CITES-listed specimens carried as personal or household effects into Montserrat",
+      "type": "Sourced travel guidance",
+      "authority": "Government of Montserrat",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/12.01-Trade-in-Endangered-Species-Act.pdf",
+      "checked": "2026-12-13"
+    }
+  ],
+  "KM": [
+    {
+      "id": "review-20261213-r3-km-before_go-cites",
+      "phase": "before_go",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Comoros’s law requires advance permits for import, export or re-export of specimens of species in CITES Appendices I–III.",
+      "scope": "Union of the Comoros border, covered species and products",
+      "type": "Sourced travel guidance",
+      "authority": "Union of Comoros promulgated Law 25-005/AU, arts. 9–11",
+      "url": "https://www.munganyo.km/storage/2gPYmrkDJRaiEHPIDAeVd3rg3qrFKB-metaRMOpY3JldCBOwrAyNS0xNDFQUiBkdSAxNyBkw6ljIDIwMjUgcG9ydGFudCBwcm9tdSBsb2kgTsKwMjUtMDA1QVUgcmVsYXRpdmUgQ29tIGludGVybiBkZXMgc3DDqWNpbWVucyBkZSBmYXVuZSBldCBmbG9yZXMgc2F1dmFnZXMgbcOpbmFjw6lzIGQnZXh0aW5jdGlvbi5wZGY%3D-.pdf#page=1",
+      "checked": "2026-12-13"
+    }
+  ],
+  "BT": [
+    {
+      "id": "review-20261213-r3-bt-before_go-drone_import",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Bhutan requires prior approval from the Bhutan Civil Aviation Authority before importing an unmanned aircraft system. Customs procedures also apply.",
+      "scope": "Bhutan drone border import",
+      "type": "Sourced travel guidance",
+      "authority": "Royal Government of Bhutan UAS regulation",
+      "url": "https://moit.gov.bt/wp-content/uploads/2026/03/UAS-Regulation-2017.pdf#page=9",
+      "checked": "2026-12-13"
+    }
+  ],
+  "AZ": [
+    {
+      "id": "review-20261213-r3-az-before_go-pets",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Azerbaijan publishes veterinary import conditions for dogs and cats, including rabies and other species-specific vaccinations. Contact the agency for the correct certificate for the origin and route.",
+      "scope": "Import of dogs and cats into Azerbaijan",
+      "type": "Sourced travel guidance",
+      "authority": "Azerbaijan Food Safety Agency",
+      "url": "https://nfsa.gov.az/storage/postFile/1682479816-1pdf_22-02-2025_15-50-11.pdf#page=1",
+      "checked": "2026-12-13"
+    }
+  ],
+  "BQ": [
+    {
+      "id": "review-20261213-r3-bq-before_go-vaping",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "The Caribbean Netherlands Customs exemption lists traveler allowances including 200 cigarettes or 125 g of smoking tobacco, with separate allowances for alcohol.",
+      "scope": "Bonaire, Sint Eustatius and Saba traveler tax exemption",
+      "type": "Sourced travel guidance",
+      "authority": "Belastingdienst Caribisch Nederland",
+      "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/traveller-exemption",
+      "checked": "2026-12-13"
+    }
+  ],
+  "LS": [
+    {
+      "id": "review-20261213-r4-ls-before_go-exit_export",
+      "phase": "before_go",
+      "title": "Departure paperwork and export controls",
+      "text": "A notice published by the Central Bank says travelers entering or leaving Lesotho must declare currency or bearer negotiable instruments above M25,000 to an authorized officer.",
+      "scope": "Lesotho port-of-entry or departure cash and instruments declaration",
+      "type": "Sourced travel guidance",
+      "authority": "Central Bank of Lesotho",
+      "url": "https://centralbank.org.ls/wp-content/uploads/Financial-Consumer-Protection-Advertisement-and-Marketing-Regulations-2024.pdf#page=12",
+      "checked": "2026-12-13"
+    }
+  ],
+  "NG": [
+    {
+      "id": "review-20261213-r4-ng-before_go-media",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Nigeria Customs lists indecent or obscene prints, books and other articles among items absolutely prohibited under its non-trade import list.",
+      "scope": "Nigeria non-trade import, covered content",
+      "type": "Sourced travel guidance",
+      "authority": "Nigeria Customs Service, CET Schedule 4 absolute import prohibitions",
+      "url": "https://customs.gov.ng/wp-content/uploads/2025/12/CET-Schedules.pdf#page=5",
+      "checked": "2026-12-13"
     }
   ]
 };
