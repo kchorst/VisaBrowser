@@ -347,6 +347,11 @@ def deep_link_first_visit(browser, base):
     expect(page.get_by_role('heading', name='Visitor')).to_be_visible()
     assert page.evaluate('location.hash') == '#country=jp'
     page.goto(base + '#country=AD')
+    # Explicitly leave the synthetic Japan result before reading Andorra.
+    page.get_by_role('dialog').get_by_role('button', name='Discard').click()
+    expect(page.get_by_role('heading', name='Andorra', exact=True)).to_be_visible()
+    page.get_by_text('Border and baggage rules', exact=True).click()
+    expect(page.get_by_text('Andorra has no visitor visa of its own', exact=False)).to_be_visible()
     expect(page.locator('main')).to_contain_text('Andorra has no visitor visa of its own')
     expect(page.locator('main')).to_contain_text('Andorran customs')
     expect(page.locator('main')).not_to_contain_text('Drive on the right on roads of sufficient width')
