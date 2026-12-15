@@ -2,9 +2,9 @@ import { version } from './version.js';
 import { readOffline } from './offline.js';
 
 const prefix = 'visabrowser-shell:' + encodeURIComponent(self.registration.scope);
-const shell = prefix + ':' + version + ':topic-coverage';
+const shell = prefix + ':' + version + ':s15-s16';
 const assets = ['./', './index.html', './app.js', './topic-coverage.js', './rules.js', './reviewed.js', './health.js', './tourist.js', './tourist-audit.js', './p2-audit.js', './p2-scope.js', './p2-reviewed.js', './offline.js', './version.js',
-  './travel-restrictions.js', './travel-restrictions-update.js', './first-scan-alerts.js', './styles.css', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+  './travel-restrictions.js', './travel-restrictions-update.js', './entry-guidance.js', './first-scan-alerts.js', './styles.css', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(shell).then(cache => cache.addAll(

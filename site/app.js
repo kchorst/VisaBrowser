@@ -904,10 +904,10 @@ function borderPreparation(placeId) {
   return el('details', { class: 'panel detail-notes' },
     el('summary', {}, 'Border and baggage rules'),
     muted('Check how these selected rules apply to your route and what you are carrying.'),
-    el('ul', {}, notes.map(({ title, text, scope, type, authority, url, checked }) =>
+    el('ul', {}, notes.map(({ title, text, scope, type, authority, url, checked, review, additionalUrls = [] }) =>
       el('li', {}, el('strong', {}, title), el('p', {}, text),
         muted(`${type} · ${scope}`),
-        el('p', {}, link(authority, url), ` · Checked ${checked}`)))));
+        el('p', {}, link(authority, url), ...additionalUrls.map((u,i) => link(' · Source ' + (i+2), u)), ` · ${review && review !== "checked" ? "Research date" : "Checked"} ${checked}`)))));
 }
 
 function preliminaryEntryNotes(placeId) {

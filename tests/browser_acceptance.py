@@ -346,6 +346,10 @@ def deep_link_first_visit(browser, base):
     expect(page.get_by_role('heading', name='Japan')).to_be_visible()
     expect(page.get_by_role('heading', name='Visitor')).to_be_visible()
     assert page.evaluate('location.hash') == '#country=jp'
+    page.goto(base + '#country=AD')
+    expect(page.locator('main')).to_contain_text('Andorra has no visitor visa of its own')
+    expect(page.locator('main')).to_contain_text('Andorran customs')
+    expect(page.locator('main')).not_to_contain_text('Drive on the right on roads of sufficient width')
     panel = page.locator("details").filter(has_text="Preliminary passport and visa checks")
     expect(panel).to_contain_text("Entry and baggage notes here cover 12 of 35 travel topics")
     expect(panel).not_to_contain_text("research checks have no finding yet")

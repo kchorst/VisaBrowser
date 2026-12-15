@@ -2664,4 +2664,8 @@ for (const [code, notes] of Object.entries(additions)) {
   (travelRestrictions[code] ??= []).push(...notes);
 }
 
+import {entryGuidance} from './entry-guidance.js';
+for (const [code,notes] of Object.entries(entryGuidance)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
 export { travelRestrictions };
