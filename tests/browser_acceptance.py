@@ -346,6 +346,9 @@ def deep_link_first_visit(browser, base):
     expect(page.get_by_role('heading', name='Japan')).to_be_visible()
     expect(page.get_by_role('heading', name='Visitor')).to_be_visible()
     assert page.evaluate('location.hash') == '#country=jp'
+    panel = page.locator("details").filter(has_text="Preliminary passport and visa checks")
+    expect(panel).to_contain_text("Entry and baggage notes here cover 12 of 35 travel topics")
+    expect(panel).not_to_contain_text("research checks have no finding yet")
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     assert not errors, errors
     context.close()

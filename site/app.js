@@ -1,3 +1,4 @@
+import { topicCount } from './topic-coverage.js';
 import { touristDetails, touristEntryTerms } from './tourist.js';
 import { currentHealthNotes, healthNotices } from './health.js';
 import { actions, compare, groupDetail, issueLabel, noAdvanceVisa, rank, requirementChange,
@@ -913,12 +914,14 @@ function preliminaryEntryNotes(placeId) {
   const destination = firstScanEntryAlerts.destinations[placeId];
   if (!destination) return null;
   const notes = firstScanEntryAlerts.notes[placeId] ?? [];
+  const covered = topicCount(notes, travelRestrictions[placeId] ?? []);
   const status = destination.scanStatus.includes('partial') ? 'Partial first scan' : 'First scan; research remains incomplete';
   return el('details', { class: 'panel detail-notes' },
     el('summary', {}, `Preliminary passport and visa checks (${notes.length})`),
     muted(`${status}. These checks are not personalized, confirmed rules or a complete list. Check the source for your passport, route and exceptions.`),
     muted('UK government entry advice may be specific to British citizens. A research prompt does not establish that a restriction exists.'),
-    muted(`${destination.openChecks} research checks have no finding yet; this does not mean there are no issues.`),
+    muted(covered === null ? 'Check Travel-Prep for additional topics.' :
+      `Entry and baggage notes here cover ${covered} of 35 travel topics, including preliminary leads. Other topics may still apply.`),
     notes.length ? el('ul', {}, notes.map(note => {
       const label = note.format === 'generic_research_prompt' ? 'Research prompt only' :
         note.status === 'conflicting_authority_guidance' ? 'Conflicting guidance' : 'Preliminary check';
