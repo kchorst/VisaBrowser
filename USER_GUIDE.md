@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.36 — User Guide
+# VisaBrowser v0.4.37 — User Guide
 
 Open **Border and baggage rules** in a destination result to see baggage and border advisories with their sources and check dates. A carrier policy applies to the named airline or route. Check your operating carrier for each leg.
 
