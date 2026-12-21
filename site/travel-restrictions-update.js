@@ -78,6 +78,17 @@ const additions = {
       "authority": "Dominican Republic Dirección General de Aduanas",
       "url": "https://www.aduanas.gob.do/manual-del-viajero/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0477",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying money, electronic money or negotiable bearer instruments worth US$10,000 or more (or equivalent) across the Dominican Republic border, report them to Customs. This declaration applies to arrival or departure by air, sea or land.",
+      "scope": "Article 65 declaration threshold at international border, not an amount cap.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Customs, Law 155-17 on money laundering",
+      "url": "https://www.aduanas.gob.do/media/c12fg0vc/ley_155-17_lavado_de_activo.pdf#page=50",
+      "checked": "2026-12-21"
     }
   ],
   "MA": [
@@ -194,6 +205,17 @@ const additions = {
       "authority": "São Tomé and Príncipe Customs Code, Diário da República",
       "url": "https://portaldocomercio.leadershipbt.com/wp-content/uploads/2022/05/Codigo-aduaneiro-e-GUE-1.pdf#page=47",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0671",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "São Tomé and Príncipe prohibits importation and free distribution of covered conventional plastic bags under Law 8/2020. Pack a reusable shopping bag, and check Customs about plastic packaging in your personal luggage rather than assuming the rule covers every plastic item.",
+      "scope": "Law 8/2020, conventional polyethylene packaging/shopping bags and covered refuse bags; specified food cling-film excluded; traveller baggage treatment not separately established.",
+      "type": "Scoped official guidance",
+      "authority": "São Tomé and Príncipe National Assembly (official gazette via FAOLEX)",
+      "url": "https://faolex.fao.org/docs/pdf/sao198723.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "TK": [
@@ -1042,6 +1064,17 @@ const additions = {
       "authority": "Government of Anguilla",
       "url": "https://www.gov.ai/index.php/resources/immigration-labour/immigration-labour-visas-travel",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0301",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare currency, cheques or monetary instruments whose combined value reaches EC$27,000 (USD 10,000 equivalent) or more on entry to or departure from Anguilla. Complete Customs’ currency report and be ready to identify the funds and their source.",
+      "scope": "Anguilla Customs Act section 89(2) and official currency-report Schedule; inclusive combined threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Anguilla Customs Department",
+      "url": "https://customs.gov.ai/wp-content/uploads/2020/02/C169-Customs-Currency-Report-Regulations.pdf#page=2",
+      "checked": "2026-12-21"
     }
   ],
   "GS": [
@@ -1684,6 +1717,28 @@ const additions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security#taking-photos-and-using-drones",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0608",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Before booking a Myanmar border-area itinerary, verify that the proposed areas are open to foreigners and obtain any required local authorization from Myanmar authorities. The UK FCDO reports that travel to most border areas is restricted; check its current regional travel warnings as well.",
+      "scope": "Myanmar border-area access advisory only; not a universal permit or visa eligibility rule.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/regional-risks",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0609",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Leave electronic cigarettes, electronic shisha and related accessories at home before travelling to Myanmar. Myanmar government media reports that Order 8/2026 prohibits their import, export, possession, storage and use; ask the relevant authority about any specific exception before travel.",
+      "scope": "Government-reported Myanmar national prohibition; original operative order not independently retrieved.",
+      "type": "Scoped official advisory",
+      "authority": "Myanmar Digital News, government media",
+      "url": "https://www.mdn.gov.mm/en/safeguarding-future-myanmars-comprehensive-ban-e-cigarettes-public-health",
+      "checked": "2026-12-21"
     }
   ],
   "SO": [
@@ -1787,6 +1842,17 @@ const additions = {
       "authority": "NetherlandsWorldwide, Dutch government",
       "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0325",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If entering or leaving Aruba with more than AWG 20,000 in cash or covered securities, or its foreign-currency equivalent, notify Customs and complete the MOT declaration form at the airport or harbor. This includes money carried for another person.",
+      "scope": "Aruba border crossing: cash and securities, amount strictly more than AWG 20,000 equivalent; no extrapolation to other Dutch Caribbean jurisdictions.",
+      "type": "Scoped official guidance",
+      "authority": "Departamento di Aduana Aruba",
+      "url": "https://www.douane.aw/en/money-and-securities/",
+      "checked": "2026-12-21"
     }
   ],
   "FM": [
@@ -1912,6 +1978,28 @@ const additions = {
       "authority": "France Ministry for Europe and Foreign Affairs",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-sante",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0448",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When crossing an external CEMAC border through Cameroon, declare combined cash in CFA francs and foreign currencies exceeding CFAF 5 million, and covered negotiable instruments and securities at the applicable threshold. Retain declaration documentation for later departure.",
+      "scope": "External CEMAC border entry or exit; cash declaration distinct from nonresident exit-origin proof.",
+      "type": "Scoped official guidance",
+      "authority": "Bank of Central African States (BEAC)",
+      "url": "https://www.beac.int/wp-content/uploads/2020/06/REGLEMENT-02-18-CEMAC-UMAC-CM_001.pdf#page=22",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0451",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Cameroon prohibits import of covered low-density non-biodegradable plastic packaging 60 microns thick or less; covered thicker non-biodegradable plastic packaging is subject to an environmental permit. Check packaging specifications before bringing such items.",
+      "scope": "Covered non-biodegradable plastic packaging under joint order 004 of 24 October 2012; no blanket all-plastic baggage ban.",
+      "type": "Scoped official guidance",
+      "authority": "Cameroon Ministry of Environment and Ministry of Trade via Cameroon Trade Portal",
+      "url": "https://www.cameroontradeportal.cm/tradeportal/templates/Tip_accueil/docs/arretes/Arrete_minepded_mincommerce.pdf#page=3",
+      "checked": "2026-12-21"
     }
   ],
   "GN": [
@@ -1947,6 +2035,17 @@ const additions = {
       "authority": "CITES Secretariat, notification 2023/128",
       "url": "https://cites.org/sites/default/files/notifications/E-Notif-2023-128.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0540",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before departing Guinea, check currency-export restrictions: UK consular advice states that travellers cannot take more than GNF 100,000, or USD 5,000 or the equivalent in euros. Confirm the current limits with Guinean Customs before departure.",
+      "scope": "Departure from Guinea, exactly the currencies specified by UK consular advice; no inbound declaration or alternative-currency inference.",
+      "type": "Scoped official advisory",
+      "authority": "UK FCDO",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/entry-requirements",
+      "checked": "2026-12-21"
     }
   ],
   "MD": [
@@ -2164,6 +2263,17 @@ const additions = {
       "authority": "USDA Animal and Plant Health Inspection Service",
       "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-barbados",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0346",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing covered single-use disposable plastic cups, plates, trays, cutlery and straws, or petroleum-based disposable plastic bags when travelling to Barbados. Check Customs about exceptions for specific items, including certain medical, food-preservation and waste bags.",
+      "scope": "Barbados import controls on products defined in the 2019 Act; statutory exceptions and qualifying licensed imports remain; not a ban on all plastic articles.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Barbados, Control of Disposable Plastics Act 2019",
+      "url": "https://www.gov.bb/media_files/supplement-extraordinary-gazette-2019-03-29.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "CV": [
@@ -2221,6 +2331,17 @@ const additions = {
       "authority": "Cabo Verde Ministry of Finance, Customs Code Regulation",
       "url": "https://www.mf.gov.cv/documents/54571/63592/Regulamento%2BC%C3%B3digo%2BAduaneiro.pdf/7dda5bba-c40a-63de-f384-980e663fffb5?download=true&t=1552062827839&version=1.0#page=34",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0454",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When leaving Cabo Verde, the central bank's published limit for taking out local currency is CVE 20,000 per person per trip unless previously authorized by the central bank. Cash declaration rules apply separately; check the relevant direction and residency category.",
+      "scope": "Outbound local-currency export cap only; not a general foreign-exchange or declaration exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Banco de Cabo Verde, foreign exchange FAQ",
+      "url": "https://www.bcv.cv/pt/Supervisao/Consumidores/Servi%C3%A7os%20ao%20P%C3%BAblico/perguntasrespostasfrequentes/mercadocambial/Paginas/MercadoCambial.aspx",
+      "checked": "2026-12-21"
     }
   ],
   "ME": [
@@ -2335,6 +2456,17 @@ const additions = {
       "authority": "Bolivia National Customs",
       "url": "https://www.aduana.gob.bo/sites/default/files/orientacionAduanera/RegimenViajeros.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0386",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If physically carrying foreign currency into Bolivia worth US$10,000–50,000, or out worth US$10,000–20,000, declare it on Customs Form 250. Amounts above the relevant upper limit must use an ASFI-authorized financial or remittance institution. Complete Form 250 as required even if carrying less.",
+      "scope": "Bolivia international border entry and departure, physical foreign-currency transport or equivalent; distinct limits and approved financial-channel requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Aduana Nacional (Bolivia)",
+      "url": "https://www.aduana.gob.bo/node/1408170",
+      "checked": "2026-12-21"
     }
   ],
   "SD": [
@@ -2427,6 +2559,17 @@ const additions = {
       "authority": "France Ministry for Europe and Foreign Affairs",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/djibouti/conseils-aux-voyageurs-sante",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0472",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving Djibouti, prepare to declare cross-border cash of DJF 1,000,000 or more under the 2026 Finance Law. Confirm documentation with Customs before travel.",
+      "scope": "Cross-border cash reporting, not a cap or permission for all other instruments.",
+      "type": "Scoped official guidance",
+      "authority": "Djibouti Journal Officiel, Finance Law 203/AN/25/9e L",
+      "url": "https://www.journalofficiel.dj/texte-juridique/loi-de-finances-n203-an-25-9eme-l-portant-budget-initial-de-letat-pour-lexercice-2026/",
+      "checked": "2026-12-21"
     }
   ],
   "HN": [
@@ -2804,6 +2947,17 @@ const additions = {
       "authority": "Armenia State Revenue Committee",
       "url": "https://www.src.am/storage/menu_contents_266/tq_sahman_hatogh_fizandz_eng_6666aa46082b1.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0306",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When crossing the external customs boundary into or out of Armenia, declare cash and traveller’s checks exceeding the equivalent of US$10,000 in total at the applicable exchange rate. Other monetary instruments are declarable separately. For amounts over US$100,000 equivalent in cash and monetary instruments, prepare documents establishing the source of funds.",
+      "scope": "Armenia entry or exit across the EAEU external customs boundary; not an assertion about movement within the EAEU.",
+      "type": "Scoped official guidance",
+      "authority": "Armenia State Revenue Committee",
+      "url": "https://src.am/storage/menu_contents_266/tv_required_info_for%20declaration_670fb8cfa7c10.pdf#page=8",
+      "checked": "2026-12-21"
     }
   ],
   "CW": [
@@ -2861,6 +3015,17 @@ const additions = {
       "authority": "Curaçao Customs",
       "url": "https://douane.cw/sp_faq/mag-ik-mijn-medicijnen-meenemen/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0458",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Curaçao Customs requires entry and exit declarations for covered cash, monetary papers and listed valuables at the published threshold of NAF 20,000 or more, including combined amounts of people travelling together. Confirm the current Caribbean-guilder threshold and declaration procedure with Customs before travel.",
+      "scope": "Curaçao cross-border declaration for covered valuables; legacy currency notation is quoted as published, not asserted as a new XCG amount.",
+      "type": "Scoped official guidance",
+      "authority": "Douane Curaçao",
+      "url": "https://douane.cw/particulier/reizigersbagage/melden-van-geldtransporten/",
+      "checked": "2026-12-21"
     }
   ],
   "BD": [
@@ -2953,6 +3118,17 @@ const additions = {
       "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
       "url": "https://customs.gov.vc/aia-customs",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0701",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "On arrival in Saint Vincent and the Grenadines, declare currency exceeding EC$10,000 or the equivalent in foreign currency to the proper Customs officer. Undeclared currency may be seized.",
+      "scope": "Arriving passengers under published Customs traveller guidance; threshold is strictly over EC$10,000. Departure and other instruments not established by this page.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
+      "url": "https://customs.gov.vc/bag-allowances",
+      "checked": "2026-12-21"
     }
   ],
   "IR": [
@@ -3058,6 +3234,17 @@ const additions = {
       "authority": "Andorra official tourism authority",
       "url": "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0289",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying cash or covered equivalents worth EUR 10,000 or more when entering or leaving Andorra, complete the cross-border cash declaration with Andorran Customs. Check the separate declaration rules at any other border on your route.",
+      "scope": "Andorra entry and departure, inclusive threshold, under Article 43 of Law 14/2017; not a substitute for EU or neighboring-country requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Andorra, Customs",
+      "url": "https://www.govern.ad/documents/1898932/2636838/Declaraci%C3%B3_de_transport_transfronterer_de_diners_en_efectiu_Full_principal.pdf/17cd01f9-9d67-0374-c736-123e5a146dfc?download=true&t=1721377135215&version=1.0#page=4",
+      "checked": "2026-12-21"
     }
   ],
   "GI": [
@@ -3154,6 +3341,28 @@ const additions = {
       "authority": "Global Affairs Canada",
       "url": "https://travel.gc.ca/destinations/yemen",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0775",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Canada advises against all travel to Yemen and reports serious prescription medicine shortages. If essential travel goes ahead, confirm your medicine’s legal status and any authorization required before packing. Canada advises bringing the necessary medication in its original containers and carrying copies of prescriptions.",
+      "scope": "Yemen, Canadian government health and medication advice, not an import permit or confirmed quantity limit for controlled or ordinary medicines.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada, Travel Advice and Advisories",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0770",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "Canada advises against all travel to Yemen, including Socotra. If essential travel nevertheless goes ahead, its consular advice says to obtain Yemen Tourist Police permission before travelling outside Sanaa and carry identification and travel documents for land checkpoints. Verify the requirements and current process with the relevant authorities for the exact route before any movement.",
+      "scope": "Canadian consular advisory on overland movements outside Sanaa; not a verified nationwide permit regime or guarantee of access.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada",
+      "url": "https://travel.gc.ca/destinations/yemen",
+      "checked": "2026-12-21"
     }
   ],
   "PS": [
@@ -3270,6 +3479,17 @@ const additions = {
       "authority": "Falkland Islands Government Customs & Immigration Service",
       "url": "https://www.gov.fk/customs/visitor-permit/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0503",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Before flying or sailing to the Falkland Islands, thoroughly clean clothing, footwear and outdoor equipment, empty pockets and bags, and follow Biosecurity's washing guidance. Your equipment may be inspected on arrival.",
+      "scope": "Inbound biosecurity, clothing and footwear, not a general dress or camouflage restriction.",
+      "type": "Scoped official guidance",
+      "authority": "Falkland Islands Department of Agriculture",
+      "url": "https://www.gov.fk/agriculture/biosecurity/travelling-to-the-falkland-islands/",
+      "checked": "2026-12-21"
     }
   ],
   "LA": [
@@ -3725,6 +3945,17 @@ const additions = {
       "authority": "Embassy of Brunei Darussalam, Washington DC",
       "url": "https://www.mfa.gov.bn/usa-washington/SitePages/Visa%20Application.aspx",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0381",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping devices or e-liquid to Brunei, obtain clarification from Royal Customs about the required authorization. Customs lists vaporizers and e-liquid in its restricted-import and restricted-export schedules; do not treat them as an unrestricted personal allowance.",
+      "scope": "Brunei Royal Customs restricted goods schedules for vaping devices and liquids; no unsupported categorical ban, quantities or personal exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Royal Customs and Excise Department",
+      "url": "https://www.customs.gov.bn/ref-rced-prohibited-restricted-controlled-items/",
+      "checked": "2026-12-21"
     }
   ],
   "AG": [
@@ -3771,6 +4002,28 @@ const additions = {
       "authority": "Antigua and Barbuda Plant Protection Unit",
       "url": "https://agriculture.gov.ag/wp-content/uploads/2022/06/Import-Status-of-Plant-Commodities-and-Regulated-Items-PLANT-PROTECTION-ANTIGUA-AND-BARBUDA-ver.-27082020.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0298",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When bringing cash or other covered monetary instruments into Antigua and Barbuda, report amounts above USD 10,000 (or equivalent in other currencies) to the Ministry of Finance and declare the total accurately. Check the current form with Customs before arrival.",
+      "scope": "Antigua and Barbuda inbound passenger currency/monetary instruments. Amount strictly above USD 10,000 per official declaration; separate outbound procedures remain in force.",
+      "type": "Scoped official guidance",
+      "authority": "Antigua and Barbuda Ministry of Finance, Customs Division",
+      "url": "https://ondcp.gov.ag/files/forms/customs-decleration-form.pdf#page=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0299",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing petroleum-based or polyethylene shopping bags into Antigua and Barbuda. The 2017 Shopping Plastic Bags Prohibition Order restricts their import and use, with defined exceptions including certain food wrapping and other listed bags. Use a reusable alternative and ask Customs about specific packaging.",
+      "scope": "Antigua and Barbuda External Trade (Shopping Plastic Bags Prohibition) Order 2017, sections 2–4 and Schedule; limited to defined shopping bags and exemptions, not all plastic packaging.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Antigua and Barbuda, Official Gazette",
+      "url": "https://laws.gov.ag/wp-content/uploads/2019/03/No.-83-The-External-Trade-Shopping-Plastic-Bags-Prohibition-Order-2017.pdf#page=4",
+      "checked": "2026-12-21"
     }
   ],
   "MS": [
@@ -3806,6 +4059,17 @@ const additions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/montserrat/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0615",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering Montserrat with currency or monetary instruments exceeding US$10,000 or equivalent, complete the prescribed declaration and provide Customs with the origin and intended use of the funds.",
+      "scope": "Montserrat inbound declaration under section 27 only; departure rule not established.",
+      "type": "Scoped official guidance",
+      "authority": "Government of Montserrat, Customs and Excise (Control and Management) Act",
+      "url": "https://www.gov.ms/wp-content/uploads/2026/02/17.04-Customs-Control-and-Management-Act.pdf#page=29",
+      "checked": "2026-12-21"
     }
   ],
   "KM": [
@@ -3900,6 +4164,17 @@ const additions = {
       "authority": "Azerbaijan State Customs Committee",
       "url": "https://customs.gov.az/en/ferdler-ucun/fiziki-sexsler-ucun-melumat",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0341",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If leaving Azerbaijan with foreign cash, check Customs declaration requirements. Customs describes oral declaration for amounts below USD 10,000 equivalent, and written declaration with evidence of prior cash import for amounts above USD 10,000 up to USD 50,000. Confirm treatment at the boundary and before carrying larger sums.",
+      "scope": "Departure from Azerbaijan; foreign-currency cash only. Exact USD 10,000 boundary not resolved by overlapping official wording; domestic currency excluded.",
+      "type": "Scoped official guidance",
+      "authority": "State Customs Committee of Azerbaijan",
+      "url": "https://customs.gov.az/en/ferdler-ucun/valyuta-nezareti/",
+      "checked": "2026-12-21"
     }
   ],
   "BQ": [
@@ -3924,6 +4199,17 @@ const additions = {
       "authority": "Belastingdienst Caribisch Nederland",
       "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/medication-for-travellers",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0389",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash and negotiable instruments worth USD 10,000 or more when entering or departing Caribbean Netherlands. Convert other currencies into USD and declare even if carrying another person’s cash; the Customs authority also requires declaration when people demonstrably travelling together jointly carry that amount.",
+      "scope": "Caribbean Netherlands (Bonaire, Sint Eustatius and Saba); entry/exit cash and negotiable instruments; demonstrably joint travellers as described by Customs.",
+      "type": "Scoped official guidance",
+      "authority": "Belastingdienst Caribisch Nederland / Customs",
+      "url": "https://english.belastingdienst-cn.nl/topics/customs-individuals/traveller-luggage/cash-and-negotiable-instruments",
+      "checked": "2026-12-21"
     }
   ],
   "LS": [
@@ -4112,6 +4398,17 @@ const additions = {
       "authority": "Saint Kitts and Nevis Veterinary Services, protocol via USDA APHIS",
       "url": "https://www.aphis.usda.gov/sites/default/files/st-kitts-nevis-dog-cat-protocol.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0577",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Do not pack or wear camouflage gear for St Kitts and Nevis unless you have confirmed a lawful exception: the government says members of the public may not possess or wear camouflage gear, including clothing and masks. Check with Customs before bringing such items.",
+      "scope": "St Kitts and Nevis public possession and wearing of camouflage gear; not a separately verified statutory import clause or exhaustive exceptions list.",
+      "type": "Scoped official guidance",
+      "authority": "St Kitts and Nevis Information Service, 13 May 2020 official police reminder",
+      "url": "https://www.sknis.gov.kn/2020/05/13/general-public-reminded-to-refrain-from-wearing-camouflage-gear-as-it-is-an-illegal-act-punishable-by-law/",
+      "checked": "2026-12-21"
     }
   ],
   "ET": [
@@ -4368,6 +4665,17 @@ const additions = {
       "authority": "Seychelles Revenue Commission / Official Gazette",
       "url": "https://src.gov.sc/wp-content/uploads/2024/12/SI-94-2024-Customs-Management-Passenger-Allowance-Amendment-Regulations-2024.pdf#page=1",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0654",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before travelling to Seychelles with electronic cigarettes, their e-liquids or cartridges, confirm required import authorization with the relevant authority and obtain it before packing if required. These products are listed as restricted goods; do not assume ordinary tobacco allowances or personal labelling exemptions authorize import.",
+      "scope": "Seychelles restricted goods import schedule; not an absolute ban, and no personal import exemption inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Seychelles Revenue Commission, SI 87 of 2023",
+      "url": "https://src.gov.sc/wp-content/uploads/2023/11/SI-87-Customs-Management-Prohibited-and-Restricted-Goods-Regulations-2023.pdf#page=18",
+      "checked": "2026-12-21"
     }
   ],
   "HT": [
@@ -4534,6 +4842,17 @@ const additions = {
       "authority": "DAAF Mayotte",
       "url": "https://daaf.mayotte.agriculture.gouv.fr/IMG/pdf/ficheimportanimauxcompagnie_v2-revpm_eq.pdf",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0776",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not pack plants, plant products or soil in passenger baggage for Mayotte unless the local agricultural authority expressly confirms an applicable exception. Its June 2026 update states the passenger-baggage prohibition and says plant imports must use approved air or sea freight procedures.",
+      "scope": "Mayotte introduction of plants, regulated plant products and soil via traveler baggage. Confirm item-specific exceptions; not all foods or animal products.",
+      "type": "Scoped official guidance",
+      "authority": "DAAF Mayotte, prefectural plant import guidance",
+      "url": "https://daaf.mayotte.agriculture.gouv.fr/importation-des-vegetaux-aout-2025-a733.html",
+      "checked": "2026-12-21"
     }
   ],
   "WF": [
@@ -4685,6 +5004,17 @@ const additions = {
       "authority": "cps.rks-gov.net",
       "url": "https://cps.rks-gov.net/wp-content/uploads/2020/08/Law-of-Nature-Protection.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0769",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "For Kosovo, carry medicines needed for personal treatment in reasonable quantities, with a medical report or prescription. Kosovo’s published medicinal products law Article 12(9) gives this personal-carriage rule for travelers entering or leaving. Check any controlled-drug permit and declaration requirements separately; a customs duty allowance is not an exemption from medicine controls.",
+      "scope": "Kosovo personal carriage under medicinal-products law; no numerical allowance or controlled-substance approval asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Kosovo Medicines Agency, Law No. 04/L-190",
+      "url": "https://akppm.rks-gov.net/wp-content/uploads/2026/11/LAW_NO._04_L-190__ON_MEDICINAL_PRODUCTS_AND_MEDICAL_DEVICES.pdf#page=12",
+      "checked": "2026-12-21"
     }
   ],
   "TL": [
@@ -4928,6 +5258,17 @@ const additions = {
       "authority": "Benin Public Service Catalogue",
       "url": "https://catis.xroad.bj/publicservices/PS01468",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0365",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Benin Customs announced online declaration for covered banknotes through CUSTOMS WEBB from 1 December 2026. Have the registered declaration validated at customs at entry or departure within five days. Bearer negotiable instruments are declared directly to customs. Confirm the applicable declaration thresholds and separate foreign-exchange obligations before travel.",
+      "scope": "Benin border declaration process for the banknotes specified by circular No. 181 of 26 November 2026; no generalized threshold or exemption inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Benin General Directorate of Customs",
+      "url": "https://douanes.gouv.bj/note-circulaire-n-181-du-26-11-2026-relative-a-la-dematerialisation-de-la-declaration-des-especes-transportees-par-les-voyageurs-sur-customs/",
+      "checked": "2026-12-21"
     }
   ],
   "GM": [
@@ -5582,6 +5923,17 @@ const additions = {
       "authority": "gov.sr",
       "url": "https://gov.sr/wp-content/uploads/2025/07/IOM_GuideForImmigrants_A4_48p_v3_2025_03_P-web2.pdf",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0668",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Do not carry USD 10,000 or more per person, or its equivalent in convertible foreign currencies, into or out of Suriname. The Foreign Exchange Commission says the relevant permits are restricted to the central bank and local foreign-exchange banks; a customs declaration is not permission for an ordinary traveller.",
+      "scope": "Physical cross-border foreign currency carried by individual travellers under General Decision 225; not local currency or every monetary instrument.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Foreign Exchange Commission / Public Prosecution Service",
+      "url": "https://www.openbaarministerie.sr/nl/actueel/deviezenregeling-en-afhandeling-buiten-geding.php",
+      "checked": "2026-12-21"
     }
   ],
   "SY": [
@@ -5946,6 +6298,17 @@ const additions = {
       "authority": "tl.china-embassy.gov.cn",
       "url": "https://tl.china-embassy.gov.cn/eng/lsfw/rn/202611/t20261105_12053695.htm",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0755",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Before arranging a visit to Tibet Autonomous Region, confirm a Tibet travel permit and organized itinerary through a specialist travel agency in China. UK travel advice warns that permit issuance may stop without notice; confirm the route with your operator and check the separate Chinese entry requirements for your nationality.",
+      "scope": "Tibet Autonomous Region foreign visitor travel-permit procedure as reported by UK FCDO; no universal entitlement or approval for neighboring restricted areas.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks",
+      "checked": "2026-12-21"
     }
   ],
   "ZW": [
@@ -5992,6 +6355,17 @@ const additions = {
       "authority": "Zimbabwe Revenue Authority",
       "url": "https://www.zimra.co.zw/customs/customs-rebates/traveler-s-rebate",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0780",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Before packing agricultural produce, plants or plant products for Zimbabwe, ask the Ministry of Agriculture which import permits apply and declare restricted items to ZIMRA at entry. ZIMRA lists soil medium and invertebrates among controlled goods as well. Requirements and exceptions depend on the product and route.",
+      "scope": "Zimbabwe incoming personal baggage; agricultural/plant products and soil/invertebrate controls, not all prepared food or outdoor gear.",
+      "type": "Scoped official guidance",
+      "authority": "Zimbabwe Revenue Authority",
+      "url": "https://www.zimra.co.zw/customs/restricted-and-prohibited-goods",
+      "checked": "2026-12-21"
     }
   ],
   "AE": [
@@ -6073,6 +6447,28 @@ const additions = {
       "authority": "Bahamas Customs and Excise Department",
       "url": "https://www.bahamascustoms.gov.bs/wp-content/uploads/2016/04/Customs-Management-Regulations-2013.pdf#page=17",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0395",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When travelling into or out of The Bahamas with cash or negotiable instruments worth B$10,000 or more, make the currency declaration. For departure on a US Customs precleared flight use the declaration prescribed by US Customs and Border Protection instead.",
+      "scope": "Bahamas cross-border currency, statutory inclusive threshold and specifically US precleared departure forms; other US reporting conditions must be checked separately.",
+      "type": "Scoped official guidance",
+      "authority": "Parliament of The Bahamas, Travellers Currency Declaration Act 2015",
+      "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0038/2015-0038_1.pdf#page=4",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0397",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing disposable plastic shopping bags and disposable plastic foodware covered by Bahamian import controls. Customs law lists certain single-use plastic bags and items such as plastic cutlery, straws and foam cups as prohibited imports; special-purpose bags and specified packaging may be treated differently, so confirm with Customs.",
+      "scope": "Bahamas, covered single-use bags and foodware under Customs Management Act as amended and 2019 plastic pollution law; no claim all plastic or all passenger packaging banned.",
+      "type": "Scoped official guidance",
+      "authority": "Parliament of The Bahamas, Customs Management (Amendment) Act 2024",
+      "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2024/2024-0023A/2024-0023A.pdf#page=3",
+      "checked": "2026-12-21"
     }
   ],
   "CG": [
@@ -6108,6 +6504,17 @@ const additions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0429",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Republic of Congo restricts import and sale/use of covered plastic bags and sachets used to sell food or drinks, and covered oxo-biodegradable bags or films. Specified exceptions and ministerial authorisation may apply; confirm before importing these products.",
+      "scope": "Republic of Congo (not DRC); covered food/drink bags, sachets and oxo-biodegradable packaging under decree 2011-485.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Congo Ministry of Finance",
+      "url": "https://www.finances.gouv.cg/sites/default/files/documents/D%20n%C2%AF2011-485%20du%2020%20juillet%202011.PDF#page=1",
+      "checked": "2026-12-21"
     }
   ],
   "CL": [
@@ -6143,6 +6550,28 @@ const additions = {
       "authority": "Chile National Customs Service through ChileAtiende",
       "url": "https://www.chileatiende.gob.cl/fichas/139/1/pdf#page=1",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0445",
+      "phase": "before_go",
+      "title": "Regional and protected area authorizations",
+      "text": "For tourist visits to Rapa Nui (Easter Island), arrange the return ticket within the 30-day visitor stay limit and present the required entry documentation at the Policía de Investigaciones (PDI) departure control before boarding. Verify resident or other exemptions with the official service.",
+      "scope": "Regional Rapa Nui visitor duration and pre-boarding document control; not Chile mainland entry or generally applicable visa rules. The existing FUI, accredited accommodation and invitation guidance remains separate.",
+      "type": "Scoped official guidance",
+      "authority": "ChileAtiende / Policía de Investigaciones",
+      "url": "https://www.chileatiende.gob.cl/fichas/77683/1/pdf#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0446",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare cash or bearer negotiable instruments exceeding US$10,000 or the equivalent in other currencies, including Chilean pesos, when entering or leaving Chile.",
+      "scope": "International Chile border currency declaration, strict greater-than threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Chile National Customs Service",
+      "url": "https://www.aduana.cl/aduana/site/docs/20211015/20211015155436/2447_2021.pdf#page=2",
+      "checked": "2026-12-21"
     }
   ],
   "EH": [
@@ -6292,6 +6721,28 @@ const additions = {
       "authority": "St Helena Government",
       "url": "https://www.sainthelena.gov.sh/documents/20260701_Customs-Ordinance_CONSOLIDATED.pdf#page=21",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0656",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving St Helena with aggregate currency, cheques or other monetary instruments exceeding £6,000 or equivalent, declare them to Customs and provide any required supporting information.",
+      "scope": "St Helena island customs only; not Ascension or Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government, consolidated Customs Ordinance",
+      "url": "https://www.sainthelena.gov.sh/app/uploads/2026/05/20260515_Customs-Ordinance_CONSOLIDATED.pdf#page=49",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0657",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "St Helena’s passenger duty-free schedule includes up to 15 mL of vape or electronic-cigarette liquid, with or without nicotine, from 1 April 2026. Check other import and device conditions before travel and declare amounts above the allowance.",
+      "scope": "St Helena island duty-free allowance for liquid only, not automatic permission to import hardware or for Ascension/Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Government, Customs and Excise tariff amendment LN 9/2026",
+      "url": "https://www.sainthelena.gov.sh/app/uploads/2026/04/LN-9-_Customs-Excise-Tariffs-and-Exemptions-Amendment-Regulations-2026.pdf#page=2",
+      "checked": "2026-12-21"
     }
   ],
   "SV": [
@@ -6375,6 +6826,17 @@ const additions = {
       "authority": "U.S. Centers for Disease Control and Prevention (CDC)",
       "url": "https://www.cdc.gov/yellow-book/hcp/americas-caribbean/guatemala-and-belize.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0407",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Declare combined family holdings of cash or monetary instruments at or above BZ$20,000 (US$10,000 equivalent) when entering or departing Belize; the customs declaration is made per family.",
+      "scope": "International entry and exit; declaration threshold and combined family holdings.",
+      "type": "Scoped official guidance",
+      "authority": "Belize National Assembly / Customs and Excise",
+      "url": "https://www.nationalassembly.gov.bz/wp-content/uploads/2023/11/SI-No.-60-of-2023-CustomsDeclaration-Form-and-Green-Line-Notice-Amendment-Regulations-2023.pdf#page=5",
+      "checked": "2026-12-21"
     }
   ],
   "IL": [
@@ -6434,6 +6896,28 @@ const additions = {
       "authority": "Burkina Faso ANAC",
       "url": "https://anac.bf/drones/",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0354",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If you are a nonresident travelling to or from Burkina Faso with foreign-currency banknotes exceeding CFA 500,000 equivalent, make the written customs declaration required by BCEAO foreign-exchange rules. Preserve proof of prior cash import or qualifying purchase from an authorised intermediary for departure. Separate UMOA rules also apply to international cash and bearer instruments.",
+      "scope": "Nonresidents and foreign cash only, under BCEAO Instruction 06-07-2025 RFE Arts. 7–8, in UMOA member Burkina Faso. Not a rule for all currencies, residents or instruments.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO, signed Instruction 06-07-2025 RFE (official Benin Treasury mirror)",
+      "url": "https://tresorbenin.bj/documentation/serve/instruction-ndeg-06-07-2025-rfe-relative-a-la-delivrance-des-allocations-en-devises-aux-voyageurs-residents-et-non-residents#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0356",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing covered single-use disposable plastic bags and packaging, and plastic bags or packaging thinner than 70 microns, into Burkina Faso. Check Customs about specific statutory exemptions or authorisations before packing.",
+      "scope": "Burkina Faso Law 045-2024/ALT, covered bags and packaging only. Statutory industrial, public-health, reusable and other exceptions remain.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso National Assembly",
+      "url": "https://www.assembleenationale.bf/storage/Loi/vsKCQx5S21NWUS4mkV4wBdTeSZLllRpUsdF5zV7y.pdf#page=5",
+      "checked": "2026-12-21"
     }
   ],
   "BI": [
@@ -6447,6 +6931,28 @@ const additions = {
       "authority": "Bulletin Officiel du Burundi",
       "url": "https://amategeko.gov.bi/wp-content/uploads/2019/11/BOB_No5BIS-2018.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0361",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering or leaving Burundi, declare foreign currency cash exceeding USD 10,000 equivalent, Burundi banknotes exceeding BIF 200,000, or Burundi coins exceeding BIF 1,000, as required by the central bank exchange regulation. Check any additional restrictions with Customs.",
+      "scope": "Physical cash entry or exit, distinguishing foreign currencies, domestic notes and domestic coins. Declaration is not permission to export unrestricted amounts.",
+      "type": "Scoped official guidance",
+      "authority": "Bank of the Republic of Burundi",
+      "url": "https://www.brb.bi/sites/default/files/2024-10/R%C3%A9glementation%20des%20changes%20du%2028.12.2023.pdf#page=11",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0363",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing covered plastic bags and plastic packaging into Burundi. Check with the revenue authority whether your specific item falls under the prohibition or an authorised exemption, and pack reusable alternatives where practical.",
+      "scope": "Burundi controls under Decree 100/099 and tariff-specific implementing order, not all plastic goods; authorized exemptions may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Revenue Authority",
+      "url": "https://infocommerce.obr.bi/menu/25",
+      "checked": "2026-12-21"
     }
   ],
   "CA": [
@@ -6729,6 +7235,17 @@ const additions = {
       "authority": "Côte d’Ivoire Customs, Law No. 2022-975",
       "url": "https://www.douanes.ci/sites/default/files/code_de_douanes/Code_des_Douanes_Partie_Partie_Legis.pdf#page=25",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0437",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing covered plastic carrier bags and packaging bags to Côte d’Ivoire: import, possession and use of specified low-density thin/small or inadequately labelled bags are prohibited. The trade portal lists covered types, including bags used by individuals for carrying goods, and specified exceptions.",
+      "scope": "Specified plastic bags under decrees 2013-327 and 2014-844; not all plastic packaging or all bags.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire official trade information portal",
+      "url": "https://pwic.gouv.ci/en/plastic-bags-and-plastic-bag-waste/",
+      "checked": "2026-12-21"
     }
   ],
   "CZ": [
@@ -6755,6 +7272,28 @@ const additions = {
       "authority": "USDA Animal and Plant Health Inspection Service",
       "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-grenada",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0518",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Leave military-style uniforms and camouflage-pattern apparel at home unless you hold the necessary Grenadian authorization. The Military Uniforms Prohibition Act restricts bringing covered military uniforms and material into Grenada; check official definitions and exceptions before packing.",
+      "scope": "Grenadian statutory import restriction for covered uniforms and patterned material, not all clothing; footwear excluded from clothing definition.",
+      "type": "Scoped official guidance",
+      "authority": "Grenada Parliament",
+      "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap194A-MILITARY-UNIFORMS-PROHIBITION-ACT.pdf#page=2",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0519",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid bringing prohibited single-use plastic food-service products into Grenada. Regulations designate plastic food containers, cutlery and straws used in selling or providing food; check whether your items are covered and any authorization before travel.",
+      "scope": "Specified plastic food products defined in 2019 Order and import restriction in Non-Biodegradable Waste Control Act; not a general plastic baggage ban.",
+      "type": "Scoped official guidance",
+      "authority": "Grenada Parliament",
+      "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-30-of-2019-Non-Biodegradable-Waste-Control-Plastic-Food-Products-Order-2019.pdf",
+      "checked": "2026-12-21"
     }
   ],
   "KE": [
@@ -7106,6 +7645,17 @@ const additions = {
       "authority": "Afghan Embassy in Abu Dhabi",
       "url": "https://embassy.mfa.gov.af/en/visa/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0295",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before traveling through Afghanistan, check cash restrictions for your exact border. FinTRACA’s 2025 annual report cites a January 2025 order limiting physical cash carried by individuals through international airports to USD 5,000 and land borders to USD 500. Verify the current declaration process and any separate restrictions with Customs; this does not imply other financial instruments or foreign-currency amounts are unrestricted.",
+      "scope": "Afghanistan international airports and land border routes, physical cash; Order No. 4088 dated January 27 2025, as reported by FinTRACA.",
+      "type": "Scoped official guidance",
+      "authority": "Afghanistan Financial Transactions and Reports Analysis Center (FinTRACA)",
+      "url": "https://nra.fintraca.gov.af/fin_assets/Reports/Annual%20Report%202025%20-%20Final%20%28English%29.pdf#page=10",
+      "checked": "2026-12-21"
     }
   ],
   "AX": [
@@ -7197,6 +7747,17 @@ const additions = {
       "authority": "Mexico Secretary of Foreign Affairs",
       "url": "https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/259-guatemala",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0545",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If entering or leaving Guatemala carrying cash or monetary documents worth more than USD 10,000 (or its equivalent), declare the amount on the required form. Verify the current form and instructions before travel.",
+      "scope": "Guatemala inbound and outbound movement of money or documents; threshold strictly greater than USD 10,000 or equivalent.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala, Anti-Money Laundering Law, article 25, SENABED official copy",
+      "url": "https://www.senabed.gob.gt/2020/images/Informacion.publica/10.01/Ley_contra_el_lavado_de_dinero_y_otros_activos_actualizada.pdf#page=8",
+      "checked": "2026-12-21"
     }
   ],
   "GU": [
@@ -7338,6 +7899,82 @@ const additions = {
       "authority": "Malaysia Ministry of Foreign Affairs / Immigration Department",
       "url": "https://www.kln.gov.my/web/sgp_singapore/requirement_foreigner",
       "checked": "2026-12-19"
+    }
+  ],
+  "AR": [
+    {
+      "id": "s19-prioritized-0315",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing an electronic cigarette or related product for Argentina, confirm current personal-baggage requirements with customs and ANMAT. In May 2026 the authorities repealed the former blanket electronic-cigarette import prohibition and introduced a registration and control framework for new-generation nicotine products. This change alone does not establish that every device, liquid or quantity is admissible.",
+      "scope": "Argentina national regulatory transition, May 2026; passenger personal-use import exemptions, exact quantities and product-registration status not established by the announcement.",
+      "type": "Scoped official advisory",
+      "authority": "Argentina ANMAT and Ministry of Health",
+      "url": "https://www.argentina.gob.ar/noticias/anmat-y-el-ministerio-de-salud-de-la-nacion-acuerdan-un-nuevo-marco-para-los-productos-de",
+      "checked": "2026-12-21"
+    }
+  ],
+  "X-TRN": [
+    {
+      "id": "s19-prioritized-0758",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "UK travel advice advises against all travel to Transnistria. If you have an essential journey despite this warning, confirm your national entry documents for Moldova and the separate de facto checkpoint procedures. The UK advice says passports are checked at Transnistrian checkpoints but are not stamped; entry may be refused.",
+      "scope": "British passport-holder consular guidance for de facto Transnistrian checkpoints, not recognized international border admission or guaranteed access for any nationality.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/entry-requirements",
+      "checked": "2026-12-21"
+    }
+  ],
+  "CR": [
+    {
+      "id": "s19-prioritized-0453",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing synthetic-nicotine vaping products, specified related accessories or cannabinoid vaping liquids for Costa Rica, check current import rules with Customs. The 2025 customs resolution implemented a prohibition on these specified goods pending a technical regulation; confirm current implementation and any personal-baggage exceptions before departure.",
+      "scope": "Specified products under customs resolution only; no general e-cigarette import or possession claim.",
+      "type": "Scoped official advisory",
+      "authority": "Costa Rica Ministry of Finance, General Customs Directorate",
+      "url": "https://www.hacienda.go.cr/docs/MH-DGA-RES-0683-2025.pdf",
+      "checked": "2026-12-21"
+    }
+  ],
+  "EG": [
+    {
+      "id": "s19-prioritized-0490",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Before bringing military or camouflage clothing into Egypt, check clearance requirements with Customs. Egypt Customs lists military/camouflage clothing among restricted items subject to the approval of competent authorities, including the Ministry of Defense.",
+      "scope": "Military/camouflage clothing customs control only; not ordinary clothing or blanket local dress restrictions.",
+      "type": "Scoped official guidance",
+      "authority": "Egypt Customs Authority, Travel and Tourism guidance",
+      "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0492",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing e-cigarettes for Egypt, check clearance requirements with Customs and the competent regulator. Egypt Customs lists electronic cigarettes among restricted goods subject to regulatory controls.",
+      "scope": "Electronic cigarette import status only; no ordinary tobacco allowance, universal import ban, quantity allowance or permission to vape inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Egypt Customs Authority, Travel and Tourism guidance",
+      "url": "https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1",
+      "checked": "2026-12-21"
+    }
+  ],
+  "RW": [
+    {
+      "id": "s19-prioritized-0650",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When carrying cash or bearer negotiable instruments worth RWF 10 million or more (or equivalent), disclose them on request when entering Rwanda and declare them upfront when transiting or departing. Include amounts carried by accompanied minors when calculating the threshold; the accompanying adult makes the declaration or disclosure as applicable.",
+      "scope": "Rwanda cross-border cash and bearer negotiable instruments, inbound, transit and outbound; inclusive local-currency threshold.",
+      "type": "Scoped official guidance",
+      "authority": "Rwanda Financial Intelligence Centre",
+      "url": "https://www.fic.gov.rw/updates/news-detail/understanding-the-cross-border-cash-bnis-declaration-disclose",
+      "checked": "2026-12-21"
     }
   ]
 };

@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.39
+# VisaBrowser v0.4.40
 - **Problem:** Travelers with different passports need to compare entry requirements and identify rules requiring confirmation.
 - **Architecture:** A mobile-first browser app compares passport-specific data and can save a data pack for offline use.
 - **Verified scope:** The November 2026 [P2 closeout](docs/verification/P2-CLOSEOUT-2026-11-21.md) screened 5,871 flagged passport–destination pairs; this is not complete verification of all rules.
@@ -7,9 +7,9 @@
 
 VisaBrowser is a mobile-first browser app for comparing tourist entry requirements for one traveler or a group with different passports. **The hosted browser link is the primary product**; no download, account, or installation is required. A secondary, optional Windows local-server package is available for people who prefer to run a copy on their own machine.
 
-## What's new in v0.4.39
+## What's new in v0.4.40
 
-Adds 16 scoped traveler advisories across 14 destinations from S19 Waves 4–5. Existing evidence is retained; unresolved or conflicting findings remain tracked separately. See [release notes](docs/Release-Notes-v0.4.39.md).
+Adds 57 scoped traveler advisories across 46 destinations from S19 Waves 6–8. Existing evidence is retained; unresolved or conflicting findings remain tracked separately. See [release notes](docs/Release-Notes-v0.4.40.md).
 
 ## What's new in v0.4.36
 
