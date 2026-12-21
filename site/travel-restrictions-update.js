@@ -299,6 +299,17 @@ const additions = {
       "authority": "Ukraine State Customs Service",
       "url": "https://customs.gov.ua/en/informatsiia-dlia-gromadian",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0689",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Prepare a valid passport and any visa required for your travel to Ukraine, and be ready to document the purpose of your stay. Under Article 8 of the Law on Border Control, proof of adequate funds is also an entry condition for travelers covered by the government’s designated-country list; confirm the applicable requirements for your nationality and current border restrictions.",
+      "scope": "Ordinary foreign-national and stateless-person entry under Article 8, financial evidence only for designated-country/listed residents; no indefinite visa waiver or exception claim.",
+      "type": "Scoped official guidance",
+      "authority": "Verkhovna Rada of Ukraine, Law 1710-VI, Article 8",
+      "url": "https://data.rada.gov.ua/ogd/zak/perv/text/d307636.htm",
+      "checked": "2026-12-19"
     }
   ],
   "UG": [
@@ -1697,6 +1708,28 @@ const additions = {
       "authority": "moecc.gov.so",
       "url": "https://moecc.gov.so/somalia-announces-ban-on-plastic-bags-to-combat-pollution/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0666",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For entry via an airport applying federal Somalia immigration procedures, obtain the required electronic travel authorization before travel and carry an approved copy. The civil aviation publication distinguishes passengers entering the country from those transferring at the same airport; confirm whether you qualify for transit treatment with the carrier. Check Hargeisa separately, and consider the reported eVisa data breach before submitting personal details.",
+      "scope": "Federal immigration procedures for air passengers entering Somalia; not an assertion that the eVisa is valid for Somaliland entry or that all connections are visa-free.",
+      "type": "Scoped official guidance",
+      "authority": "Somalia Civil Aviation Authority; UK FCDO",
+      "url": "https://aip.scaa.gov.so/eaip/2026-07-09-AIRAC-AMDT-01-2026/eAIP/HC-GEN-1.3-en-GB.html",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0667",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Before travel to Somalia, including Somaliland, check the legality and any permits for your specific medication with the authorities at your arrival point. Canadian consular guidance warns that many prescriptions are unavailable locally and recommends taking a sufficient lawful supply in original packaging with prescription copies.",
+      "scope": "Canadian consular medical-preparation advisory; no authorization, allowed quantities or controlled-substance limits established.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/somalia",
+      "checked": "2026-12-19"
     }
   ],
   "AW": [
@@ -3611,6 +3644,17 @@ const additions = {
       "authority": "Australian Department of Foreign Affairs and Trade",
       "url": "https://www.smartraveller.gov.au/destinations/asia/tajikistan",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0679",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Declare goods that may be prohibited or subject to duty or tax when entering or leaving Tajikistan. UK consular guidance reports customs forms available in Russian and English; ask Customs which form and item-specific restrictions apply.",
+      "scope": "FCDO guidance for full UK citizen passports, general declarations only; no item-specific allowance or cash thresholds.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements",
+      "checked": "2026-12-19"
     }
   ],
   "KI": [
@@ -4361,6 +4405,17 @@ const additions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/tunisia.html",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-0686",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If applying for a Tunisian tourist visa through the embassy in Washington, check the passport requirement before submitting: the checklist asks for at least six months of validity, a copy of the passport information page, a recent photo and evidence of lawful US status.",
+      "scope": "Tourist visa applicants at the Tunisian embassy in Washington only; no universal arrival passport-validity claim.",
+      "type": "Scoped official guidance",
+      "authority": "Embassy of the Republic of Tunisia in the United States",
+      "url": "https://www.tunisianembassy.org/visa-services/",
+      "checked": "2026-12-19"
     }
   ],
   "GP": [
@@ -5595,6 +5650,17 @@ const additions = {
       "authority": "Syrian General Authority of Civil Aviation and Air Transport",
       "url": "https://gaca.gov.sy/en/individuals/baggage",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0672",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "For arrival by air in Syria, check with Syrian Customs whether items outside ordinary personal effects or reasonable duty-free quantities need advance authorization or declaration. The October 2026 civil aviation publication lists restricted or prohibited goods, including articles contrary to public order; ask Customs about classification rather than assuming permission.",
+      "scope": "Air passenger customs information in Syrian eAIP GEN 1.3 dated 28 October 2026; not a quantitative allowance or a land/sea baggage rule.",
+      "type": "Scoped official advisory",
+      "authority": "Syrian General Authority of Civil Aviation",
+      "url": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/section/40",
+      "checked": "2026-12-19"
     }
   ],
   "TF": [
@@ -5608,6 +5674,17 @@ const additions = {
       "authority": "taaf.fr",
       "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-en-antarctique/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0675",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Before visiting Crozet, Kerguelen, Saint-Paul or Amsterdam, foreign nationals should arrange the required visa in advance with TAAF. Access and anchoring by pleasure vessels are strictly restricted; ask TAAF about exceptional authorization and landing permission before departure.",
+      "scope": "Named southern islands only; foreign-national visa and pleasure-vessel access procedures, not Antarctica or all French overseas territories.",
+      "type": "Scoped official guidance",
+      "authority": "Terres australes et antarctiques françaises (TAAF)",
+      "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+      "checked": "2026-12-19"
     }
   ],
   "TM": [
@@ -5632,6 +5709,17 @@ const additions = {
       "authority": "Embassy of Malaysia in Ashgabat, Ministry of Foreign Affairs",
       "url": "https://www.kln.gov.my/web/tkm_ashgabat/travel_advisory",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0685",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "If arriving by air in Turkmenistan, prepare for an arrival COVID-19 test. UK and US consular guidance report a US$31 fee payable in cash. Confirm whether testing is still required and the current charge with your Turkmen sponsor before travel.",
+      "scope": "Air arrivals only; foreign government consular reports; no local law, land-border applicability or fixed future fee claimed.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
+      "checked": "2026-12-19"
     }
   ],
   "UM": [
@@ -5769,6 +5857,17 @@ const additions = {
       "authority": "jan.mayen.no",
       "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0732",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "Non-Norwegian citizens must arrange permission before visiting Jan Mayen. The station commander handles visits of up to 24 hours, Nordland’s police chief visits of up to one week, and the Norwegian Ministry of Justice longer visits. Confirm landing arrangements and your separate passport, visa and transit requirements.",
+      "scope": "Jan Mayen visitor permission by nationality and intended duration, not Schengen visa or mainland entry. Landing availability is separate.",
+      "type": "Scoped official guidance",
+      "authority": "Jan Mayen station commander (Norwegian authorities)",
+      "url": "https://jan.mayen.no/nyheter/guidelines-for-ship-calls-and-visitors-to-jan-mayen-2023/",
+      "checked": "2026-12-19"
     }
   ],
   "X-JEJ": [
@@ -7150,6 +7249,95 @@ const additions = {
       "authority": "France-Visas, French government",
       "url": "https://www.france-visas.gouv.fr/en/web/france-visas/visa-de-court-sejour",
       "checked": "2026-12-18"
+    }
+  ],
+  "SL": [
+    {
+      "id": "s19-prioritized-0663",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Complete Sierra Leone's online Health Declaration Form no earlier than 72 hours before your intended travel date. The National Public Health Agency's portal provides separate arrival and departure forms; confirm the current procedure at your point of entry and with your carrier.",
+      "scope": "NPHA Health Travel Portal; inbound and outbound health declaration as described by agency; not a visa.",
+      "type": "Scoped official guidance",
+      "authority": "Sierra Leone National Public Health Agency",
+      "url": "https://poep.npha.gov.sl/index.aspx",
+      "checked": "2026-12-19"
+    }
+  ],
+  "TD": [
+    {
+      "id": "s19-prioritized-0674",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "On arrival in Chad, be ready to submit a signed disembarkation card or, when crossing by land or river, report to the border register. Confirm the current form and procedure with your carrier and border authorities.",
+      "scope": "Foreigners governed by Decree 0128 of 23 July 2024, article 28; arrival procedure, not police registration after arrival.",
+      "type": "Scoped official guidance",
+      "authority": "Chad Ministry of Security, Decree 0128 of 23 July 2024, article 28",
+      "url": "https://securite.gouv.td/wp-content/uploads/2024/09/decret-0128-du-23-juillet-2024-fixant-les-conditions-dadmission-au-sejour-des-etrangers-sur-le-territoire-de-la-Republique-du-Tchad-.pdf#page=7",
+      "checked": "2026-12-19"
+    }
+  ],
+  "VG": [
+    {
+      "id": "s19-prioritized-0702",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Use the BVI digital entry/departure card’s customs section for required declarations of goods, currency and restricted or prohibited items. Confirm applicable item-specific allowances or duties with His Majesty’s Customs before packing.",
+      "scope": "British Virgin Islands travelers entering by air or sea; ED card customs declaration, not independent permission to carry restricted goods or numerical duty-free thresholds.",
+      "type": "Scoped official guidance",
+      "authority": "Government of the Virgin Islands, Immigration and His Majesty’s Customs",
+      "url": "https://www.gov.vg/service-details/complete-your-bvi-entry-and-departure-card",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0703",
+      "phase": "before_go",
+      "title": "Passport, visa, ETA and transit rules",
+      "text": "If you are not a BVIslander or Belonger, carry a passport valid throughout your stay; the Immigration Department accepts a U.S. passport card for U.S. travelers, but verify that your carrier and travel route accept it. The passport-exception procedure is limited to BVIslanders and Belongers; eligible travelers must request permission at least 48 hours before arrival.",
+      "scope": "BVI Immigration Department document reminder effective March 1, 2025 until further notice; U.S. passport card acceptance is destination-side only, not airline or transit authorization.",
+      "type": "Scoped official guidance",
+      "authority": "British Virgin Islands Department of Immigration",
+      "url": "https://gov.vg/news/valid-passport-required-enter-virgin-islands",
+      "checked": "2026-12-19"
+    }
+  ],
+  "VI": [
+    {
+      "id": "s19-prioritized-0704",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If arriving in the U.S. Virgin Islands by boat from abroad, arrange for the vessel master to immediately report arrival to CBP. This also applies to a foreign vessel arriving from a U.S. port, or a U.S. vessel with foreign merchandise that has not been entered. Check local reporting instructions for your vessel and itinerary.",
+      "scope": "Vessel arrival reporting under 19 CFR §4.2; not a universal airline-passenger arrival form or all domestic voyages.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Customs and Border Protection / eCFR",
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-4/section-4.2",
+      "checked": "2026-12-19"
+    }
+  ],
+  "X-KUR": [
+    {
+      "id": "s19-prioritized-0737",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For an international arrival at Erbil International Airport, be ready to present your passport and arrival card at immigration. Confirm the current card procedure with the airport before travel; do not assume that all other Kurdistan Region checkpoints use the same form.",
+      "scope": "Erbil International Airport arrival procedure, not a universal regional immigration form, online submission or carrier boarding requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Erbil International Airport",
+      "url": "https://erbilairport.com/english/airport-guide/arrival/immigration",
+      "checked": "2026-12-19"
+    }
+  ],
+  "X-SAB": [
+    {
+      "id": "s19-prioritized-0743",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "For an international arrival in Malaysia on a Sabah or Sarawak itinerary, submit the Malaysia Digital Arrival Card (MDAC) through the official portal within three days before arrival unless you fall into a published exemption. Check the exemption list and your first Malaysian immigration checkpoint before departure. This is not a visa.",
+      "scope": "International entry into Malaysia; not domestic transfers or a visa determination.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Ministry of Foreign Affairs / Immigration Department",
+      "url": "https://www.kln.gov.my/web/sgp_singapore/requirement_foreigner",
+      "checked": "2026-12-19"
     }
   ]
 };
