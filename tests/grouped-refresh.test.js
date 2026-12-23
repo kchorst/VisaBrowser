@@ -17,19 +17,28 @@ test('Each grouped route is nationality- and exact captured label-scoped, offici
     }
     // A source that explicitly conflicts or changes label cannot use the group fallback.
     const wrong={...raw,reason:'Conflicting eligibility'};
-    assert.equal(reviewedRule(passenger(p),g.destination,wrong,{}).reason,wrong.reason,key);
+    const conflictResult=reviewedRule(passenger(p),g.destination,wrong,{});
+    if(g.replaceGenericZA)assert.deepEqual(conflictResult.options,['pending'],key);else assert.equal(conflictResult.reason,wrong.reason,key);
     const changed=pending('Unverified different label');
     assert.equal(reviewedRule(passenger(p),g.destination,changed,{}).reason,changed.reason,key);
     const denied={...raw,options:['advance'],reason:undefined};
-    assert.deepEqual(reviewedRule(passenger(p),g.destination,denied,{}).options,['advance'],key);
+    assert.deepEqual(reviewedRule(passenger(p),g.destination,denied,{}).options,g.replaceGenericZA?['pending']:['advance'],key);
     const conflict={...raw,notes:['Visa required.']};
-    assert.equal(reviewedRule(passenger(p),g.destination,conflict,{}).reason,conflict.reason,key);
+    const conflictingNote=reviewedRule(passenger(p),g.destination,conflict,{});
+    if(g.replaceGenericZA)assert.deepEqual(conflictingNote.options,['pending'],key);else assert.equal(conflictingNote.reason,conflict.reason,key);
     if(g.options.includes('free'))assert.ok(g.flags?.length||g.condition,key);
   }
 });
 test('No generic ETA promotion for unreviewed nationality or withheld passport type',()=>{
-  for(const [p,d,label] of [['PS','KE','Electronic Travel Authorisation'],['CN','KN','Electronic Travel Authorisation'],['LC','GH','Electronic Travel Authorisation (ETA)'],['SO','AU','Admission restricted'],['TW','CA','Electronic Travel Authority']]){
+  for(const [p,d,label] of [['PS','KE','Electronic Travel Authorisation'],['CN','KN','Electronic Travel Authorisation'],['TW','CA','Electronic Travel Authority']]){
     const raw=pending(label);
     assert.equal(reviewedRule(passenger(p),d,raw,{}).reason,raw.reason);
+  }
+});
+
+test('Priority Ghana and Somalia passport cases remain official-backed pending, not visa-free or denied',()=>{
+  for(const [p,d,l] of [['LC','GH','Electronic Travel Authorisation (ETA)'],['SO','AU','Admission restricted']]){
+    const r=reviewedRule(passenger(p),d,pending(l),{});
+    assert.deepEqual(r.options,['pending']); assert.ok(r.official); assert.ok(r.reason);
   }
 });

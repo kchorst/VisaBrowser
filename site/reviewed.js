@@ -1601,6 +1601,250 @@ export const refreshGroupEvidence = [
     }
   },
   {
+    "destination": "ZA",
+    "options": [
+      "advance"
+    ],
+    "official": "https://cancilleria.gov.co/politica-exterior/asuntos-bilaterales/africa/sudafrica",
+    "condition": "Colombian ordinary passport holders require pre-travel visa or approved authorization. Check whether current South African ETA eligibility and arrival port permit that route; do not assume eligibility from the source label.",
+    "replaceGenericZA": true,
+    "routes": [
+      {
+        "title": "South African ETA eligibility",
+        "url": "https://eta.dha.gov.za/eta-landing"
+      }
+    ],
+    "labelsByPassport": {
+      "CO": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "ZA",
+    "options": [
+      "advance"
+    ],
+    "official": "https://pretoria.mfa.gov.rs/en/press-service/activities/changes-entry-requirements-citizens-republic-serbia-travelling-republic-south-africa",
+    "condition": "Serbian ordinary passport holders require a visa or approved ETA before travel. ETA may be available for entry through O.R. Tambo, Cape Town, Lanseria or King Shaka airports. Confirm route eligibility; emergency travel documents are excluded.",
+    "replaceGenericZA": true,
+    "routes": [
+      {
+        "title": "South African ETA application",
+        "url": "https://eta.dha.gov.za/"
+      }
+    ],
+    "labelsByPassport": {
+      "RS": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "CF",
+    "options": [
+      "advance"
+    ],
+    "official": "https://www.kdmid.ru/docs/central-african-republic/information-about-the-country/",
+    "condition": "Obtain a visa through the Central African Republic embassy before travel; the current availability of the conditional eVisa route was not confirmed.",
+    "labelsByPassport": {
+      "RU": "Visa required / eVisa (conditional)"
+    }
+  },
+  {
+    "destination": "LS",
+    "options": [
+      "advance"
+    ],
+    "official": "https://www.kdmid.ru/docs/lesotho/information-about-the-country/",
+    "condition": "Apply for a visa before travel; Russian consular guidance says electronic visas were discontinued in 2023. Confirm any updated online route directly with the Lesotho mission.",
+    "labelsByPassport": {
+      "RU": "Visa required / Online Visa"
+    }
+  },
+  {
+    "destination": "ML",
+    "options": [
+      "advance"
+    ],
+    "official": "https://www.kdmid.ru/docs/mali/information-about-the-country/",
+    "condition": "Obtain a visa in advance through the Malian embassy; Russian consular guidance says visas are not obtainable at Bamako airport. Confirm any online application alternative.",
+    "labelsByPassport": {
+      "RU": "Visa required / Online visa"
+    }
+  },
+  {
+    "destination": "YE",
+    "options": [
+      "advance"
+    ],
+    "official": "https://www.kdmid.ru/docs/yemen/information-about-the-country/",
+    "condition": "Russian consular guidance requires an entry visa via the Yemeni embassy. Confirm any special eVisa eligibility and route with the authority before travel. Review current security advisories; do not rely on visa approval as an indication of safety.",
+    "labelsByPassport": {
+      "RU": "Visa required / eVisa (conditional)"
+    }
+  },
+  {
+    "destination": "GH",
+    "options": [
+      "pending"
+    ],
+    "official": "https://evisa.immigration.gov.gh/eta-applicant-guide.html",
+    "reason": "Saint Lucia was not confirmed in the official bilateral waiver roster. Use the current official Ghana eligibility checker; if it returns eVisa Required, obtain that visa before travel. Do not assume ETA eligibility.",
+    "condition": "Check the official portal for the exact passport and travel purpose.",
+    "routes": [
+      {
+        "title": "Official Ghana eligibility checker",
+        "url": "https://evisa.immigration.gov.gh/"
+      }
+    ],
+    "labelsByPassport": {
+      "LC": "Electronic Travel Authorisation (ETA)"
+    }
+  },
+  {
+    "destination": "AU",
+    "options": [
+      "pending"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+    "reason": "An appropriate Australian visa is needed before travel. Confirm whether your exact Somali travel document is accepted by Home Affairs; no specific blanket tourist entry ban was verified.",
+    "condition": "Do not rely on eligibility until the document and required visa are confirmed.",
+    "labelsByPassport": {
+      "SO": "Admission restricted"
+    }
+  },
+  {
+    "destination": "SC",
+    "options": [
+      "free"
+    ],
+    "official": "https://ics.gov.sc/permits/visitors-permit",
+    "stay": "Visitor permit on arrival, normally up to three months if granted",
+    "flags": [
+      "Obtain Seychelles Electronic Travel Authorisation before departure"
+    ],
+    "condition": "Use a recognized valid passport; carry onward or return ticket, confirmed accommodation and sufficient funds. Admission is subject to eligibility.",
+    "routes": [
+      {
+        "title": "Seychelles immigration entry procedures",
+        "url": "https://www.ics.gov.sc/index.php/visa-and-travel/visiting-seychelles"
+      }
+    ],
+    "labelsByPassport": {
+      "AT": "ETA",
+      "BG": "ETA",
+      "CH": "ETA",
+      "CY": "ETA",
+      "ES": "ETA",
+      "GR": "ETA",
+      "HR": "Electronic Travel Authorisation",
+      "HU": "ETA",
+      "IR": "Electronic Travel Authorisation",
+      "IT": "eTA",
+      "MT": "ETA",
+      "PT": "ETA",
+      "RO": "ETA",
+      "YE": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "MZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://evisa.gov.mz/",
+    "stay": "Up to 30 days for qualifying tourist trips",
+    "flags": [
+      "Apply for the Mozambique ETA before travel through the official portal"
+    ],
+    "condition": "Use a qualifying passport on the official ETA list. Confirm current application fee and processing time; the visa exemption does not remove the pre-travel authorization requirement. Confirm entry requirements for other trip purposes.",
+    "routes": [
+      {
+        "title": "Mozambique embassy visa exemption list",
+        "url": "https://embamoc.jp/visas"
+      },
+      {
+        "title": "UK travel advice: updated ETA process",
+        "url": "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements"
+      }
+    ],
+    "labelsByPassport": {
+      "AE": "Electronic Travel Authorization",
+      "CA": "Electronic Travel Authorization",
+      "CH": "Electronic Travel Authorization",
+      "CN": "Electronic Travel Authorization",
+      "DE": "Electronic Travel Authorization",
+      "GB": "ETA / Visa not required",
+      "ID": "Electronic Travel Authorization",
+      "IL": "Electronic Travel Authorization",
+      "JP": "Electronic Travel Authorization",
+      "KR": "Electronic Travel Authorization",
+      "RU": "Electronic Travel Authorization",
+      "SG": "Electronic Travel Authorization",
+      "UA": "Electronic Travel Authorization",
+      "US": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "LK",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://www.immigration.gov.lk/pages_e.php?id=60",
+    "stay": "30 days, double entry under the published tourist visa scheme",
+    "flags": [
+      "Obtain Sri Lanka tourist visa (ETA) before travel"
+    ],
+    "condition": "Eligible nationals receive a no-fee tourist visa under the scheme effective May 25, 2026. Check current eligibility, passport and admission requirements.",
+    "routes": [
+      {
+        "title": "Sri Lanka official ETA application",
+        "url": "https://www.eta.gov.lk/"
+      }
+    ],
+    "labelsByPassport": {
+      "DE": "Electronic Travel Authorization",
+      "GB": "ETA",
+      "IR": "Electronic Travel Authorisation",
+      "NZ": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "LK",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://www.immigration.gov.lk/pages_e.php?id=60",
+    "flags": [
+      "Obtain Sri Lanka tourist visa (ETA) before travel"
+    ],
+    "condition": "Current Sri Lanka immigration guidance requires foreign visitors to obtain ETA before arrival. Check nationality-specific application procedures, approvals, fee and authorized stay; no free-of-charge scheme or guarantee of issuance assumed.",
+    "routes": [
+      {
+        "title": "Official Sri Lanka ETA portal and application alerts",
+        "url": "https://www.eta.gov.lk/"
+      }
+    ],
+    "labelsByPassport": {
+      "AL": "Electronic Travel Authorisation",
+      "AO": "Electronic Travel Authorization",
+      "BB": "Electronic Travel Authorization",
+      "CF": "Electronic Travel Authorization",
+      "DZ": "Electronic Travel Authorization",
+      "KN": "Electronic Travel Authorization",
+      "LC": "Electronic Travel Authorization",
+      "LY": "Electronic Travel Authorization",
+      "MD": "Electronic Travel Authorization",
+      "RO": "Electronic Travel Authorisation",
+      "SI": "Electronic Travel Authorisation",
+      "SM": "Electronic Travel Authorization",
+      "ST": "Electronic Travel Authorization",
+      "TD": "Electronic Travel Authorization",
+      "TG": "Electronic Travel Authorization",
+      "TT": "Electronic Travel Authorization",
+      "TZ": "Electronic Travel Authorization",
+      "UA": "Electronic Travel Authorization",
+      "UG": "Electronic Travel Authorization"
+    }
+  },
+  {
     "destination": "CA",
     "options": [
       "free"
@@ -1817,11 +2061,13 @@ const refreshGroupByPair = new Map(refreshGroupEvidence.flatMap(group =>
 
 export function reviewedRule(passenger, destination, base, data) {
   const prior = previouslyReviewedRule(passenger, destination, base, data);
-  if (prior !== base || prior?.official || passenger.documents?.length) return prior;
   const group = refreshGroupByPair.get(destination + ':' + passenger.passport);
+  const replaceGenericZA = group?.replaceGenericZA && destination === 'ZA' &&
+    prior?.reason === 'The source gives an ETA label without confirming eligibility for this passport. Check the available visa route and participating entry points.';
+  if ((!replaceGenericZA && (prior !== base || prior?.official)) || passenger.documents?.length) return prior;
   if (!group || base?.sourceText !== group.labelsByPassport[passenger.passport] ||
       base?.options?.length || !reviewedWaiverLabel(base, [group.labelsByPassport[passenger.passport]])) return prior;
-  const { destination: _destination, labelsByPassport: _labels, verify, expires, expiryReason, ...result } = group;
+  const { destination: _destination, labelsByPassport: _labels, verify, expires, expiryReason, replaceGenericZA: _replaceGenericZA, ...result } = group;
   if (expires && Date.now() >= Date.parse(expires))
     return unknown(expiryReason || 'This time-limited exemption has expired; check current official eligibility.',
       result.official, 'Current tourism authorization requirements', [], { condition: result.condition, routes: result.routes });
