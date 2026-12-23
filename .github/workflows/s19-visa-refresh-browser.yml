@@ -1,0 +1,49 @@
+name: S19 captured refresh candidate browser audit
+on:
+  push:
+    branches: [s19-passport-refresh-browser-20261223]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  browser-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: s19-passport-refresh-review-only
+          path: review-artifact
+          run-id: 51397214436
+          github-token: ${{ github.token }}
+      - name: Verify and use exact captured snapshot
+        run: |
+          echo 'a423a2a6ba3ae893efdb367126f7978b4297a8a54f87f6a3fe395f81b6fd5f8e  review-artifact/site/data/index.json' | sha256sum -c
+          echo '30ae7cfc08d27921f1ccc26ebbe5b229daf409b0f48a03996fb80386d9a1ce3d  review-artifact/site/data/offline-manifest.json' | sha256sum -c
+          rm -rf site/data
+          cp -a review-artifact/site/data site/data
+          pip install -r scripts/requirements.txt
+          python scripts/validate.py
+      - name: Python source and verification tests
+        run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Independent browser and offline journeys
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install chromium
+          python -u tests/browser_candidate_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s19-captured-refresh-browser-results
+          path: browser-audit-results.json
+          if-no-files-found: warn
+          retention-days: 90
