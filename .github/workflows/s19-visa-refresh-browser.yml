@@ -1,4 +1,4 @@
-name: S19 captured refresh candidate browser audit
+name: S19 captured refresh remediation audit
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -33,6 +33,17 @@ jobs:
           cp -a review-artifact/site/data site/data
           pip install -r scripts/requirements.txt
           python scripts/validate.py
+      - uses: actions/checkout@v6
+        with:
+          ref: 233e144bd32eadc232e50c746f2a24d31629083c
+          path: previous-baseline
+          persist-credentials: false
+      - name: Reviewed-rule regression comparison
+        run: |
+          mkdir -p evidence
+          node tests/compare-remediation.mjs previous-baseline/site/data site/data evidence
+      - name: Node regression tests
+        run: npm test
       - name: Python source and verification tests
         id: source-tests
         continue-on-error: true
@@ -45,8 +56,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-captured-refresh-browser-results
-          path: browser-audit-results.json
+          name: s19-captured-refresh-remediation-results
+          path: |
+            browser-audit-results.json
+            evidence/reviewed-output-diff.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate

@@ -1,4 +1,4 @@
-import { reviewedP2Rule } from './p2-reviewed.js';
+import { reviewedP2Rule, reviewedWaiverLabel } from './p2-reviewed.js';
 // Destination authorities for the reviewed cases. Keep conditions tied to the
 // specific route they describe, rather than copying them onto the baseline rule.
 const official = {
@@ -543,7 +543,7 @@ export function reviewedRule(passenger, destination, base, data) {
       notes: ['Australia calls its ETA subclass 601 a visa; eligible U.S. ordinary passports may apply via the official Australian ETA app.'],
       routes: [{ title: 'Australia ETA subclass 601', url: official.australiaUs }]
     });
-    if (destination === 'NZ' && base?.options?.includes('free')) return rule('free', official.nzWaiverUs, {
+    if (destination === 'NZ' && reviewedWaiverLabel(base, ['Electronic Travel Authority', 'NZeTA'])) return rule('free', official.nzWaiverUs, {
       stay: 'Generally up to three months per visit',
       flags: ['Obtain NZeTA before travel'],
       notes: ['NZeTA is a pre-travel authority for eligible visa-waiver visitors. Fees and visitor levy may apply; check current official amounts.'],
@@ -625,9 +625,14 @@ export function reviewedRule(passenger, destination, base, data) {
       : rule('permit', official.mayen, { notes, condition: 'Obtain prior visitor permission from the authority responsible for the length of your stay.' });
   }
   if (destination === 'ZA') return southAfrica(passenger, base);
-  if (destination === 'IL' && ['US', 'JP'].includes(nationality) && base?.options?.includes('free'))
-    return { ...base, official: 'https://www.gov.il/en/service/group_entry_to_israel',
+  if (destination === 'IL' && ['US', 'JP'].includes(nationality) &&
+      reviewedWaiverLabel(base, ['Electronic Travel Authorization', 'ETA-IL'])) {
+    // Retain existing raw notes, but never leave a stale unclassified-label reason on a reviewed rule.
+    const { reason, ...raw } = base;
+    return { ...raw, options: ['free'], stay: '90 days maximum, subject to admission',
+      official: official.israelEta,
       flags: [...new Set([...(base.flags ?? []), 'Obtain ETA-IL before travel'])] };
+  }
   if (destination === 'KN' && nationality === 'XK') return unknown(
     'Confirm whether an eTA is sufficient for a Kosovo passport or an e-visa is also required.',
     official.kn, 'Kosovo passport St Kitts and Nevis eTA e-visa entry requirement',
