@@ -36,9 +36,13 @@ test('No generic ETA promotion for unreviewed nationality or withheld passport t
   }
 });
 
-test('Priority Ghana and Somalia passport cases remain official-backed pending, not visa-free or denied',()=>{
-  for(const [p,d,l] of [['LC','GH','Electronic Travel Authorisation (ETA)'],['SO','AU','Admission restricted']]){
-    const r=reviewedRule(passenger(p),d,pending(l),{});
-    assert.deepEqual(r.options,['pending']); assert.ok(r.official); assert.ok(r.reason);
-  }
+test('Three priority cases have passport-specific official evidence and restrictions',()=>{
+ for(const p of ['AG','LC']){
+   const r=reviewedRule(passenger(p),'GH',pending('Electronic Travel Authorisation (ETA)'),{});
+   assert.deepEqual(r.options,['free']); assert.match(r.flags.join(' '),/ETA before travel/);
+   assert.match(r.condition,/90 days/); assert.ok(r.official);
+ }
+ const so=reviewedRule(passenger('SO'),'AU',pending('Admission restricted'),{});
+ assert.deepEqual(so.options,['denied']); assert.match(so.condition,/4021\(b\)/);
+ assert.match(so.condition,/not a blanket nationality ban/); assert.ok(so.official);
 });

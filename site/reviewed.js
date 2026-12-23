@@ -1587,7 +1587,6 @@ export const refreshGroupEvidence = [
       "ZA": "Electronic Travel Authorisation (ETA)",
       "ZM": "Electronic Travel Authorisation (ETA)",
       "ZW": "Electronic Travel Authorisation (ETA)",
-      "AG": "Electronic Travel Authorisation (ETA)",
       "BB": "Electronic Travel Authorisation (ETA)",
       "BS": "Electronic Travel Authorisation (ETA)",
       "DM": "Electronic Travel Authorisation (ETA)",
@@ -1678,36 +1677,6 @@ export const refreshGroupEvidence = [
     "condition": "Russian consular guidance requires an entry visa via the Yemeni embassy. Confirm any special eVisa eligibility and route with the authority before travel. Review current security advisories; do not rely on visa approval as an indication of safety.",
     "labelsByPassport": {
       "RU": "Visa required / eVisa (conditional)"
-    }
-  },
-  {
-    "destination": "GH",
-    "options": [
-      "pending"
-    ],
-    "official": "https://evisa.immigration.gov.gh/eta-applicant-guide.html",
-    "reason": "Saint Lucia was not confirmed in the official bilateral waiver roster. Use the current official Ghana eligibility checker; if it returns eVisa Required, obtain that visa before travel. Do not assume ETA eligibility.",
-    "condition": "Check the official portal for the exact passport and travel purpose.",
-    "routes": [
-      {
-        "title": "Official Ghana eligibility checker",
-        "url": "https://evisa.immigration.gov.gh/"
-      }
-    ],
-    "labelsByPassport": {
-      "LC": "Electronic Travel Authorisation (ETA)"
-    }
-  },
-  {
-    "destination": "AU",
-    "options": [
-      "pending"
-    ],
-    "official": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
-    "reason": "An appropriate Australian visa is needed before travel. Confirm whether your exact Somali travel document is accepted by Home Affairs; no specific blanket tourist entry ban was verified.",
-    "condition": "Do not rely on eligibility until the document and required visa are confirmed.",
-    "labelsByPassport": {
-      "SO": "Admission restricted"
     }
   },
   {
@@ -2052,6 +2021,48 @@ export const refreshGroupEvidence = [
       "JP": "Electronic Travel Authority",
       "KR": "Electronic Travel Authority",
       "US": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "GH",
+    "options": [
+      "free"
+    ],
+    "official": "https://evisa.immigration.gov.gh/visa-information",
+    "flags": [
+      "Obtain free Ghana ETA before travel"
+    ],
+    "condition": "The official nationality checker confirms a Caribbean visa waiver with required free single-entry ETA valid for 90 days. Confirm authorized stay, passport validity and current requirements before departure; ETA approval is not guaranteed admission.",
+    "routes": [
+      {
+        "title": "Official Ghana ETA applicant guide",
+        "url": "https://evisa.immigration.gov.gh/eta-applicant-guide.html"
+      }
+    ],
+    "labelsByPassport": {
+      "AG": "Electronic Travel Authorisation (ETA)",
+      "LC": "Electronic Travel Authorisation (ETA)"
+    }
+  },
+  {
+    "destination": "AU",
+    "options": [
+      "denied"
+    ],
+    "official": "https://www.legislation.gov.au/F2018L01043/latest/text",
+    "condition": "Ordinary Somali passports and travel documents cannot meet the passport requirement of Public Interest Criterion 4021(a) for the subclass 600 visitor visa. An individual exception under 4021(b) may apply if requiring a passport would be unreasonable; an accepted alternative passport may also change eligibility. Confirm with Australian Home Affairs before travel. This is a document restriction, not a blanket nationality ban.",
+    "routes": [
+      {
+        "title": "Migration Regulations 1994, subclass 600 (clause 600.213)",
+        "url": "https://www.legislation.gov.au/F1996B03551/2026-11-03/2026-11-03/text/original/epub/OEBPS/document_2/document_2.html"
+      },
+      {
+        "title": "Migration Regulations 1994, Schedule 4 criterion 4021",
+        "url": "https://www.legislation.gov.au/F1996B03551/2026-11-03/2026-11-03/text/original/pdf/3#page=162"
+      }
+    ],
+    "labelsByPassport": {
+      "SO": "Admission restricted"
     }
   }
 ];

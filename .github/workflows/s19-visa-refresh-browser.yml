@@ -1,4 +1,4 @@
-name: S19 priority passport refresh staging audit
+name: S19 three priority passport checks
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -58,7 +58,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-priority-refresh-results
+          name: s19-three-priority-results
           path: |
             browser-audit-results.json
             evidence/reviewed-output-diff.json
