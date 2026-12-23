@@ -170,6 +170,17 @@ const additions = {
       "authority": "Namibia Revenue Agency",
       "url": "https://www.namra.org.na/documents/cms/uploaded/customs-procedure-travellers-guide-information-1579b9600b.pdf#page=12",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1458",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "If taking a CITES-listed species or product out of Namibia, contact the environment ministry’s CITES office and arrange any required permit before export. Its regulations require an application at least five working days before the planned movement; allow additional time and verify whether your item is eligible.",
+      "scope": "CITES-listed specimens, parts and derivatives under controlled wildlife products and trade regulations; check any applicable exceptions and destination requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Namibia Ministry of Environment, Forestry and Tourism",
+      "url": "https://www.meft.gov.na/files/files/Regulations%20relating%20to%20controlled%20wildlife%20products%20and%20trade.pdf#page=2",
+      "checked": "2026-12-22"
     }
   ],
   "ST": [
@@ -698,6 +709,28 @@ const additions = {
       "authority": "agriculture.gov.tt",
       "url": "https://agriculture.gov.tt/about-us/divisions/fisheries-division/import-applications-and-duty-relief-licence-commonly-referred-to-as-ministers-licence/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-1941",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Before bringing questionable books, photographs, recordings or other materials into Trinidad and Tobago, confirm whether they fall within the statutory indecency or obscenity restriction. Customs’ updated guidance identifies materials involving sexual exploitation or abuse of children, young or vulnerable persons, and sexual violence or abuse involving animals. This is not a blanket ban on all adult publications.",
+      "scope": "Specific statutory import restriction and court-informed enforcement categories, not a universal adult content or digital access rule.",
+      "type": "Scoped official guidance",
+      "authority": "Trinidad and Tobago Customs and Excise Division, Notice to Importers 16 of 2025",
+      "url": "https://ns2.customs.gov.tt/content/Notice%20To%20Importers_19_08_2025_23_34_11.pdf#page=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "s19-prioritized-1942",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Arrange a Chief Veterinary Officer import permit before taking a dog or cat to Trinidad and Tobago. The ministry advises submitting requests at least one and a half months before travel; check your origin-specific health requirements and approved transport with the CVO. Aircraft cabin, checked baggage and cargo may be options subject to applicable conditions and carrier rules.",
+      "scope": "Dogs and cats imported by air; permit and health conditions vary by origin and transport and must be confirmed with the CVO.",
+      "type": "Scoped official guidance",
+      "authority": "Trinidad and Tobago Ministry of Agriculture and Fisheries, Office of the Chief Veterinary Officer",
+      "url": "https://agriculture.gov.tt/media-releases/pet-travel-into-trinidad-and-tobago/",
+      "checked": "2026-12-23"
     }
   ],
   "UY": [
@@ -766,6 +799,17 @@ const additions = {
       "authority": "Uruguay Ministry of Livestock, Agriculture and Fisheries",
       "url": "https://www.gub.uy/tramites/solicitud-ingreso-mascotas-uruguay",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1478",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "For a CITES-listed specimen or wildlife product you plan to export or re-export from Uruguay, arrange the applicable CITES permit through VUCE. The environment ministry asks applicants to submit complete documentation at least five working days before the proposed operation; check the required proof of origin and photographs before departure.",
+      "scope": "CITES permit procedure covering export/re-export specimens or products; eligibility and any specific exemption must be assessed.",
+      "type": "Scoped official guidance",
+      "authority": "Uruguay Ministry of Environment",
+      "url": "https://www.gub.uy/tramites/solicitud-permiso-cites?min=true",
+      "checked": "2026-12-22"
     }
   ],
   "AO": [
@@ -1156,6 +1200,17 @@ const additions = {
       "authority": "Eswatini National Phytosanitary Information System (NaPHIS)",
       "url": "https://naphis.gov.sz/ViewConditionsList.aspx",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0834",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting hippopotamus tusks or teeth, wild animal skins or game heads from Eswatini, obtain the special written permission specified by the Game Act. Confirm any separate CITES documentation with the wildlife authority.",
+      "scope": "Game Act section 18; permission from Principal Veterinary Officer; not blanket souvenir permit or CITES exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Eswatini Game Act (FAOLEX)",
+      "url": "https://faolex.fao.org/docs/pdf/swa19264.pdf#page=6",
+      "checked": "2026-12-22"
     }
   ],
   "KZ": [
@@ -1384,6 +1439,17 @@ const additions = {
       "authority": "Paraguay National Directorate of Migration",
       "url": "https://migraciones.gov.py/wp-content/uploads/2025/07/Requerimientos_de_Ingreso_y_Salida_-_Mayores_-_07-25.pdf#page=1",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0827",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking a CITES Appendix I specimen out of Paraguay, ask the competent authority about the required export permit and destination documentation. The law incorporating CITES provides for prior issue and presentation of the export permit; verify any applicable personal-effects exception.",
+      "scope": "Appendix I listed specimens only; other appendices and domestic wildlife rules may differ.",
+      "type": "Scoped official guidance",
+      "authority": "Paraguay Ministry of Environment and Sustainable Development, Law 583",
+      "url": "https://www.mades.gov.py/wp-content/uploads/2025/04/Ley-583.pdf#page=3",
+      "checked": "2026-12-22"
     }
   ],
   "LY": [
@@ -1739,6 +1805,17 @@ const additions = {
       "authority": "Myanmar Digital News, government media",
       "url": "https://www.mdn.gov.mm/en/safeguarding-future-myanmars-comprehensive-ban-e-cigarettes-public-health",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1455",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Ask Myanmar’s Forest Department about export authorization before taking any internationally regulated wild animal or plant specimen, parts or products out of the country. Myanmar’s trade portal identifies permits or endorsements for covered biodiversity exports; verify species eligibility and destination rules before buying such souvenirs.",
+      "scope": "Internationally regulated wildlife and plant exports under Biodiversity and Protected Area Law art 23; not all animals or plants.",
+      "type": "Scoped official guidance",
+      "authority": "Myanmar National Trade Portal / Forest Department",
+      "url": "https://www.myanmartradeportal.gov.mm/en/measure/155",
+      "checked": "2026-12-22"
     }
   ],
   "SO": [
@@ -1853,6 +1930,17 @@ const additions = {
       "authority": "Departamento di Aduana Aruba",
       "url": "https://www.douane.aw/en/money-and-securities/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1418",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a protected animal or covered specimen from Aruba, consult the Veterinary Service. Customs identifies sea turtles, parrots, iguanas, queen conch and corals as examples potentially prohibited or requiring CITES paperwork.",
+      "scope": "Aruba Customs pet/animal guidance; specific specimens and destination requirements must be checked; permit not guaranteed.",
+      "type": "Scoped official guidance",
+      "authority": "Aruba Customs",
+      "url": "https://www.douane.aw/huisdieren/",
+      "checked": "2026-12-22"
     }
   ],
   "FM": [
@@ -2000,6 +2088,28 @@ const additions = {
       "authority": "Cameroon Ministry of Environment and Ministry of Trade via Cameroon Trade Portal",
       "url": "https://www.cameroontradeportal.cm/tradeportal/templates/Tip_accueil/docs/arretes/Arrete_minepded_mincommerce.pdf#page=3",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1427",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before exporting artworks made of wood, metal or other non-animal materials from Cameroon, consult the Chamber of Commerce, Industry, Mines and Crafts about the applicable export procedures.",
+      "scope": "Tourism ministry traveler guidance; no blanket permit requirement or CITES exemption.",
+      "type": "Scoped official advisory",
+      "authority": "Cameroon Ministry of Tourism and Leisure",
+      "url": "https://mintoul.gov.cm/venir-au-cameroun/douanes/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1865",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone to Cameroon, obtain the prior foreign-trade authorization applicable to the intended import and confirm the required technical specifications with civil aviation and defence authorities. Customs declaration is handled against proof of authorization; do not assume passenger baggage is exempt.",
+      "scope": "Importation provisions of signed 2026 order, articles 4–6; confirm equipment category, any exception, temporary carriage and practical procedure before travel. Flight registration and permission are separate.",
+      "type": "Scoped official guidance",
+      "authority": "Cameroon Prime Minister, signed Order No. 157/PM of 2 November 2026",
+      "url": "https://spm.gov.cm/site/sites/default/files/order_no_157_pm_of_02_nov_2026_add_annexes.pdf#page=5",
+      "checked": "2026-12-23"
     }
   ],
   "GN": [
@@ -2114,6 +2224,28 @@ const additions = {
       "authority": "Moldova Customs Service",
       "url": "https://customs.gov.md/ro/articles/introducerea-si-scoaterea-marfurilor",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0822",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking a CITES-listed animal, plant or product out of Moldova, check the Environment Agency export-certificate procedure and confirm the documents required for your item and travel circumstances.",
+      "scope": "CITES-controlled specimens, outbound export or re-export; published procedure includes transactional applicants and species-specific requirements.",
+      "type": "Scoped official guidance",
+      "authority": "Moldova Environment Agency",
+      "url": "https://am.gov.md/sites/default/files/document/attachments/Permis-%20certificat%20CITES%20%28Conven%C8%9Bia%20privind%20comer%C8%9Bul%20interna%C8%9Bional%20cu%20specii%20de%20faun%C4%83%20%C8%99i%20flor%C4%83%20s%C4%83lbatic%C4%83%20pe%20cale%20de%20dispari%C8%9Bie%29.PDF#page=6",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1453",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Declare covered movable cultural goods in writing at departure from Moldova. Obtain the applicable export certificate or, for qualifying contemporary works, the export attestation from the movable cultural goods authority; arrange any required examination before travel.",
+      "scope": "Covered movable cultural goods, temporary or permanent export. Contemporary category is not an automatic exemption for every item less than 50 years old.",
+      "type": "Scoped official guidance",
+      "authority": "Moldova Customs Service",
+      "url": "https://customs.gov.md/ro/articles/bunuri-culturale-mobile-1917-ro",
+      "checked": "2026-12-22"
     }
   ],
   "PW": [
@@ -2399,6 +2531,17 @@ const additions = {
       "authority": "UK Foreign, Commonwealth & Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/montenegro/entry-requirements",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0823",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting or re-exporting a covered CITES wildlife specimen or derivative from Montenegro, contact the Environmental Protection Agency about the permit and supporting evidence required. Individuals can apply; confirm whether an exemption applies to your item.",
+      "scope": "Covered CITES animals and plants, parts and derivatives; not all souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Montenegro Point of Single Contact for Services",
+      "url": "https://psc.gov.me/en/sektorske-informacije/ministarstvo-turizma-ekologije-odrzivog-razvoja-i-razvoja-sjevera/izdavanje-uvoznih-izvoznih-i-re-eksportnih-cites-dozvola/",
+      "checked": "2026-12-22"
     }
   ],
   "BO": [
@@ -2627,6 +2770,17 @@ const additions = {
       "authority": "Honduras Customs Administration",
       "url": "https://www.aduanas.gob.hn/wp-content/uploads/2018/11/Declaraci%C3%B3n-de-Viajero-Final-CA-4-revisado-por-DARA-mayo-2018-version-1.0.pdf#page=2",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-0810",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a wildlife specimen from Honduras, contact the ICF Wildlife Department for the appropriate CITES or non-CITES export procedure. Ask whether your species, acquisition and personal-use circumstances qualify for any special route or exception.",
+      "scope": "Wildlife specimens; agency export service, not a universal ban on natural souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Honduras Instituto de Conservación Forestal",
+      "url": "https://icf.gob.hn/tramites-y-servicios/",
+      "checked": "2026-12-22"
     }
   ],
   "SX": [
@@ -3026,6 +3180,17 @@ const additions = {
       "authority": "Douane Curaçao",
       "url": "https://douane.cw/particulier/reizigersbagage/melden-van-geldtransporten/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1428",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not take protected plants, animals or their products out of Curaçao without confirming their export eligibility and required CITES documents with Customs. Examples include coral, queen conch shells and covered ivory or turtle-shell products.",
+      "scope": "Curaçao passenger baggage customs guidance; certificates do not automatically override prohibitions; species and destination-specific checks.",
+      "type": "Scoped official guidance",
+      "authority": "Curaçao Customs",
+      "url": "https://douane.cw/particulier/reizigersbagage/verboden-in-en-uit-te-voeren/",
+      "checked": "2026-12-22"
     }
   ],
   "BD": [
@@ -3072,6 +3237,17 @@ const additions = {
       "authority": "U.S. Department of State",
       "url": "https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1419",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Foreign passport holders departing Bangladesh must complete a departure card. Use the Police Special Branch electronic departure card and keep the generated confirmation for immigration; the U.S. Embassy advises carrying a printed copy as well.",
+      "scope": "Non-Bangladesh passports, September 2026 embassy advisory; no universal mandatory print assertion.",
+      "type": "Scoped official guidance",
+      "authority": "Bangladesh Police Special Branch; U.S. Embassy Dhaka confirmation",
+      "url": "https://edcard.specialbranch.gov.bd/foreigner/departure",
+      "checked": "2026-12-22"
     }
   ],
   "VC": [
@@ -3129,6 +3305,28 @@ const additions = {
       "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
       "url": "https://customs.gov.vc/bag-allowances",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1479",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting conch, check the item with the Fisheries Division and obtain the required export licence and any applicable CITES documentation. Do not assume a souvenir shell is exempt.",
+      "scope": "Conch exports from Saint Vincent and the Grenadines; classification, personal-effects exceptions and current conditions must be checked for the particular specimen and destination.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Vincent and the Grenadines Ministry of Foreign Affairs / Fisheries Division",
+      "url": "https://foreign.gov.vc/foreign/index.php/applying-for-an-export-licence",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1480",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before taking birds, other animals, animal products or endangered plants out of Saint Vincent and the Grenadines, confirm the relevant export approval with Forestry or Plant Quarantine.",
+      "scope": "Restricted exports of wildlife and endangered plants; excludes the separate conch-specific finding; check the item and any exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Saint Vincent and the Grenadines Customs and Excise Department",
+      "url": "https://customs.gov.vc/restricted-exports.php",
+      "checked": "2026-12-22"
     }
   ],
   "IR": [
@@ -3245,6 +3443,17 @@ const additions = {
       "authority": "Government of Andorra, Customs",
       "url": "https://www.govern.ad/documents/1898932/2636838/Declaraci%C3%B3_de_transport_transfronterer_de_diners_en_efectiu_Full_principal.pdf/17cd01f9-9d67-0374-c736-123e5a146dfc?download=true&t=1721377135215&version=1.0#page=4",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1412",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before taking an inventoried or designated cultural-interest object out of Andorra, check for prior Culture Ministry approval. Permanent export of designated cultural-interest goods and public collections is barred under Article 19; limited exceptions apply, including works by living artists.",
+      "scope": "Law 9/2003 art 19, unofficial consolidation on government legal portal; exceptions include interstate exchanges and qualifying re-exports within ten years; confirm classification and applicability.",
+      "type": "Scoped official guidance",
+      "authority": "Andorra legal portal, cultural heritage law",
+      "url": "https://portaljuridicandorra.ad/L2003009_1",
+      "checked": "2026-12-22"
     }
   ],
   "GI": [
@@ -3317,6 +3526,17 @@ const additions = {
       "authority": "Kingdom of Tonga, Animal Diseases Act (2016 Revised Edition)",
       "url": "https://tonga.tradeportal.org/media/AnimalDiseasesAct.pdf",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-1940",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Check whether publications or recordings you intend to carry have been specifically prohibited by ministerial notice for intellectual-property reasons, sedition, or advocacy of violence or disorder. Customs also prohibits specified indecent products depicting child abuse. Ask Customs about particular material rather than assuming ordinary books or all adult media are banned.",
+      "scope": "Import of physical publications and recordings covered by the official prohibited-import schedule and notices; no general religious-book ban, digital access rule or unnamed notice inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Tonga Ministry of Revenue and Customs",
+      "url": "https://www.revenue.gov.to/prohibited-and-restricted-imports",
+      "checked": "2026-12-23"
     }
   ],
   "YE": [
@@ -3444,6 +3664,17 @@ const additions = {
       "authority": "International Association of Antarctica Tour Operators",
       "url": "https://iaato.org/system/files/2025-01/Reducing-waste-visitor-guidelines.pdf#page=1",
       "checked": "2026-12-13"
+    },
+    {
+      "id": "s19-prioritized-1852",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Do not bring pets ashore in the Antarctic Treaty area. Dogs are prohibited on land, ice shelves and sea ice; authorization for introducing other non-native animals is limited to controlled experimental use. Check the expedition operator separately about ship-only carriage.",
+      "scope": "Treaty Protocol Annex II Article 4 (amended): introductions onto land, ice shelves, sea ice for dogs, or water as specified. No universal ship-only carriage prohibition asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Antarctic Treaty Secretariat, Environmental Protocol Annex II (amended), Article 4",
+      "url": "https://documents.ats.aq/recatt/att432_e.pdf#page=5",
+      "checked": "2026-12-23"
     }
   ],
   "FK": [
@@ -3490,6 +3721,17 @@ const additions = {
       "authority": "Falkland Islands Department of Agriculture",
       "url": "https://www.gov.fk/agriculture/biosecurity/travelling-to-the-falkland-islands/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1434",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Budget for Falkland Islands embarkation tax if you are not exempt. Customs lists £40 now and £41 from 1 January 2027. The tax applies to LATAM bookings and to RAF Airbridge tickets not bought through FITA or FIGO. Confirm collection and any exemption before departure.",
+      "scope": "Most departing people older than two, with exemptions; route and ticket-purchase conditions. Pay at Customs in Stanley or at Mount Pleasant Airport; no US dollars or euros.",
+      "type": "Scoped official guidance",
+      "authority": "Falkland Islands Customs and Immigration",
+      "url": "https://www.gov.fk/customs/faq/",
+      "checked": "2026-12-22"
     }
   ],
   "LA": [
@@ -3746,6 +3988,17 @@ const additions = {
       "authority": "Malawi Ministry of Health",
       "url": "https://poe.health.gov.mw/welcome/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1906",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If taking a dog or cat from South Africa into Malawi, obtain the Malawi veterinary import permit and the general veterinary health certificate described in official South African export guidance. Confirm the Malawi-side conditions before departure.",
+      "scope": "South Africa-origin dogs and cats entering Malawi only; other origins, species, vaccine timing, and no-unloading transit exceptions not established.",
+      "type": "Scoped official guidance",
+      "authority": "Western Cape Department of Agriculture, Veterinary Services, SADC dog and cat export guidance",
+      "url": "https://www.elsenburg.com/wp-content/uploads/2024/03/Infosheet-SADC-dogs-and-cats.pdf#page=2",
+      "checked": "2026-12-23"
     }
   ],
   "GW": [
@@ -3783,6 +4036,17 @@ const additions = {
       "authority": "Government of Nauru",
       "url": "https://www.nauru.gov.nr/media/194561/national_risk_assessment_2023__1_.pdf#page=22",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1462",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "If leaving Nauru with A$5,000 or more in cash, arrange written approval from the Chief Collector of Customs before attempting export. Separate cash-reporting requirements may also apply.",
+      "scope": "Outbound cash; threshold includes exactly A$5,000; distinct from reporting declarations.",
+      "type": "Scoped official guidance",
+      "authority": "Nauru Customs / Customs (Prohibited Exports) Order 2023",
+      "url": "https://ronlaw.gov.nr/assets/docs/laws/2023/Customs%20%28Prohibited%20Exports%29%20Order%202023_serv6.pdf#page=3",
+      "checked": "2026-12-22"
     }
   ],
   "KW": [
@@ -3956,6 +4220,28 @@ const additions = {
       "authority": "Brunei Royal Customs and Excise Department",
       "url": "https://www.customs.gov.bn/ref-rced-prohibited-restricted-controlled-items/",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0789",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking a CITES-listed specimen out of Brunei, check its export or re-export permit requirements under the Wild Fauna and Flora Act. A personal or household effect exception for certain dead specimens and derivatives is conditional, so confirm it before departure.",
+      "scope": "CITES-listed specimens; Cap. 286 Parts 2–3, not routine personal baggage.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Attorney General’s Chambers, revised 2024 Act",
+      "url": "https://www.agc.gov.bn/wp-content/uploads/2026/07/CAP-286-2024-ED-WILD-FAUNA-AND-FLORA-ACT.pdf#page=21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1421",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Obtain the required export licence from the Director before taking an antiquity out of Brunei. Ask the Museums Department to classify a potentially historical object before purchase or export.",
+      "scope": "Antiquities and Treasure Trove Act Cap.31 s31; statutory classification and refusal rules apply.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Attorney General’s Chambers",
+      "url": "https://www.agc.gov.bn/AGC%20Images/LOB/pdf/Cap.31.pdf#page=22",
+      "checked": "2026-12-22"
     }
   ],
   "AG": [
@@ -4444,6 +4730,28 @@ const additions = {
       "authority": "USDA Animal and Plant Health Inspection Service",
       "url": "https://www.aphis.usda.gov/pet-travel/pet-travel-united-states-ethopia",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-1431",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking wildlife specimens or products out of Ethiopia, contact the Ethiopian Wildlife Conservation Authority for the required export permits and health certificates; check whether the species may be exported at all.",
+      "scope": "Wildlife or wildlife-derived specimen exports; not a statement that all wildlife merchandise is exportable or that a permit always suffices.",
+      "type": "Scoped official guidance",
+      "authority": "Ethiopian Wildlife Conservation Authority",
+      "url": "https://ewca.gov.et/duties/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1432",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Ethiopian Airlines says departing passengers may take no more than 2 kg of coffee products unless they have special authorization from the Ethiopian Coffee and Tea Authority. Confirm the current allowance with the authority before packing larger quantities.",
+      "scope": "Coffee products in departing passenger baggage; authorization exception. Destination food controls are separate.",
+      "type": "Scoped official advisory",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/travel-update/ethiopian-customs-regulation",
+      "checked": "2026-12-22"
     }
   ],
   "MO": [
@@ -4853,6 +5161,28 @@ const additions = {
       "authority": "DAAF Mayotte, prefectural plant import guidance",
       "url": "https://daaf.mayotte.agriculture.gouv.fr/importation-des-vegetaux-aout-2025-a733.html",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1493",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a CITES-listed animal or plant product from Mayotte to a non-EU destination, check the applicable CITES/EU annex, documents and possible personal-effects exception with the competent authorities.",
+      "scope": "External EU border route from Mayotte; protected species, derivatives and item-specific exceptions; no blanket ban on all wildlife souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-mayotte",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1494",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "If taking regulated cultural goods out of Mayotte, check the classification with French Customs. For regulated goods, the required French cultural certificate for movement within the EU differs from an export licence to a non-EU country.",
+      "scope": "Regulated cultural goods only, with intra-EU and third-country routes distinguished; separate from existing cash and baggage allowances.",
+      "type": "Scoped official guidance",
+      "authority": "French Customs",
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-mayotte",
+      "checked": "2026-12-22"
     }
   ],
   "WF": [
@@ -4910,6 +5240,17 @@ const additions = {
       "authority": "aircalin.com",
       "url": "https://www.aircalin.com/en/baggages/checked-baggages",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-0845",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "When exporting regulated live animals, animal or plant products or foodstuffs from Wallis and Futuna, declare them at departure and contact SIVAP about the required sanitary or phytosanitary documents.",
+      "scope": "SIVAP covered goods; no universal baggage certificate or destination-country exemption.",
+      "type": "Scoped official guidance",
+      "authority": "Wallis and Futuna State and Territorial Services",
+      "url": "https://www.wallis-et-futuna.gouv.fr/Demarches/Formalites-SIVAP-Service-de-l-Inspection-Veterinaire-Alimentaire-et-Phytosanitaire",
+      "checked": "2026-12-22"
     }
   ],
   "X-GAL": [
@@ -5015,6 +5356,17 @@ const additions = {
       "authority": "Kosovo Medicines Agency, Law No. 04/L-190",
       "url": "https://akppm.rks-gov.net/wp-content/uploads/2026/11/LAW_NO._04_L-190__ON_MEDICINAL_PRODUCTS_AND_MEDICAL_DEVICES.pdf#page=12",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0864",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "Before exporting a work of art or an object classified as cultural heritage from Kosovo, declare it to Kosovo Customs and confirm any required authorization beforehand.",
+      "scope": "Customs guidance for individuals/export of cultural artefacts, not blanket baggage declaration for unrelated goods.",
+      "type": "Scoped official guidance",
+      "authority": "Kosovo Customs",
+      "url": "https://dogana.rks-gov.net/Individs/Index?individId=1082",
+      "checked": "2026-12-22"
     }
   ],
   "TL": [
@@ -5142,6 +5494,17 @@ const additions = {
       "authority": "douanes.gov.mg",
       "url": "https://www.douanes.gov.mg/particulier/guide-de-passage-en-douane/",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "s19-prioritized-1903",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Madagascar Customs lists a passenger electronics allowance of one laptop, one tablet and two mobile phones, subject to traveler conditions. If bringing other or additional devices, or visiting temporarily rather than returning from abroad, confirm the applicable treatment before travel.",
+      "scope": "Published passenger/returning traveler electronics quantities; temporary foreign visitor eligibility and specialist telecommunications approval not assumed.",
+      "type": "Scoped official guidance",
+      "authority": "Madagascar Customs traveler passage guide",
+      "url": "https://www.douanes.gov.mg/srcs/uploads/2024/07/Guide-de-passage-en-douane.pdf#page=1",
+      "checked": "2026-12-23"
     }
   ],
   "PK": [
@@ -5391,6 +5754,17 @@ const additions = {
       "authority": "Cayman Islands Customs and Border Control",
       "url": "https://gov.ky/web/cbc/trade/trade-restrictions",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-1447",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before taking queen conch products out of the Cayman Islands, obtain any applicable CITES permit. The islands exempt up to three queen conch shells taken as tourist souvenirs from their CITES export permit requirement; confirm lawful acquisition and destination import rules before relying on this exception.",
+      "scope": "Queen conch products; up to three souvenir shells local CITES exception, no general permission to collect; destination stricter requirements may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Cayman Islands Department of Environment",
+      "url": "https://doe.ky/marine/conch/conch-fact-sheet/",
+      "checked": "2026-12-22"
     }
   ],
   "LC": [
@@ -6072,6 +6446,17 @@ const additions = {
       "authority": "UK Foreign, Commonwealth and Development Office",
       "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-1476",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you enter Turkmenistan on a transit visa, plan to leave at the border crossing specified in your invitation. UK travel advice says transit visa holders must use the specified entry and exit crossings and cannot convert a transit visa into a tourist visa. Confirm the route before travel.",
+      "scope": "Transit-visa holders; UK advice for British passport holders; not tourists, other visa categories or electronic visas introduced separately in October 2026.",
+      "type": "Scoped official advisory",
+      "authority": "UK Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements",
+      "checked": "2026-12-22"
     }
   ],
   "UM": [
@@ -6366,6 +6751,17 @@ const additions = {
       "authority": "Zimbabwe Revenue Authority",
       "url": "https://www.zimra.co.zw/customs/restricted-and-prohibited-goods",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1993",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before bringing a drone into Zimbabwe, arrange Civil Aviation Authority of Zimbabwe clearance for Customs, including the make, model and serial number. Ask CAAZ and ZIMRA about advance pre-clearance and the temporary import permit for a visitor drone; do not assume passenger baggage is exempt.",
+      "scope": "Drone import including private import, distinct from existing drone operation guidance. Temporary import process and validity must be confirmed with both authorities.",
+      "type": "Scoped official guidance",
+      "authority": "Zimbabwe Revenue Authority, customs import guidance",
+      "url": "https://www.zimra.co.zw/index.php?Itemid=85&catid=4%3Astory&id=2207%3Aafritac-south-consultant-visits-zimra&option=com_content&view=article",
+      "checked": "2026-12-23"
     }
   ],
   "AE": [
@@ -6412,6 +6808,17 @@ const additions = {
       "authority": "UAE Ministry of Climate Change and Environment",
       "url": "https://www.moccae.gov.ae/ar/services/import-permit-pets",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "s19-prioritized-0782",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before leaving the UAE with a CITES-listed animal, plant or derivative, ask MOCCAE which export or re-export certificate applies to your specimen; individuals can apply electronically. Check any personal-effects exception before travel.",
+      "scope": "Listed specimens departing the UAE; not every souvenir; separate import controls.",
+      "type": "Scoped official guidance",
+      "authority": "UAE Ministry of Climate Change and Environment",
+      "url": "https://moccae.gov.ae/Handlers/DownloadPDF.ashx?id=67462#page=1",
+      "checked": "2026-12-22"
     }
   ],
   "BS": [
@@ -6572,6 +6979,17 @@ const additions = {
       "authority": "Chile National Customs Service",
       "url": "https://www.aduana.cl/aduana/site/docs/20211015/20211015155436/2447_2021.pdf#page=2",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0796",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "When taking CITES-listed wild animals out of Chile, ask a regional SAG office for the applicable export or re-export permit before departure.",
+      "scope": "Listed wild animals; outbound only; check species and any exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Chile Servicio Agrícola y Ganadero",
+      "url": "https://www.sag.gob.cl/ambitos-de-accion/certificacion-cites-para-viajar-con-animales-silvestres-fuera-de-chile",
+      "checked": "2026-12-22"
     }
   ],
   "EH": [
@@ -6743,6 +7161,17 @@ const additions = {
       "authority": "St Helena Government, Customs and Excise tariff amendment LN 9/2026",
       "url": "https://www.sainthelena.gov.sh/app/uploads/2026/04/LN-9-_Customs-Excise-Tariffs-and-Exemptions-Amendment-Regulations-2026.pdf#page=2",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0828",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "When visiting Tristan da Cunha, do not take native organisms or their parts or products out of the territory without confirming the required permit or fishing licence. Its conservation ordinance limits permissible export purposes and provides a narrowly defined exception for certain resident-made handicrafts.",
+      "scope": "Tristan da Cunha only, not St Helena island or Ascension. Native organisms and parts or products; resident exception not general visitor permission.",
+      "type": "Scoped official guidance",
+      "authority": "Tristan da Cunha Conservation Ordinance, s. 3(3)–(5)",
+      "url": "https://www.sainthelena.gov.sh/documents/conservation-etc-tdac-ordinance/#page=3",
+      "checked": "2026-12-22"
     }
   ],
   "SV": [
@@ -6883,6 +7312,17 @@ const additions = {
       "authority": "Israel Airports Authority",
       "url": "https://www.iaa.gov.il/en/companies/government-offices/population-and-immigration-authority-%D7%A8%D7%A9%D7%95%D7%AA-%D7%94%D7%90%D7%95%D7%9B%D7%9C%D7%95%D7%A1%D7%99%D7%9F-%D7%95%D7%94%D7%94%D7%92%D7%99%D7%A8%D7%94/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1884",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Do not carry prohibited physical goods such as obscene material or items inciting violence, terror or racism into Israel. Check the Customs guide for the specific item, including items expressing identification with a terrorist organization.",
+      "scope": "Physical goods within tourist Customs prohibited-import list; no extension to private messages, device inspection, online content or unrestricted photography.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Tax Authority, guide for tourists",
+      "url": "https://www.gov.il/en/pages/guide-tourist-customs?chapterIndex=9",
+      "checked": "2026-12-23"
     }
   ],
   "BF": [
@@ -6918,6 +7358,17 @@ const additions = {
       "authority": "Burkina Faso National Assembly",
       "url": "https://www.assembleenationale.bf/storage/Loi/vsKCQx5S21NWUS4mkV4wBdTeSZLllRpUsdF5zV7y.pdf#page=5",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-1420",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Before departing Burkina Faso by air, complete the electronic travel form at fichedevoyage.gov.bf, download its QR code or digital travel form, and show it to the border officer. The government says it can be completed up to 72 hours before travel.",
+      "scope": "Airport travel form; official platform shows flight information. Advance window, not mandatory 72-hour deadline; land-border scope not asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Burkina Faso Ministry of Security, National Police",
+      "url": "https://fichedevoyage.gov.bf/",
+      "checked": "2026-12-22"
     }
   ],
   "BI": [
@@ -6953,6 +7404,17 @@ const additions = {
       "authority": "Burundi Revenue Authority",
       "url": "https://infocommerce.obr.bi/menu/25",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0787",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you have overstayed in Burundi, contact immigration before departure to settle your status. A 2025 joint ministerial order provides fines for illegal stays and for foreigners departing or attempting to depart without the required legal formalities.",
+      "scope": "Foreign visitors and separately residents; no assumption fine alone permits exit.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Revenue Authority, joint Interior and Finance ministerial order",
+      "url": "https://www.obr.bi/images/Ordonnance_Conjointe_128_portant_Fixation_des_tarifs_du_Passport_Biom%C3%A9trique_et_Autres_docs.pdf#page=3",
+      "checked": "2026-12-22"
     }
   ],
   "CA": [
@@ -7139,6 +7601,17 @@ const additions = {
       "authority": "Algeria Customs, 2017 amendment to Customs Code",
       "url": "https://www.douane.gov.dz/IMG/pdf/loi_no_17-04_du_16_fevrier_2017_code_des_douanes.pdf#page=23",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1874",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before carrying sensitive equipment such as binoculars or GPS equipment into Algeria, confirm any required prior import authorization with Customs. These items can fall under sensitive-equipment controls; do not treat ordinary passenger relief as permission.",
+      "scope": "Sensitive equipment expressly named in traveler guidance, not an assertion all phones or electronics are restricted. Equipment classification and exceptions need confirmation.",
+      "type": "Scoped official guidance",
+      "authority": "Algerian Customs, traveler guide",
+      "url": "https://www.douane.gov.dz/IMG/pdf/depliant_se_2024_infos_fr.pdf#page=2",
+      "checked": "2026-12-23"
     }
   ],
   "FJ": [
@@ -7353,6 +7826,17 @@ const additions = {
       "authority": "Lebanese General Security",
       "url": "https://general-security.gov.lb/en/posts/38",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1448",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a CITES-listed wildlife or plant item from Lebanon, contact the Ministry of Agriculture’s CITES authority to confirm eligibility and required certificates. Lebanon announced a new regulatory framework for import, export and re-export of listed species; do not assume that a purchased item is freely exportable.",
+      "scope": "CITES-listed species and covered products; species, purpose and personal-effects conditions remain item-specific.",
+      "type": "Scoped official guidance",
+      "authority": "Lebanon Ministry of Agriculture",
+      "url": "https://www.agriculture.gov.lb/Media/News/2025/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D9%86-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9",
+      "checked": "2026-12-22"
     }
   ],
   "SE": [
@@ -7545,6 +8029,17 @@ const additions = {
       "authority": "Embassy of Niger in Washington",
       "url": "https://embassyofniger-usa.org/visa-dentree/",
       "checked": "2026-12-18"
+    },
+    {
+      "id": "s19-prioritized-1459",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Do not export hunting meat from Niger unless the wildlife director has issued a special authorization. Before carrying live wild animals, animal remains or trophies out of the country, confirm CITES and other applicable permit requirements with the wildlife authority.",
+      "scope": "Hunting meat and wildlife specimens or trophies under Decree 98-295 art 45; species-specific permissions and later rules to be verified.",
+      "type": "Scoped official guidance",
+      "authority": "Niger environment ministry",
+      "url": "https://environnement.gouv.ne/uploads/documents/D%C3%A9cretN%C2%B098-295chasseetfaune.pdf#page=8",
+      "checked": "2026-12-22"
     }
   ],
   "X-ABK": [
@@ -7758,6 +8253,39 @@ const additions = {
       "authority": "Guatemala, Anti-Money Laundering Law, article 25, SENABED official copy",
       "url": "https://www.senabed.gob.gt/2020/images/Informacion.publica/10.01/Ley_contra_el_lavado_de_dinero_y_otros_activos_actualizada.pdf#page=8",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "s19-prioritized-0804",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you exceeded your authorized stay in Guatemala, bring the original receipt showing the overstay fine was paid or arrange payment at immigration exit control. Foreign nationals with a pending residence application must present the relevant departure permit.",
+      "scope": "Foreign overstayers or pending residence applicants; no universal permit.",
+      "type": "Scoped official guidance",
+      "authority": "Instituto Guatemalteco de Migración",
+      "url": "https://controlmigratorio.igm.gob.gt/index.php/component/content/article/requisitos-salir-gt?catid=8",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-0805",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "When leaving Guatemala with a dog or cat more than 30 days after the pet entered, obtain the applicable export health certificate from MAGA before departure. Check destination rules and confirm requirements for shorter stays separately.",
+      "scope": "Dogs and cats departing after 30 days; destination-specific certificate; exactly 30-day boundary and short stay not asserted.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Ministry of Agriculture, Livestock and Food",
+      "url": "https://www.maga.gob.gt/sitios/visar/wp-content/uploads/2024/10/req-mascotas.pdf#page=2",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "s19-prioritized-1880",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a dog or cat to Guatemala, obtain an official health certificate and the required vaccination documentation; arrange inspection on arrival and Spanish translations of foreign-language documents. The general guidance requires rabies vaccination at least one month before travel, except animals under three months. Confirm whether an accepted pet passport can replace the separate vaccination card.",
+      "scope": "Dogs and cats covered by MAGA traveler procedures; distinguish US-origin protocol and general certificate requirements; check route and current fees separately.",
+      "type": "Scoped official guidance",
+      "authority": "Guatemala Ministry of Agriculture, Livestock and Food (MAGA)",
+      "url": "https://www.maga.gob.gt/sitios/visar/wp-content/uploads/2025/02/requisitos-Mascotas1302.pdf#page=1",
+      "checked": "2026-12-23"
     }
   ],
   "GU": [
@@ -7836,6 +8364,17 @@ const additions = {
       "authority": "Chad Ministry of Security, Decree 0128 of 23 July 2024, article 28",
       "url": "https://securite.gouv.td/wp-content/uploads/2024/09/decret-0128-du-23-juillet-2024-fixant-les-conditions-dadmission-au-sejour-des-etrangers-sur-le-territoire-de-la-Republique-du-Tchad-.pdf#page=7",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0836",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "When leaving Chad, foreigners covered by the immigration decree must provide the signed international-model boarding card or register at land borders. Temporary visitors who overstayed their entry visa must obtain an exit visa; official mission members documenting their mission are exempt from the exit visa requirement.",
+      "scope": "September 2025 Gazette, immigration decree articles 56–58; document route and immigration status matter.",
+      "type": "Scoped official guidance",
+      "authority": "Chad Official Gazette",
+      "url": "https://journalofficiel.gouv.td/storage/v1/object/public/archiva/journaux/2025/11/1764341988840-lxjz5cgawd.pdf#page=6",
+      "checked": "2026-12-22"
     }
   ],
   "VG": [
@@ -7860,6 +8399,17 @@ const additions = {
       "authority": "British Virgin Islands Department of Immigration",
       "url": "https://gov.vg/news/valid-passport-required-enter-virgin-islands",
       "checked": "2026-12-19"
+    },
+    {
+      "id": "s19-prioritized-0842",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check whether your airline ticket includes the BVI departure tax and applicable airport fees. If leaving by ferry, arrange payment of the applicable departure charge and confirm the current amount before travel.",
+      "scope": "BVI Airports Authority published departure procedures; fee amounts not asserted.",
+      "type": "Scoped official advisory",
+      "authority": "British Virgin Islands Airports Authority",
+      "url": "https://www.bviaacloud.com/passengers/security-and-passport-control/passport-control",
+      "checked": "2026-12-22"
     }
   ],
   "VI": [
@@ -7975,6 +8525,19 @@ const additions = {
       "authority": "Rwanda Financial Intelligence Centre",
       "url": "https://www.fic.gov.rw/updates/news-detail/understanding-the-cross-border-cash-bnis-declaration-disclose",
       "checked": "2026-12-21"
+    }
+  ],
+  "ZM": [
+    {
+      "id": "s19-prioritized-1495",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "Check the authorized stay recorded in your passport and contact the nearest Immigration office before it expires if you need more time. Do not assume an extension will be granted; if your stay has expired, seek official instructions promptly.",
+      "scope": "Ordinary tourists and visitors; ministry administrative guidance only. No automatic extension, penalty, statutory duration or commencement of a replacement act asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Zambia Ministry of Home Affairs and Internal Security, Department of Immigration",
+      "url": "https://www.mohais.gov.zm/?page_id=1605",
+      "checked": "2026-12-22"
     }
   ]
 };
