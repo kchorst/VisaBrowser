@@ -1,0 +1,54 @@
+name: S19 isolated passport-data refresh rehearsal
+on:
+  push:
+    branches: [s19-passport-refresh-rehearsal-20261223]
+permissions:
+  contents: read
+jobs:
+  refresh-rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate pinned baseline
+        run: |
+          pip install -r scripts/requirements.txt
+          python scripts/validate.py
+          cp -a site/data baseline-data
+          mkdir -p refresh-evidence
+          sha256sum site/*.js scripts/document-exceptions.json scripts/sources.json > refresh-evidence/protected-files.sha256
+      - name: Fetch sources into isolated candidate
+        run: |
+          python -u scripts/refresh.py
+          python scripts/build_offline.py
+          python scripts/compare-refresh.py baseline-data site/data refresh-evidence
+          sha256sum -c refresh-evidence/protected-files.sha256
+          node scripts/compare-reviewed.mjs baseline-data site/data refresh-evidence
+      - name: Validate candidate and reviewed behavior
+        run: |
+          python scripts/validate.py
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+      - name: Browser acceptance on candidate
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install chromium
+          python -u tests/browser_acceptance.py
+      - name: Preserve review-only snapshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: s19-passport-refresh-review-only
+          retention-days: 90
+          if-no-files-found: error
+          path: |
+            refresh-evidence/
+            site/data/
