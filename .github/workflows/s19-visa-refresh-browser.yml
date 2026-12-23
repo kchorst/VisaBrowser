@@ -1,4 +1,4 @@
-name: S19 captured refresh remediation audit
+name: S19 grouped passport refresh staging audit
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -42,6 +42,8 @@ jobs:
         run: |
           mkdir -p evidence
           node tests/compare-remediation.mjs previous-baseline/site/data site/data evidence
+      - name: Grouped rule user-visible outcome comparison
+        run: node tests/compare-group-stage.mjs previous-baseline/site/data site/data tests/fixtures/s19-group-targets.json evidence
       - name: Node regression tests
         run: npm test
       - name: Python source and verification tests
@@ -56,10 +58,11 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-captured-refresh-remediation-results
+          name: s19-group-refresh-results
           path: |
             browser-audit-results.json
             evidence/reviewed-output-diff.json
+            evidence/group-stage-outcomes.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate

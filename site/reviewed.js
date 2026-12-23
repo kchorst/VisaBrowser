@@ -437,7 +437,7 @@ function mutualVisa(passenger, destination, base) {
   return base;
 }
 
-export function reviewedRule(passenger, destination, base, data) {
+function previouslyReviewedRule(passenger, destination, base, data) {
   const nationality = passenger.passport;
   const p2 = reviewedP2Rule(passenger, destination, base);
   if (p2) return p2;
@@ -703,6 +703,1136 @@ export function reviewedRule(passenger, destination, base, data) {
       'Check current air and land operations separately from visa eligibility.']
   };
   return base;
+}
+
+// S19 captured refresh: scoped official evidence for known-to-pending pairs.
+// Never equate an importer ETA label with exemption without a specific reviewed pair.
+// Existing reviewed document/exception paths always take precedence.
+export const refreshGroupEvidence = [
+  {
+    "destination": "IL",
+    "options": [
+      "free"
+    ],
+    "official": "https://israel-entry.piba.gov.il/learn-about",
+    "stay": "Up to 90 days, subject to admission",
+    "flags": [
+      "Obtain approved ETA-IL before travel"
+    ],
+    "condition": "Use an eligible ordinary national passport (UK: full British citizen passport only; German citizens born before 1928 must check visa requirements). Passport must be valid at least three months from arrival. Confirm current entry restrictions and admission conditions.",
+    "routes": [
+      {
+        "title": "Israeli MFA national passport visa table",
+        "url": "https://embassies.gov.il/Manama/Documents/Tourist%20visa%20to%20Israel%20-%20By%20counntry.pdf"
+      }
+    ],
+    "labelsByPassport": {
+      "AD": "Electronic Travel Authorization",
+      "AE": "Electronic Travel Authorization",
+      "AL": "Electronic Travel Authorization",
+      "AR": "ETA-IL",
+      "AT": "ETA-IL",
+      "AU": "Electronic Travel Authorization",
+      "BB": "Electronic Travel Authorization",
+      "BE": "Electronic Travel Authorization",
+      "BG": "ETA-IL",
+      "BS": "ETA-IL",
+      "BW": "Electronic Travel Authorization",
+      "BY": "Electronic Travel Authorization",
+      "BZ": "Electronic Travel Authorization",
+      "CA": "Electronic Travel Authorization",
+      "CH": "Electronic Travel Authorization",
+      "CL": "Electronic Travel Authorization",
+      "CO": "Electronic Travel Authorization",
+      "CR": "Electronic Travel Authorization",
+      "CY": "ETA-IL",
+      "CZ": "Electronic Travel Authorization",
+      "DK": "ETA-IL",
+      "DM": "Electronic Travel Authorization",
+      "DO": "Electronic Travel Authorization",
+      "EC": "Electronic Travel Authorization",
+      "EE": "Electronic Travel Authorization",
+      "ES": "ETA-IL",
+      "FI": "Electronic Travel Authorization",
+      "FJ": "ETA-IL",
+      "FM": "Electronic Travel Authorization",
+      "FR": "ETA-IL",
+      "GD": "Electronic Travel Authorization",
+      "GE": "ETA-IL",
+      "GR": "ETA-IL",
+      "GT": "Electronic Travel Authorization",
+      "HN": "ETA-IL",
+      "HR": "Electronic Travel Authorization",
+      "HT": "Electronic Travel Authorization",
+      "HU": "ETA-IL",
+      "IE": "Electronic Travel Authorization",
+      "IS": "Electronic Travel Authorization",
+      "IT": "ETA-IL",
+      "JM": "Electronic Travel Authorization",
+      "KN": "Electronic Travel Authorization",
+      "KR": "Electronic Travel Authorization",
+      "LC": "ETA-IL",
+      "LI": "Electronic Travel Authorization",
+      "LS": "Electronic travel authorization",
+      "LT": "Electronic Travel Authorization",
+      "LU": "Electronic Travel Authorization",
+      "LV": "Electronic Travel Authorization",
+      "MC": "Electronic Travel Authorization",
+      "ME": "Electronic Travel Authorization",
+      "MH": "Electronic Travel Authorization",
+      "MK": "ETA-IL",
+      "MN": "Electronic Travel Authorization",
+      "MT": "Electronic Travel Authorization",
+      "MU": "Electronic Travel Authorization",
+      "MW": "Electronic Travel Authorization",
+      "MX": "Electronic Travel Authorization",
+      "NL": "ETA-IL",
+      "NO": "Electronic Travel Authorization",
+      "NR": "Electronic Travel Authorization",
+      "NZ": "Electronic Travel Authorization",
+      "PA": "Electronic Travel Authorization",
+      "PE": "Electronic Travel Authorization",
+      "PG": "Electronic Travel Authorization",
+      "PH": "Electronic Travel Authorization",
+      "PL": "ETA-IL",
+      "PT": "ETA-IL",
+      "PW": "Electronic Travel Authorization",
+      "PY": "Electronic Travel Authorization",
+      "RO": "ETA-IL",
+      "RS": "Electronic Travel Authorization",
+      "RU": "Electronic Travel Authorization",
+      "SB": "Electronic Travel Authorization",
+      "SE": "Electronic Travel Authorization",
+      "SG": "Electronic Travel Authorization",
+      "SI": "Electronic Travel Authorization",
+      "SK": "Electronic Travel Authorization",
+      "SM": "Electronic Travel Authorization",
+      "SR": "ETA-IL",
+      "SV": "Electronic Travel Authorization",
+      "SZ": "Electronic Travel Authorization",
+      "TO": "Electronic Travel Authorization",
+      "TT": "Electronic Travel Authorization",
+      "TW": "Electronic Travel Authorization",
+      "UA": "Electronic Travel Authorization",
+      "UY": "ETA-IL",
+      "VC": "Electronic Travel Authorization",
+      "VU": "Electronic Travel Authorization",
+      "WS": "Electronic Travel Authorization",
+      "ZA": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "IL",
+    "options": [
+      "free"
+    ],
+    "official": "https://israel-entry.piba.gov.il/learn-about",
+    "stay": "Up to 90 days, subject to admission",
+    "flags": [
+      "Obtain approved ETA-IL before travel"
+    ],
+    "condition": "Use an eligible ordinary national passport (UK: full British citizen passport only; German citizens born before 1928 must check visa requirements). Passport must be valid at least three months from arrival. Confirm current entry restrictions and admission conditions.",
+    "routes": [
+      {
+        "title": "Kosovo MFA waiver effective May 5, 2025",
+        "url": "https://mfa-ks.net/lajmet/nga-5-maji-qytetaret-e-kosoves-levizin-pa-viza-ne-shtetin-e-izraelit/"
+      }
+    ],
+    "labelsByPassport": {
+      "XK": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "IL",
+    "options": [
+      "free"
+    ],
+    "official": "https://israel-entry.piba.gov.il/learn-about",
+    "stay": "Up to 90 days, subject to admission",
+    "flags": [
+      "Obtain approved ETA-IL before travel"
+    ],
+    "condition": "Use an eligible ordinary national passport (UK: full British citizen passport only; German citizens born before 1928 must check visa requirements). Passport must be valid at least three months from arrival. Confirm current entry restrictions and admission conditions.",
+    "routes": [
+      {
+        "title": "Israeli MFA national passport visa table",
+        "url": "https://embassies.gov.il/Manama/Documents/Tourist%20visa%20to%20Israel%20-%20By%20counntry.pdf"
+      }
+    ],
+    "verify": "Do you hold a full British citizen passport?",
+    "labelsByPassport": {
+      "GB": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "IL",
+    "options": [
+      "free"
+    ],
+    "official": "https://israel-entry.piba.gov.il/learn-about",
+    "stay": "Up to 90 days, subject to admission",
+    "flags": [
+      "Obtain approved ETA-IL before travel"
+    ],
+    "condition": "Use an eligible ordinary national passport (UK: full British citizen passport only; German citizens born before 1928 must check visa requirements). Passport must be valid at least three months from arrival. Confirm current entry restrictions and admission conditions.",
+    "routes": [
+      {
+        "title": "Israeli MFA national passport visa table",
+        "url": "https://embassies.gov.il/Manama/Documents/Tourist%20visa%20to%20Israel%20-%20By%20counntry.pdf"
+      }
+    ],
+    "verify": "Were you born in 1928 or later?",
+    "labelsByPassport": {
+      "DE": "ETA-IL"
+    }
+  },
+  {
+    "destination": "KR",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.mofa.go.kr/sg-en/brd/m_2435/view.do?seq=761395",
+    "condition": "Use an eligible ordinary passport. Confirm the permitted tourist stay for this nationality (limits vary) and the current entry requirements before travel.",
+    "flags": [
+      "Obtain K-ETA before travel unless exempt (including age 17 or younger or 65 or older)",
+      "Check whether an e-Arrival card is required"
+    ],
+    "routes": [
+      {
+        "title": "Korea MFA nationality eligibility",
+        "url": "https://overseas.mofa.go.kr/us-newyork-en/brd/m_25545/view.do?page=1&seq=5"
+      }
+    ],
+    "labelsByPassport": {
+      "AD": "Electronic Travel Authorization",
+      "AL": "Electronic Travel Authorization",
+      "AR": "Electronic Travel Authorization",
+      "BA": "Electronical Travel Authorization",
+      "BB": "Electronic Travel Authorization",
+      "BH": "Electronic Travel Authorization",
+      "BN": "Electronical Travel Authorization",
+      "BR": "Electronic Travel Authorization",
+      "BS": "K-ETA",
+      "BW": "K-ETA",
+      "CL": "Electronic Travel Authorization",
+      "CR": "K-ETA",
+      "CZ": "Electronical Travel Authorization",
+      "DM": "Electronic Travel Authorisation",
+      "DO": "K-ETA",
+      "EC": "Electronic Travel Authorization",
+      "GD": "K-ETA",
+      "GY": "Electronical Travel Authorization",
+      "HR": "Electronical Travel Authorization",
+      "HT": "K-ETA",
+      "IL": "Electronic Travel Authorization",
+      "JM": "K-ETA",
+      "KN": "Electronic Travel Authorisation",
+      "KW": "Electronic Travel Authorization",
+      "KZ": "Electronical Travel Authorization",
+      "LC": "Electronic Travel Authorization",
+      "LU": "Electronic Travel Authorization",
+      "LV": "Electronic travel authorization",
+      "MA": "Electronic Travel Authorization",
+      "ME": "Electronical Travel Authorization",
+      "MU": "Electronic Travel Authorization",
+      "MX": "Electronic Travel Authorization",
+      "MY": "Electronic Travel Authorization",
+      "NI": "K-ETA",
+      "OM": "Electronical Travel Authorization",
+      "PA": "Electronic Travel Authorization",
+      "PE": "Electronic Travel Authorization",
+      "PW": "Electronical Travel Authorization",
+      "PY": "Electronic Travel Authorization",
+      "QA": "Electronic Travel Authorization",
+      "RS": "Electronic Travel Authorization",
+      "RU": "Electronic Travel Authorization",
+      "SA": "Electronic Travel Authorization",
+      "SB": "Electronic Travel Authorisation",
+      "SC": "Electronic Travel Authorization",
+      "SR": "Electronical Travel Authorization",
+      "SV": "Electronical Travel Authorization",
+      "SZ": "K-ETA",
+      "TH": "Electronical Travel Authorization",
+      "TN": "Electronical Travel Authorization",
+      "TO": "Electronic Travel Authorization",
+      "TR": "Electronic Travel Authorization",
+      "TT": "Electronic Travel Authorization",
+      "UY": "Electronic Travel Authorization",
+      "VA": "Electronic Travel Authorisation",
+      "VC": "K-ETA",
+      "VE": "Electronic Travel Authorization",
+      "ZA": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "KR",
+    "options": [
+      "free"
+    ],
+    "official": "https://k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en",
+    "condition": "Use an eligible ordinary passport. Confirm the permitted tourist stay for this nationality (limits vary) and the current entry requirements before travel.",
+    "flags": [
+      "Temporary K-ETA exemption through December 31, 2027 (Korea time)",
+      "Complete the Korean e-Arrival card unless exempt"
+    ],
+    "expires": "2028-01-01T00:00:00+09:00",
+    "expiryReason": "The published temporary K-ETA exemption ended December 31, 2027. Check the current official rules before relying on a waiver.",
+    "routes": [
+      {
+        "title": "Official Korean e-Arrival card",
+        "url": "https://www.e-arrivalcard.go.kr/"
+      }
+    ],
+    "labelsByPassport": {
+      "AU": "Electronical Travel Authorization",
+      "BE": "Electronical Travel Authorization",
+      "CA": "Electronic Travel Authorization",
+      "DK": "Electronical Travel Authorization",
+      "FI": "Electronic Travel Authorization",
+      "FR": "Electronic Travel Authorization",
+      "IE": "Electronic Travel Authorization",
+      "JP": "Electronic Travel Authorization",
+      "MO": "Electronical Travel Authorization",
+      "NO": "Electronical Travel Authorization",
+      "NZ": "Electronic Travel Authority",
+      "PL": "Electronical Travel Authorization",
+      "SE": "Electronical Travel Authorization",
+      "TW": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "KE",
+    "options": [
+      "free"
+    ],
+    "official": "https://etakenya.go.ke/general-information",
+    "routes": [
+      {
+        "title": "Kenya immigration eTA guidance",
+        "url": "https://mfa.go.ke/travel-to-kenya"
+      }
+    ],
+    "stay": "Confirm on arrival · eTA exemption up to 60 days",
+    "condition": "Nationality-based eTA exemption is subject to the visit-length limit; immigration determines admission and authorized stay. Check requirements for longer visits.",
+    "labelsByPassport": {
+      "BF": "Electronic Travel Authorisation",
+      "CF": "Electronic Travel Authorisation",
+      "CI": "Electronic Travel Authorisation",
+      "DJ": "Electronic Travel Authorisation",
+      "GA": "Electronic Travel Authorisation",
+      "GN": "Electronic Travel Authorisation",
+      "GQ": "Electronic Travel Authorisation",
+      "LR": "Electronic Travel Authorisation",
+      "ML": "Electronic Travel Authorisation",
+      "MR": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "KE",
+    "options": [
+      "free"
+    ],
+    "official": "https://etakenya.go.ke/general-information",
+    "routes": [
+      {
+        "title": "Kenya immigration eTA guidance",
+        "url": "https://mfa.go.ke/travel-to-kenya"
+      }
+    ],
+    "stay": "Confirm on arrival · eTA exemption up to 90 days",
+    "condition": "Nationality-based eTA exemption is subject to the visit-length limit; immigration determines admission and authorized stay. Check requirements for longer visits.",
+    "labelsByPassport": {
+      "BN": "Electronic Travel Authorisation",
+      "BZ": "Electronic Travel Authorisation",
+      "FJ": "Electronic Travel Authorisation",
+      "GD": "Electronic Travel Authorisation",
+      "GY": "Electronic Travel Authorisation",
+      "JM": "Electronic Travel Authorisation",
+      "KM": "Electronic Travel Authorisation",
+      "LS": "Electronic Travel Authorisation",
+      "MV": "Electronic Travel Authorisation",
+      "MW": "Electronic Travel Authorisation",
+      "NR": "Electronic Travel Authorisation",
+      "PG": "Electronic Travel Authorisation",
+      "SB": "Electronic Travel Authorisation",
+      "SL": "Electronic Travel Authorisation",
+      "SZ": "Electronic Travel Authorisation",
+      "TO": "Electronic Travel Authorisation",
+      "TV": "Electronic Travel Authorisation",
+      "VU": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "KE",
+    "options": [
+      "free"
+    ],
+    "official": "https://etakenya.go.ke/general-information",
+    "routes": [
+      {
+        "title": "Kenya immigration eTA guidance",
+        "url": "https://mfa.go.ke/travel-to-kenya"
+      }
+    ],
+    "flags": [
+      "Obtain approved Kenya eTA before travel"
+    ],
+    "condition": "The eTA is permission to travel, not a visa or guarantee of admission. Confirm entry conditions, health requirements and authorized stay with immigration.",
+    "labelsByPassport": {
+      "AD": "Electronic Travel Authorisation",
+      "AE": "Electronic Travel Authorisation",
+      "AG": "Electronic Travel Authorisation",
+      "AL": "Electronic Travel Authorisation",
+      "AR": "Electronic Travel Authorisation",
+      "AT": "Electronic Travel Authorization",
+      "AU": "Electronic Travel Authorisation",
+      "BA": "Electronic Travel Authorisation",
+      "BD": "Electronic Travel Authorisation",
+      "BE": "Electronic Travel Authorisation",
+      "BG": "Electronic Travel Authorisation",
+      "BH": "Electronic Travel Authorisation",
+      "BO": "Electronic Travel Authorisation",
+      "BR": "Electronic Travel Authorisation",
+      "BT": "Electronic Travel Authorisation",
+      "BY": "Electronic Travel Authorization",
+      "CA": "Electronic Travel Authorisation",
+      "CH": "Electronic Travel Authorisation",
+      "CL": "Electronic Travel Authorisation",
+      "CN": "Electronic Travel Authorisation",
+      "CO": "Electronic Travel Authorisation",
+      "CR": "Electronic Travel Authorisation",
+      "CU": "Electronic Travel Authorisation",
+      "CZ": "Electronic Travel Authorisation",
+      "DE": "Electronic Travel Authorisation",
+      "DK": "Electronic Travel Authorisation",
+      "DO": "Electronic Travel Authorisation",
+      "EC": "Electronic Travel Authorisation",
+      "EE": "Electronic Travel Authorisation",
+      "ES": "Electronic Travel Authorisation",
+      "FI": "Electronic Travel Authorisation",
+      "FM": "Electronic Travel Authorisation",
+      "FR": "Electronic Travel Authorisation",
+      "GB": "Electronic Travel Authorisation",
+      "GE": "Electronic Travel Authorisation",
+      "GR": "Electronic Travel Authorisation",
+      "HK": "Electronic Travel Authorization",
+      "HR": "Electronic Travel Authorisation",
+      "HT": "Electronic Travel Authorisation",
+      "HU": "Electronic Travel Authorisation",
+      "ID": "Electronic Travel Authorization",
+      "IE": "Electronic Travel Authorisation",
+      "IL": "Electronic Travel Authorisation",
+      "IN": "Electronic Travel Authorisation",
+      "IR": "Electronic Travel Authorisation",
+      "IS": "Electronic Travel Authorisation",
+      "IT": "Electronic Travel Authorization",
+      "JO": "Electronic Travel Authorisation",
+      "JP": "Electronic Travel Authorisation",
+      "KG": "Electronic Travel Authorisation",
+      "KH": "Electronic Travel Authorisation",
+      "KR": "Electronic Travel Authorization",
+      "KW": "Electronic Travel Authorisation",
+      "KZ": "Electronic Travel Authorisation",
+      "LA": "Electronic Travel Authorisation",
+      "LI": "Electronic Travel Authorization",
+      "LK": "Electronic Travel Authorisation",
+      "LT": "Electronic Travel Authorization",
+      "LU": "Electronic Travel Authorisation",
+      "LV": "Electronic Travel Authorisation",
+      "MC": "Electronic Travel Authorisation",
+      "MD": "Electronic Travel Authorisation",
+      "ME": "Electronic Travel Authorisation",
+      "MH": "Electronic Travel Authorization",
+      "MK": "Electronic Travel Authorisation",
+      "MM": "Electronic Travel Authorisation",
+      "MN": "Electronic Travel Authorisation",
+      "MO": "Electronic Travel Authorisation",
+      "MT": "Electronic Travel Authorisation",
+      "MX": "Electronic Travel Authorisation",
+      "NI": "Electronic Travel Authorisation",
+      "NL": "Electronic Travel Authorisation",
+      "NO": "Electronic Travel Authorisation",
+      "NP": "Electronic Travel Authorisation",
+      "NZ": "Electronic Travel Authorisation",
+      "OM": "Electronic Travel Authorisation",
+      "PA": "Electronic Travel Authorisation",
+      "PE": "Electronic Travel Authorisation",
+      "PH": "Electronic Travel Authorisation",
+      "PK": "Electronic Travel Authorisation",
+      "PL": "Electronic Travel Authorisation",
+      "PT": "Electronic Travel Authorisation",
+      "PW": "Electronic Travel Authorisation",
+      "PY": "Electronic Travel Authorisation",
+      "QA": "Electronic Travel Authorisation",
+      "RO": "Electronic Travel Authorisation",
+      "RS": "Electronic Travel Authorisation",
+      "RU": "Electronic Travel Authorisation",
+      "SA": "Electronic Travel Authorisation",
+      "SE": "Electronic Travel Authorisation",
+      "SI": "Electronic Travel Authorisation",
+      "SK": "Electronic Travel Authorization",
+      "SR": "Electronic Travel Authorisation",
+      "SV": "Electronic Travel Authorisation",
+      "TH": "Electronic Travel Authorisation",
+      "TL": "Electronic Travel Authorisation",
+      "TM": "Electronic Travel Authorisation",
+      "TR": "Electronic Travel Authorisation",
+      "TW": "Electronic Travel Authority",
+      "UA": "Electronic Travel Authorization",
+      "US": "Electronic Travel Authorisation",
+      "UY": "Electronic Travel Authorisation",
+      "UZ": "Electronic Travel Authorisation",
+      "VA": "Electronic Travel Authorisation",
+      "VE": "Electronic Travel Authorisation",
+      "VN": "Electronic Travel Authorisation",
+      "YE": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "KE",
+    "options": [
+      "free"
+    ],
+    "official": "https://etakenya.go.ke/general-information",
+    "routes": [
+      {
+        "title": "Kenya immigration eTA guidance",
+        "url": "https://mfa.go.ke/travel-to-kenya"
+      }
+    ],
+    "flags": [
+      "Obtain approved Kenya eTA before travel"
+    ],
+    "condition": "The eTA is permission to travel, not a visa or guarantee of admission. Confirm entry conditions, health requirements and authorized stay with immigration.",
+    "verify": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?",
+    "labelsByPassport": {
+      "AF": "Electronic Travel Authorisation",
+      "AM": "Electronic Travel Authorisation",
+      "AZ": "Electronic Travel Authorisation",
+      "IQ": "Electronic Travel Authorisation",
+      "KP": "Electronic Travel Authorisation",
+      "LB": "Electronic Travel Authorisation",
+      "LY": "Electronic Travel Authorisation",
+      "SY": "Electronic Travel Authorisation",
+      "TJ": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "KN",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "flags": [
+      "Obtain Saint Kitts and Nevis eTA before travel unless exempt"
+    ],
+    "condition": "Confirm the permitted stay for your nationality and travel purpose. Resident or other qualifying status may follow a different arrival-form route; admission is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      }
+    ],
+    "labelsByPassport": {
+      "AE": "Electronic Travel Authorisation",
+      "AL": "Electronic Travel Authorisation",
+      "AR": "ETA",
+      "AT": "Electronic Travel Authorisation",
+      "AU": "Electronic Travel Authorisation",
+      "BD": "Electronic Travel Authorisation",
+      "BE": "Electronic Travel Authorisation",
+      "BG": "ETA",
+      "BH": "Electronic Travel Authorisation",
+      "BN": "Electronic Travel Authorisation",
+      "BO": "Electronic Travel Authorisation",
+      "BY": "Electronic Travel Authorisation",
+      "CA": "Electronic Travel Authorisation",
+      "CH": "Electronic Travel Authorisation",
+      "CO": "Electronic Travel Authorisation",
+      "CR": "Electronic Travel Authorisation",
+      "CY": "Electronic Travel Authorisation",
+      "CZ": "Electronic Travel Authorisation",
+      "DE": "ETA",
+      "DK": "Electronic Travel Authorisation",
+      "EE": "Electronic Travel Authorisation",
+      "EG": "Electronic Travel Authorisation",
+      "ES": "Electronic Travel Authorisation",
+      "FI": "Electronic Travel Authorisation",
+      "FJ": "Electronic Travel Authorisation",
+      "FR": "ETA",
+      "GB": "Electronic Travel Authorisation",
+      "GE": "Electronic Travel Authorisation",
+      "GH": "Electronic Travel Authorisation",
+      "GR": "Electronic Travel Authorization",
+      "HR": "Electronic Travel Authorisation",
+      "HU": "ETA",
+      "ID": "Electronic Travel Authorisation",
+      "IE": "Electronic Travel Authorisation",
+      "IL": "Electronic Travel Authorisation",
+      "IN": "Electronic Travel Authorisation",
+      "IS": "Electronic Travel Authorisation",
+      "IT": "Electronic Travel Authorisation",
+      "JO": "Electronic Travel Authorisation",
+      "JP": "Electronic Travel Authorisation",
+      "KE": "Electronic Travel Authorisation",
+      "KI": "Electronic Travel Authorisation",
+      "KR": "Electronic Travel Authorisation",
+      "KW": "Electronic Travel Authorisation",
+      "LI": "Electronic Travel Authorisation",
+      "LK": "Electronic Travel Authorisation",
+      "LU": "Electronic Travel Authorisation",
+      "LV": "Electronic Travel Authorisation",
+      "MC": "Electronic Travel Authorisation",
+      "MD": "Electronic Travel Authorisation",
+      "ME": "Electronic Travel Authorisation",
+      "MH": "Electronic Travel Authorisation",
+      "MT": "Electronic Travel Authorisation",
+      "MV": "Electronic Travel Authorisation",
+      "MW": "Electronic Travel Authorisation",
+      "MY": "Electronic Travel Authorisation",
+      "NO": "Electronic Travel Authorisation",
+      "NR": "Electronic Travel Authorisation",
+      "NZ": "Electronic Travel Authorisation",
+      "PE": "Electronic Travel Authorisation",
+      "PG": "Electronic Travel Authorisation",
+      "PL": "Electronic Travel Authorisation",
+      "PT": "Electronic Travel Authorisation",
+      "PY": "Electronic Travel Authorisation",
+      "QA": "Electronic Travel Authorisation",
+      "RO": "ETA",
+      "RU": "Electronic Travel Authorisation",
+      "SA": "Electronic Travel Authorisation",
+      "SB": "Electronic Travel Authorisation",
+      "SE": "Electronic Travel Authorization",
+      "SG": "Electronic Travel Authorisation",
+      "SI": "Electronic Travel Authorisation",
+      "SK": "Electronic Travel Authorisation",
+      "TO": "Electronic Travel Authorisation",
+      "TR": "Electronic Travel Authorisation",
+      "TV": "Electronic Travel Authorisation",
+      "TW": "Electronic Travel Authorisation",
+      "UA": "Electronic Travel Authorization",
+      "UG": "Electronic Travel Authorisation",
+      "US": "Electronic Travel Authorisation",
+      "VE": "Electronic Travel Authorisation",
+      "VU": "Electronic Travel Authorisation",
+      "ZM": "Electronic Travel Authorisation",
+      "ZW": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "labelsByPassport": {
+      "AD": "Electronic Travel Authority",
+      "AE": "Electronic Travel Authority",
+      "AR": "NZeTA",
+      "AT": "Electronic Travel Authority",
+      "BE": "Electronic Travel Authority",
+      "BH": "Electronic Travel Authority",
+      "BN": "Electronic Travel Authority",
+      "CA": "Electronic Travel Authority",
+      "CH": "Electronic Travel Authority",
+      "CL": "Electronic Travel Authority",
+      "CY": "Electronic Travel Authority",
+      "CZ": "Electronic Travel Authority",
+      "DE": "NZeTA",
+      "DK": "Electronic Travel Authority",
+      "ES": "Electronic Travel Authority",
+      "FI": "Electronic Travel Authority",
+      "FR": "NZeTA",
+      "HR": "Electronic Travel Authority",
+      "HU": "NZeTA",
+      "IL": "Electronic Travel Authority",
+      "IS": "Electronic Travel Authority",
+      "IT": "Electronic Travel Authority",
+      "JP": "Electronic Travel Authority",
+      "KR": "Electronic Travel Authority",
+      "LI": "Electronic Travel Authority",
+      "LU": "Electronic Travel Authority",
+      "MC": "Electronic Travel Authority",
+      "MT": "Electronic Travel Authority",
+      "MU": "Electronic Travel Authority",
+      "MX": "Electronic Travel Authority",
+      "MY": "Electronic Travel Authority",
+      "NL": "Electronic Travel Authority",
+      "NO": "Electronic Travel Authority",
+      "OM": "Electronic Travel Authority",
+      "PL": "NZeTA",
+      "QA": "Electronic Travel Authority",
+      "RO": "NZeTA",
+      "SA": "Electronic Travel Authority",
+      "SC": "Electronic Travel Authority",
+      "SE": "Electronic Travel Authority",
+      "SG": "Electronic Travel Authority",
+      "SI": "Electronic Travel Authority",
+      "SK": "Electronic Travel Authority",
+      "SM": "Electronic Travel Authority",
+      "UY": "Electronic Travel Authority",
+      "VA": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Hong Kong resident travelling on BNO passport; alternative qualifying British non-citizen permanent UK residency route must be confirmed separately. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Hong Kong resident travelling on BNO passport; alternative qualifying British non-citizen permanent UK residency route must be confirmed separately.",
+    "labelsByPassport": {
+      "BNO": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Estonian citizens only. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Estonian citizens only.",
+    "labelsByPassport": {
+      "EE": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Greek passport issued on or after 1 January 2006. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Greek passport issued on or after 1 January 2006.",
+    "labelsByPassport": {
+      "GR": "NZeTA"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Up to six months if eligible and granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "UK citizens and other British passport holders who have permanent right of residence in UK; up to six months if qualifying. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: UK citizens and other British passport holders who have permanent right of residence in UK; up to six months if qualifying.",
+    "labelsByPassport": {
+      "GB": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Lithuanian citizens only. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Lithuanian citizens only.",
+    "labelsByPassport": {
+      "LT": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Latvian citizens only. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Latvian citizens only.",
+    "labelsByPassport": {
+      "LV": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Macau resident travelling on MSAR passport. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Macau resident travelling on MSAR passport.",
+    "labelsByPassport": {
+      "MO": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Portuguese passport holder with permanent right to live in Portugal. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Portuguese passport holder with permanent right to live in Portugal.",
+    "labelsByPassport": {
+      "PT": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NZ",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "stay": "Usually up to three months, if granted",
+    "flags": [
+      "Obtain NZeTA before travel unless exempt",
+      "Complete the New Zealand Traveller Declaration"
+    ],
+    "condition": "Taiwan permanent resident travelling on Taiwan passport containing personal identity number. The eligible visitor visa is granted at the border, not guaranteed; carry onward travel and proof of funds, check health and character requirements.",
+    "verify": "Does your passport and residence status meet this condition: Taiwan permanent resident travelling on Taiwan passport containing personal identity number.",
+    "labelsByPassport": {
+      "TW": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "GH",
+    "options": [
+      "free"
+    ],
+    "official": "https://evisa.immigration.gov.gh/eta-applicant-guide.html",
+    "flags": [
+      "Obtain free Ghana ETA before travel if the official checker requires one"
+    ],
+    "condition": "Use the current Ghana eligibility checker for the exact nationality, passport type and trip. Follow its Visa-Free or eVisa Required route instead if returned. Confirm the actual authorized stay; the ETA maximum is 90 days and bilateral limits may be shorter.",
+    "verify": "Does the current official Ghana eligibility checker show ETA Required for this passport and tourist trip?",
+    "routes": [
+      {
+        "title": "Ghana eVisa/ETA portal",
+        "url": "https://evisa.immigration.gov.gh/"
+      }
+    ],
+    "labelsByPassport": {
+      "AO": "Electronic Travel Authorisation (ETA)",
+      "BI": "Electronic Travel Authorisation (ETA)",
+      "CD": "Electronic Travel Authorisation (ETA)",
+      "CF": "Electronic Travel Authorisation (ETA)",
+      "CG": "Electronic Travel Authorisation (ETA)",
+      "CM": "Electronic Travel Authorisation (ETA)",
+      "DJ": "Electronic Travel Authorisation (ETA)",
+      "DZ": "ETA (Electronic travel authorization)",
+      "EG": "Electronic Travel Authorisation (ETA)",
+      "ER": "Electronic Travel Authorisation (ETA)",
+      "ET": "Electronic Travel Authorisation (ETA)",
+      "GA": "Electronic Travel Authorisation (ETA)",
+      "GQ": "Electronic Travel Authorisation (ETA)",
+      "KE": "Electronic Travel Authorisation (ETA)",
+      "KM": "Electronic Travel Authorisation (ETA)",
+      "LS": "Electronic Travel Authorisation (ETA)",
+      "MG": "Electronic Travel Authorisation (ETA)",
+      "MR": "Electronic Travel Authorisation (ETA)",
+      "MU": "Electronic Travel Authorisation (ETA)",
+      "MW": "Electronic Travel Authorisation (ETA)",
+      "MZ": "Electronic Travel Authorisation (ETA)",
+      "NA": "Electronic Travel Authorisation (ETA)",
+      "RW": "Electronic Travel Authorisation (ETA)",
+      "SC": "Electronic Travel Authorisation (ETA)",
+      "SD": "Electronic Travel Authorisation (ETA)",
+      "SO": "Electronic Travel Authorisation (ETA)",
+      "SS": "Electronic Travel Authorisation (ETA)",
+      "SZ": "Electronic Travel Authorisation (ETA)",
+      "TD": "Electronic Travel Authorisation (ETA)",
+      "TN": "Electronic Travel Authorisation (ETA)",
+      "TZ": "Electronic Travel Authorisation (ETA)",
+      "UG": "Electronic Travel Authorisation (ETA)",
+      "ZA": "Electronic Travel Authorisation (ETA)",
+      "ZM": "Electronic Travel Authorisation (ETA)",
+      "ZW": "Electronic Travel Authorisation (ETA)",
+      "AG": "Electronic Travel Authorisation (ETA)",
+      "BB": "Electronic Travel Authorisation (ETA)",
+      "BS": "Electronic Travel Authorisation (ETA)",
+      "DM": "Electronic Travel Authorisation (ETA)",
+      "GD": "Electronic Travel Authorisation (ETA)",
+      "GY": "Electronic Travel Authorisation (ETA)",
+      "JM": "Electronic Travel Authorisation (ETA)",
+      "KN": "Electronic Travel Authorisation (ETA)",
+      "SG": "Electronic Travel Authorisation (ETA)",
+      "TT": "Electronic Travel Authorisation (ETA)",
+      "VC": "Electronic Travel Authorisation (ETA)"
+    }
+  },
+  {
+    "destination": "CA",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
+    "condition": "Use an eligible national passport (Israel: national Israeli passport). Canadian eTA is required for air travel and certain non-cruise boats from Saint-Pierre-et-Miquelon, generally not for other land or sea arrivals.",
+    "flags": [
+      "Check whether a Canadian eTA is required for your arrival route"
+    ],
+    "labelsByPassport": {
+      "AE": "Electronic Travel Authorization",
+      "AU": "Electronic Travel Authorization",
+      "HR": "Electronic Travel Authorization",
+      "IL": "Electronic Travel Authority",
+      "JP": "Electronic Travel Authorization",
+      "KR": "Electronic Travel Authorization",
+      "PG": "Electronic Travel Authorization",
+      "PT": "eTA",
+      "QA": "Electronic Travel Authorization",
+      "SB": "Electronic Travel Authorization",
+      "SG": "Electronic Travel Authority",
+      "SM": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "PR",
+    "options": [
+      "free"
+    ],
+    "official": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "stay": "Up to 90 days under the Visa Waiver Program",
+    "flags": [
+      "Obtain ESTA before international travel if using the Visa Waiver Program"
+    ],
+    "condition": "Use an eligible electronic passport (UK: qualifying British citizen passport with unrestricted right of permanent abode in the UK). Check VWP travel history, dual nationality, prior visa or admission refusals, and other eligibility restrictions. ESTA is not a guarantee of admission.",
+    "routes": [
+      {
+        "title": "CBP: ESTA applies to Puerto Rico",
+        "url": "https://cbpcomplaints.cbp.gov/s/article/Article-1441?language=en_US"
+      }
+    ],
+    "labelsByPassport": {
+      "AU": "Electronic System for Travel Authorization",
+      "CL": "Electronic System for Travel Authorization",
+      "CZ": "Electronic System for Travel Authorization",
+      "DE": "Electronic System for Travel Authorization",
+      "GB": "Electronic System for Travel Authorization",
+      "IL": "Electronic System for Travel Authorization",
+      "JP": "Electronic System for Travel Authorization",
+      "KR": "Electronic System for Travel Authorization",
+      "NZ": "Electronic System for Travel Authorization",
+      "QA": "Electronic System for Travel Authorization",
+      "SG": "Electronic System for Travel Authorization"
+    }
+  },
+  {
+    "destination": "VI",
+    "options": [
+      "free"
+    ],
+    "official": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "stay": "Up to 90 days under the Visa Waiver Program",
+    "flags": [
+      "Obtain ESTA before international travel if using the Visa Waiver Program"
+    ],
+    "condition": "Use an eligible electronic passport (UK: qualifying British citizen passport with unrestricted right of permanent abode in the UK). Check VWP travel history, dual nationality, prior visa or admission refusals, and other eligibility restrictions. ESTA is not a guarantee of admission.",
+    "routes": [
+      {
+        "title": "CBP: ESTA applies to the U.S. Virgin Islands",
+        "url": "https://cbpcomplaints.cbp.gov/s/article/Article-1441?language=en_US"
+      }
+    ],
+    "labelsByPassport": {
+      "AU": "Electronic System for Travel Authorization",
+      "CL": "Electronic System for Travel Authorization",
+      "CZ": "Electronic System for Travel Authorization",
+      "DE": "Electronic System for Travel Authorization",
+      "GB": "Electronic System for Travel Authorization",
+      "JP": "Electronic System for Travel Authorization",
+      "KR": "Electronic System for Travel Authorization",
+      "NZ": "Electronic System for Travel Authorization",
+      "QA": "Electronic System for Travel Authorization",
+      "SG": "Electronic System for Travel Authorization"
+    }
+  },
+  {
+    "destination": "GU",
+    "options": [
+      "free"
+    ],
+    "official": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "stay": "Up to 90 days under the Visa Waiver Program",
+    "flags": [
+      "Obtain ESTA before international travel if using the Visa Waiver Program"
+    ],
+    "condition": "Use an eligible electronic passport and check all VWP eligibility requirements. The separate Guam/CNMI waiver is a different route with its own eligibility and 45-day limit; do not rely on it without checking.",
+    "routes": [
+      {
+        "title": "CBP: Guam/CNMI versus regular VWP",
+        "url": "https://cbpcomplaints.cbp.gov/s/article/Article-1441?language=en_US"
+      }
+    ],
+    "labelsByPassport": {
+      "CH": "Electronic System for Travel Authorization",
+      "CL": "Electronic System for Travel Authorization",
+      "CZ": "Electronic System for Travel Authorization",
+      "QA": "Electronic System for Travel Authorization"
+    }
+  },
+  {
+    "destination": "MP",
+    "options": [
+      "free"
+    ],
+    "official": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+    "stay": "Up to 90 days under the Visa Waiver Program",
+    "flags": [
+      "Obtain ESTA before international travel if using the Visa Waiver Program"
+    ],
+    "condition": "Use an eligible electronic passport and check all VWP eligibility requirements. The separate Guam/CNMI waiver is a different route with its own eligibility and 45-day limit; do not rely on it without checking.",
+    "routes": [
+      {
+        "title": "CBP: Guam/CNMI versus regular VWP",
+        "url": "https://cbpcomplaints.cbp.gov/s/article/Article-1441?language=en_US"
+      }
+    ],
+    "labelsByPassport": {
+      "CL": "Electronic System for Travel Authorization",
+      "CZ": "Electronic System for Travel Authorization",
+      "QA": "Electronic System for Travel Authorization"
+    }
+  },
+  {
+    "destination": "AU",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "stay": "Up to three months per visit",
+    "flags": [
+      "Apply for Australian ETA subclass 601 visa before travel"
+    ],
+    "condition": "Travel on a qualifying British National (Overseas) passport; this ETA is a visa, not a visa exemption.",
+    "labelsByPassport": {
+      "BNO": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "AU",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "stay": "Up to three months per visit",
+    "flags": [
+      "Apply for Australian eVisitor subclass 651 visa before travel"
+    ],
+    "condition": "Passport must identify the holder as a Vatican City (Holy See) national.",
+    "labelsByPassport": {
+      "VA": "eVisitor"
+    }
+  },
+  {
+    "destination": "CX",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "stay": "For international entry, up to three months per visit on an ETA visa",
+    "flags": [
+      "Obtain the applicable Australian visa before entering from outside Australia"
+    ],
+    "condition": "Normal Australian entry rules apply when arriving from abroad; no separate visa is required for travel from the Australian mainland, where government-issued ID is required.",
+    "routes": [
+      {
+        "title": "Australian Government: Christmas Island travel",
+        "url": "https://www.infrastructure.gov.au/territories-regions/territories/indian-ocean-territories-christmas-island-and-cocos-keeling-islands/christmas-island/christmas-island-travel-information"
+      }
+    ],
+    "labelsByPassport": {
+      "CH": "Electronic Travel Authority",
+      "JP": "Electronic Travel Authority",
+      "KR": "Electronic Travel Authority",
+      "US": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "CC",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "stay": "For international entry, up to three months per visit on an ETA visa",
+    "flags": [
+      "Obtain the applicable Australian visa before entering from outside Australia"
+    ],
+    "condition": "Australian visas are required when arriving directly from abroad; domestic travel from Australia does not require a separate visa. Check travel documents and route.",
+    "routes": [
+      {
+        "title": "Australian Government: Cocos (Keeling) entry requirements",
+        "url": "https://ais-af.airforce.gov.au/sites/default/files/current-cycle-products/2612%20GPA%20%28effective%2026%20NOV%2026%29.pdf"
+      }
+    ],
+    "labelsByPassport": {
+      "JP": "Electronic Travel Authority",
+      "KR": "Electronic Travel Authority",
+      "US": "Electronic Travel Authority"
+    }
+  }
+];
+
+const refreshGroupByPair = new Map(refreshGroupEvidence.flatMap(group =>
+  Object.keys(group.labelsByPassport).map(passport => [group.destination + ':' + passport, group])));
+
+export function reviewedRule(passenger, destination, base, data) {
+  const prior = previouslyReviewedRule(passenger, destination, base, data);
+  if (prior !== base || prior?.official || passenger.documents?.length) return prior;
+  const group = refreshGroupByPair.get(destination + ':' + passenger.passport);
+  if (!group || base?.sourceText !== group.labelsByPassport[passenger.passport] ||
+      base?.options?.length || !reviewedWaiverLabel(base, [group.labelsByPassport[passenger.passport]])) return prior;
+  const { destination: _destination, labelsByPassport: _labels, verify, expires, expiryReason, ...result } = group;
+  if (expires && Date.now() >= Date.parse(expires))
+    return unknown(expiryReason || 'This time-limited exemption has expired; check current official eligibility.',
+      result.official, 'Current tourism authorization requirements', [], { condition: result.condition, routes: result.routes });
+  if (verify) {
+    const control = fact('s19:' + destination + ':' + passenger.passport, verify);
+    if (values(passenger)[control.field] !== 'yes')
+      return unknown('Confirm the passport-specific eligibility condition with the official authority before relying on this route.',
+        result.official, 'Current passport-specific tourist entry eligibility', [control], { condition: result.condition, routes: result.routes });
+    return { ...result, controls: [control] };
+  }
+  return { ...result, viaDocument: false };
 }
 
 const researchSources = {

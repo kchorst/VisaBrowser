@@ -132,8 +132,15 @@ for (const [passport, days] of Object.entries(kenyaExemptions)) {
 }
 
 test('Kenya exemptions do not extend to US passport holders in a mixed group', () => {
-  const result = compare([person('CG'), person('US')], 'KE', data);
+  const label = 'Electronic Travel Authorisation';
+  const captured = { ...data, US: { ...data.US, rules: { ...data.US.rules,
+    KE: { sourceText: label, reason: `Wikipedia lists “${label}”. The tourist entry status needs review.` }
+  } } };
+  const result = compare([person('CG'), person('US')], 'KE', captured);
   assert.equal(result.rows[0].official, 'https://etakenya.go.ke/general-information');
-  assert.equal(result.rows[1].official, undefined);
-  assert.equal(classify(result), 'review');
+  assert.equal(result.rows[1].official, 'https://etakenya.go.ke/general-information');
+  assert.match(result.rows[0].stay, /eTA exemption/);
+  assert.doesNotMatch(result.rows[1].stay ?? '', /exemption/);
+  assert.match(result.rows[1].flags.join(' '), /Obtain approved Kenya eTA/);
+  assert.equal(classify(result), 'steps');
 });
