@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.41
+# VisaBrowser v0.4.42
 - **Problem:** Travelers with different passports need to compare entry requirements and identify rules requiring confirmation.
 - **Architecture:** A mobile-first browser app compares passport-specific data and can save a data pack for offline use.
 - **Verified scope:** The November 2026 [P2 closeout](docs/verification/P2-CLOSEOUT-2026-11-21.md) screened 5,871 flagged passport–destination pairs; this is not complete verification of all rules.
@@ -7,9 +7,9 @@
 
 VisaBrowser is a mobile-first browser app for comparing tourist entry requirements for one traveler or a group with different passports. **The hosted browser link is the primary product**; no download, account, or installation is required. A secondary, optional Windows local-server package is available for people who prefer to run a copy on their own machine.
 
-## What's new in v0.4.41
+## What's new in v0.4.42
 
-Adds 51 scoped traveler advisories across 42 destinations from S19 Waves 15–18. All 1,993 initial checks have now been reviewed; 787 unresolved or protected cases remain tracked separately. Existing evidence is preserved. This is not comprehensive legal verification. See [release notes](docs/Release-Notes-v0.4.41.md).
+Corrects the superseded Zimbabwe outbound currency advisory using the newer Zimbabwe Revenue Authority guidance and the Reserve Bank of Zimbabwe’s 2026 guidelines. The general threshold without authorization is US$2,000 equivalent, subject to applicable conditions; documented nonresident re-export is not automatic. Existing advisory IDs, all other records and the visa dataset are unchanged. See [release notes](docs/Release-Notes-v0.4.42.md).
 
 ## What's new in v0.4.36
 
