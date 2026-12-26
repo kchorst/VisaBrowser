@@ -21,7 +21,7 @@ function load(dir){
 const old=load(oldDir),fresh=load(newDir),data=fresh.data;
 const rows=[], target=new Set(fixture.map(r=>r.passport+':'+r.destination));
 assert.equal(target.size,Number(expectedCount));
-assert.equal(rawPriorityEvidence.length,325);
+assert.equal(rawPriorityEvidence.length,349);
 const passenger=passport=>({passport,documents:[],facts:{},id:passport,name:passport});
 for(const row of fixture){
  const {passport,destination,new:raw,result,verify,expires}=row;

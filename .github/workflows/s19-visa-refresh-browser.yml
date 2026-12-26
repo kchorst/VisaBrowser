@@ -1,4 +1,4 @@
-name: S19 China and Turkmenistan cluster review
+name: S19 five-destination detail review
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -50,14 +50,14 @@ jobs:
           path: previous-stage
           persist-credentials: false
       - name: Exact raw priority scope and regression audit
-        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence s19-raw-priority-325.json 325
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence s19-raw-priority-349.json 349
       - uses: actions/checkout@v6
         with:
-          ref: dbc04ea1a00f90db0160f6f772f5809152ce00e9
+          ref: 54aad99dcce22761079f667b27b6407d5fb356e3
           path: previous-raw-stage
           persist-credentials: false
-      - name: China/Turkmenistan and Hainan expansion exact scope comparison
-        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-detail-clusters-135.json 135
+      - name: Five-destination exact scope comparison
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-five-destinations-24.json 24
       - name: Node regression tests
         run: npm test
       - name: Python source and verification tests
@@ -72,13 +72,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-detail-clusters-passport-results
+          name: s19-five-destinations-passport-results
           path: |
             browser-audit-results.json
             evidence/reviewed-output-diff.json
             evidence/group-stage-outcomes.json
-            evidence/s19-raw-priority-325-outcomes.json
-            evidence/s19-raw-detail-clusters-135-outcomes.json
+            evidence/s19-raw-priority-349-outcomes.json
+            evidence/s19-raw-five-destinations-24-outcomes.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate
