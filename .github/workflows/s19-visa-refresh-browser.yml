@@ -1,4 +1,4 @@
-name: S19 raw priority passport review
+name: S19 Ghana raw passport review
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -50,7 +50,14 @@ jobs:
           path: previous-stage
           persist-credentials: false
       - name: Exact raw priority scope and regression audit
-        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence s19-raw-priority-128.json 128
+      - uses: actions/checkout@v6
+        with:
+          ref: f0a037c8c9f560c061c7f8ffc5551a66bc2e50bc
+          path: previous-raw-stage
+          persist-credentials: false
+      - name: Ghana batch exact scope comparison
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-ghana-100.json 100
       - name: Node regression tests
         run: npm test
       - name: Python source and verification tests
@@ -65,12 +72,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-raw-priority-passport-results
+          name: s19-ghana-raw-passport-results
           path: |
             browser-audit-results.json
             evidence/reviewed-output-diff.json
             evidence/group-stage-outcomes.json
-            evidence/raw-priority-outcomes.json
+            evidence/s19-raw-priority-128-outcomes.json
+            evidence/s19-raw-ghana-100-outcomes.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate

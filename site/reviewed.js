@@ -2415,7 +2415,7 @@ const refreshGroupByPair = new Map(refreshGroupEvidence.flatMap(group =>
   Object.keys(group.labelsByPassport).map(passport => [group.destination + ':' + passport, group])));
 
 // Exact captured raw-rule adjudications; never match a different source revision.
-export const rawPriorityEvidence = [
+const rawPriorityInitialEvidence = [
   {
     "passport": "PK",
     "destination": "IN",
@@ -3184,40 +3184,6 @@ export const rawPriorityEvidence = [
     "verify": null
   },
   {
-    "passport": "AE",
-    "destination": "GH",
-    "new": {
-      "options": [
-        "evisa"
-      ],
-      "notes": [
-        "According to IATA, UAE citizens can no longer obtain a visa on arrival."
-      ],
-      "stay": "30 days",
-      "sourceText": "eVisa"
-    },
-    "result": {
-      "options": [
-        "pending"
-      ],
-      "official": "https://pretoria.mfa.gov.gh/wp-content/uploads/2026/04/UPDATED-VISA-WAIVER-REGIME-FOR-GHANA.pdf",
-      "condition": "Ghana MFA April 2026 guidance describes paid visa on arrival for UAE citizens; the refresh reports removal of that route. Confirm current authorization and whether pre-arrival approval is necessary.",
-      "notes": [
-        "Ghana MFA April 2026 guidance describes paid visa on arrival for UAE citizens; the refresh reports removal of that route. Confirm current authorization and whether pre-arrival approval is necessary."
-      ],
-      "viaDocument": false,
-      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
-      "routes": [
-        {
-          "title": "UAE travel guidance",
-          "url": "https://www.mofa.gov.ae/en/travel-updates?code=gha"
-        }
-      ]
-    },
-    "expires": null,
-    "verify": null
-  },
-  {
     "passport": "RS",
     "destination": "KW",
     "new": {
@@ -3358,6 +3324,32 @@ export const rawPriorityEvidence = [
     "verify": null
   }
 ];
+const ghanaEvisaResult = {
+  "options": [
+    "evisa"
+  ],
+  "official": "https://evisa.immigration.gov.gh/visa-information",
+  "stay": "Up to 60 days, as authorized on entry",
+  "entry": "Single entry",
+  "fee": "USD 260 (standard service; verify current fee)",
+  "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+  "flags": [
+    "Obtain approved eVisa before travel",
+    "Health documentation"
+  ],
+  "notes": [
+    "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+  ],
+  "routes": [
+    {
+      "title": "Ghana eVisa applicant guide",
+      "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+    }
+  ],
+  "viaDocument": false
+};
+const ghanaEvisaEvidence = [{"passport":"AD","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"AF","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"AM","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"AR","new":{"options":["evisa"],"notes":["International Certificate of Vaccination or Prophylaxis required."],"flags":["Health documentation"],"sourceText":"eVisa"},"extra":[]},{"passport":"AT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"AZ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BA","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BD","new":{"options":["evisa"],"sourceText":"eVisa required"},"extra":[]},{"passport":"BE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"BG","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"BH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BY","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"BZ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CH","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"CL","new":{"options":["evisa"],"notes":["International Certificate of Vaccination or Prophylaxis required."],"flags":["Health documentation"],"sourceText":"eVisa"},"extra":[]},{"passport":"CO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CR","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CU","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CY","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CZ","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"DO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"EC","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"EE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"ES","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"FI","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"FJ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"FM","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"GE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"GR","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"GT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"HN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"HT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"HU","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"ID","new":{"options":["evisa"],"notes":["Visa on arrival or an emergency entry visa may be obtained."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"IE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"IN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"IS","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"IT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"KG","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"KH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"KI","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"KP","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"KZ","new":{"options":["evisa"],"notes":["Pre-arranged emergency visa can be picked up on arrival."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"LA","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"LI","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"LK","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"LT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"LU","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"LV","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MC","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"ME","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MH","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MK","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MM","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"MN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"MO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"MT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MX","new":{"options":["evisa"],"stay":"30 days","sourceText":"eVisa"},"extra":[]},{"passport":"NI","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"NL","new":{"options":["evisa"],"notes":["Pre-approved visa can be picked up on arrival."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"NO","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"NP","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"NR","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"OM","new":{"options":["evisa"],"stay":"30 days","sourceText":"eVisa"},"extra":[]},{"passport":"PE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"PG","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"PL","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PW","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PY","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"QA","new":{"options":["evisa"],"notes":["Pre-arranged visa can be picked up on arrival."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"RS","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SA","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"SB","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SK","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SM","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SR","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"SV","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"SY","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TJ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TL","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TO","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"TR","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TV","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"UY","new":{"options":["evisa"],"notes":["International Certificate of Vaccination or Prophylaxis required.","Multiple entry visa valid for 1 year from date of issue upon arrival into Ghana is mandatory."],"flags":["Health documentation"],"entry":"See the source notes for the entry window or single- and multiple-entry terms.","sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"UZ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"VA","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"VE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"VN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"VU","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"WS","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"XK","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"YE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"AE","new":{"options":["evisa"],"notes":["According to IATA, UAE citizens can no longer obtain a visa on arrival."],"stay":"30 days","sourceText":"eVisa"},"extra":["Earlier Ghana MFA guidance listed a paid arrival visa for UAE citizens. The current Ghana immigration eligibility checker specifically directs UAE citizens to the eVisa route. Do not rely on arrival issuance without separate official authorization."]}];
+export const rawPriorityEvidence = [...rawPriorityInitialEvidence, ...ghanaEvisaEvidence.map(({passport,new: raw,extra}) => ({passport,destination:"GH",new:raw,result:{...ghanaEvisaResult,notes:[...ghanaEvisaResult.notes,...extra]},expires:null,verify:null}))];
 const rawPriorityByPair = new Map(rawPriorityEvidence.map(row => [row.destination+':'+row.passport,row]));
 const stableRaw = value => JSON.stringify(value, (_key, v) => v && typeof v === 'object' && !Array.isArray(v)
   ? Object.fromEntries(Object.entries(v).sort(([a],[b]) => a.localeCompare(b))) : v);

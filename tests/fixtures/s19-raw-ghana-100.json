@@ -1,0 +1,5443 @@
+[
+  {
+    "passport": "AD",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Andorra",
+      "result": "eVisa required",
+      "details": "Citizens of Andorra need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "AF",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Afghanistan",
+      "result": "eVisa required",
+      "details": "Citizens of Afghanistan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "AM",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Armenia",
+      "result": "eVisa required",
+      "details": "Citizens of Armenia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "AR",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Argentina",
+      "result": "eVisa required",
+      "details": "Citizens of Argentina need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "AT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Austria",
+      "result": "eVisa required",
+      "details": "Citizens of Austria need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "AZ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Azerbaijan",
+      "result": "eVisa required",
+      "details": "Citizens of Azerbaijan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BA",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Bosnia and Herzegovina",
+      "result": "eVisa required",
+      "details": "Citizens of Bosnia and Herzegovina need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BD",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa required"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Bangladesh",
+      "result": "eVisa required",
+      "details": "Citizens of Bangladesh need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Belgium",
+      "result": "eVisa required",
+      "details": "Citizens of Belgium need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BG",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Bulgaria",
+      "result": "eVisa required",
+      "details": "Citizens of Bulgaria need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BH",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Bahrain",
+      "result": "eVisa required",
+      "details": "Citizens of Bahrain need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BN",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Brunei Darussalam",
+      "result": "eVisa required",
+      "details": "Citizens of Brunei Darussalam need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BO",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Bolivia",
+      "result": "eVisa required",
+      "details": "Citizens of Bolivia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Bhutan",
+      "result": "eVisa required",
+      "details": "Citizens of Bhutan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BY",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Belarus",
+      "result": "eVisa required",
+      "details": "Citizens of Belarus need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "BZ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Belize",
+      "result": "eVisa required",
+      "details": "Citizens of Belize need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CH",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Switzerland",
+      "result": "eVisa required",
+      "details": "Citizens of Switzerland need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CL",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Chile",
+      "result": "eVisa required",
+      "details": "Citizens of Chile need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CO",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Colombia",
+      "result": "eVisa required",
+      "details": "Citizens of Colombia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CR",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Costa Rica",
+      "result": "eVisa required",
+      "details": "Citizens of Costa Rica need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CU",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Cuba",
+      "result": "eVisa required",
+      "details": "Citizens of Cuba need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CY",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Cyprus",
+      "result": "eVisa required",
+      "details": "Citizens of Cyprus need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "CZ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Czech Republic",
+      "result": "eVisa required",
+      "details": "Citizens of Czech Republic need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "DO",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Dominican Republic",
+      "result": "eVisa required",
+      "details": "Citizens of Dominican Republic need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "EC",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Ecuador",
+      "result": "eVisa required",
+      "details": "Citizens of Ecuador need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "EE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Estonia",
+      "result": "eVisa required",
+      "details": "Citizens of Estonia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "ES",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Spain",
+      "result": "eVisa required",
+      "details": "Citizens of Spain need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "FI",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Finland",
+      "result": "eVisa required",
+      "details": "Citizens of Finland need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "FJ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Fiji",
+      "result": "eVisa required",
+      "details": "Citizens of Fiji need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "FM",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Micronesia",
+      "result": "eVisa required",
+      "details": "Citizens of Micronesia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "GE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Georgia",
+      "result": "eVisa required",
+      "details": "Citizens of Georgia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "GR",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Greece",
+      "result": "eVisa required",
+      "details": "Citizens of Greece need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "GT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Guatemala",
+      "result": "eVisa required",
+      "details": "Citizens of Guatemala need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "HN",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Honduras",
+      "result": "eVisa required",
+      "details": "Citizens of Honduras need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "HT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Haiti",
+      "result": "eVisa required",
+      "details": "Citizens of Haiti need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "HU",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Hungary",
+      "result": "eVisa required",
+      "details": "Citizens of Hungary need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "ID",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa on arrival or an emergency entry visa may be obtained."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa on arrival or an emergency entry visa may be obtained."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal.",
+        "Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Indonesia",
+      "result": "eVisa required",
+      "details": "Citizens of Indonesia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "IE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Ireland",
+      "result": "eVisa required",
+      "details": "Citizens of Ireland need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "IN",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "India",
+      "result": "eVisa required",
+      "details": "Citizens of India need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "IS",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Iceland",
+      "result": "eVisa required",
+      "details": "Citizens of Iceland need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "IT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Italy",
+      "result": "eVisa required",
+      "details": "Citizens of Italy need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "KG",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Kyrgyzstan",
+      "result": "eVisa required",
+      "details": "Citizens of Kyrgyzstan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "KH",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Cambodia",
+      "result": "eVisa required",
+      "details": "Citizens of Cambodia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "KI",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Kiribati",
+      "result": "eVisa required",
+      "details": "Citizens of Kiribati need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "KP",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Korea (North)",
+      "result": "eVisa required",
+      "details": "Citizens of Korea (North) need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "KZ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-arranged emergency visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Pre-arranged emergency visa can be picked up on arrival."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal.",
+        "Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Kazakhstan",
+      "result": "eVisa required",
+      "details": "Citizens of Kazakhstan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "LA",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Laos",
+      "result": "eVisa required",
+      "details": "Citizens of Laos need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "LI",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Liechtenstein",
+      "result": "eVisa required",
+      "details": "Citizens of Liechtenstein need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "LK",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Sri Lanka",
+      "result": "eVisa required",
+      "details": "Citizens of Sri Lanka need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "LT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Lithuania",
+      "result": "eVisa required",
+      "details": "Citizens of Lithuania need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "LU",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Luxembourg",
+      "result": "eVisa required",
+      "details": "Citizens of Luxembourg need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "LV",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Latvia",
+      "result": "eVisa required",
+      "details": "Citizens of Latvia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MC",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Monaco",
+      "result": "eVisa required",
+      "details": "Citizens of Monaco need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "ME",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Montenegro",
+      "result": "eVisa required",
+      "details": "Citizens of Montenegro need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MH",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Marshall Islands",
+      "result": "eVisa required",
+      "details": "Citizens of Marshall Islands need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MK",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "North Macedonia",
+      "result": "eVisa required",
+      "details": "Citizens of North Macedonia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MM",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Myanmar",
+      "result": "eVisa required",
+      "details": "Citizens of Myanmar need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MN",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Mongolia",
+      "result": "eVisa required",
+      "details": "Citizens of Mongolia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MO",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Macao",
+      "result": "eVisa required",
+      "details": "Citizens of Macao need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Malta",
+      "result": "eVisa required",
+      "details": "Citizens of Malta need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "MX",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Mexico",
+      "result": "eVisa required",
+      "details": "Citizens of Mexico need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "NI",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Nicaragua",
+      "result": "eVisa required",
+      "details": "Citizens of Nicaragua need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "NL",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal.",
+        "Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Netherlands",
+      "result": "eVisa required",
+      "details": "Citizens of Netherlands need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "NO",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Norway",
+      "result": "eVisa required",
+      "details": "Citizens of Norway need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "NP",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Nepal",
+      "result": "eVisa required",
+      "details": "Citizens of Nepal need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "NR",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Nauru",
+      "result": "eVisa required",
+      "details": "Citizens of Nauru need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "OM",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Oman",
+      "result": "eVisa required",
+      "details": "Citizens of Oman need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Peru",
+      "result": "eVisa required",
+      "details": "Citizens of Peru need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PG",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Papua New Guinea",
+      "result": "eVisa required",
+      "details": "Citizens of Papua New Guinea need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PH",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Philippines",
+      "result": "eVisa required",
+      "details": "Citizens of Philippines need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PL",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Poland",
+      "result": "eVisa required",
+      "details": "Citizens of Poland need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PT",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-approved visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Portugal",
+      "result": "eVisa required",
+      "details": "Citizens of Portugal need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PW",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Palau",
+      "result": "eVisa required",
+      "details": "Citizens of Palau need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "PY",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Paraguay",
+      "result": "eVisa required",
+      "details": "Citizens of Paraguay need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "QA",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Pre-arranged visa can be picked up on arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Pre-arranged visa can be picked up on arrival."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal.",
+        "Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Qatar",
+      "result": "eVisa required",
+      "details": "Citizens of Qatar need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "RS",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Serbia",
+      "result": "eVisa required",
+      "details": "Citizens of Serbia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SA",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Saudi Arabia",
+      "result": "eVisa required",
+      "details": "Citizens of Saudi Arabia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SB",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Solomon Islands",
+      "result": "eVisa required",
+      "details": "Citizens of Solomon Islands need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Sweden",
+      "result": "eVisa required",
+      "details": "Citizens of Sweden need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SK",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Slovakia",
+      "result": "eVisa required",
+      "details": "Citizens of Slovakia need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SM",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "San Marino",
+      "result": "eVisa required",
+      "details": "Citizens of San Marino need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SR",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Suriname",
+      "result": "eVisa required",
+      "details": "Citizens of Suriname need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SV",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "El Salvador",
+      "result": "eVisa required",
+      "details": "Citizens of El Salvador need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "SY",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Syria",
+      "result": "eVisa required",
+      "details": "Citizens of Syria need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "TH",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Thailand",
+      "result": "eVisa required",
+      "details": "Citizens of Thailand need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "TJ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Tajikistan",
+      "result": "eVisa required",
+      "details": "Citizens of Tajikistan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "TL",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Timor-Leste (Democratic Republic of)",
+      "result": "eVisa required",
+      "details": "Citizens of Timor-Leste (Democratic Republic of) need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "TO",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Tonga",
+      "result": "eVisa required",
+      "details": "Citizens of Tonga need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "TR",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Turkey",
+      "result": "eVisa required",
+      "details": "Citizens of Turkey need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "TV",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Tuvalu",
+      "result": "eVisa required",
+      "details": "Citizens of Tuvalu need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "UY",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required.",
+        "Multiple entry visa valid for 1 year from date of issue upon arrival into Ghana is mandatory."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required.",
+        "Multiple entry visa valid for 1 year from date of issue upon arrival into Ghana is mandatory."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal.",
+        "Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Uruguay",
+      "result": "eVisa required",
+      "details": "Citizens of Uruguay need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "UZ",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Uzbekistan",
+      "result": "eVisa required",
+      "details": "Citizens of Uzbekistan need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "VA",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Holy See (Vatican City)",
+      "result": "eVisa required",
+      "details": "Citizens of Holy See (Vatican City) need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "VE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Venezuela",
+      "result": "eVisa required",
+      "details": "Citizens of Venezuela need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "VN",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Vietnam",
+      "result": "eVisa required",
+      "details": "Citizens of Vietnam need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "VU",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Vanuatu",
+      "result": "eVisa required",
+      "details": "Citizens of Vanuatu need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "WS",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Samoa",
+      "result": "eVisa required",
+      "details": "Citizens of Samoa need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "XK",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Kosovo",
+      "result": "eVisa required",
+      "details": "Citizens of Kosovo need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "YE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "Yemen",
+      "result": "eVisa required",
+      "details": "Citizens of Yemen need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": false
+  },
+  {
+    "passport": "AE",
+    "destination": "GH",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "According to IATA, UAE citizens can no longer obtain a visa on arrival."
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "According to IATA, UAE citizens can no longer obtain a visa on arrival."
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.immigration.gov.gh/visa-information",
+      "stay": "Up to 60 days, as authorized on entry",
+      "entry": "Single entry",
+      "fee": "USD 260 (standard service; verify current fee)",
+      "condition": "Apply for and obtain the tourist eVisa before travel. The single-entry visa is valid for 90 days from issue; the immigration officer determines the stay, up to 60 days.",
+      "flags": [
+        "Obtain approved eVisa before travel",
+        "Health documentation"
+      ],
+      "notes": [
+        "Carry the required yellow fever vaccination certificate and the passport used for the application. Check current eligibility and application requirements on the official portal.",
+        "Earlier Ghana MFA guidance listed a paid arrival visa for UAE citizens. The current Ghana immigration eligibility checker specifically directs UAE citizens to the eVisa route. Do not rely on arrival issuance without separate official authorization."
+      ],
+      "routes": [
+        {
+          "title": "Ghana eVisa applicant guide",
+          "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+        }
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-26",
+    "checker": {
+      "nationality": "United Arab Emirates",
+      "result": "eVisa required",
+      "details": "Citizens of United Arab Emirates need a visa to travel to Ghana. You can apply for an eVisa online.",
+      "url": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    "guide": "https://evisa.immigration.gov.gh/applicant-guide.html",
+    "revisits_prior_hold": true
+  }
+]

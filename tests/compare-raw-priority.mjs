@@ -4,11 +4,11 @@ import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {reviewedRule,rawPriorityEvidence} from '../site/reviewed.js';
 import {compare} from '../site/rules.js';
-const [oldDir,newDir,previousStage,outDir]=process.argv.slice(2);
+const [oldDir,newDir,previousStage,outDir,fixtureName,expectedCount]=process.argv.slice(2);
 const {reviewedRule: previous}=await import(pathToFileURL(path.resolve(previousStage,'reviewed.js')));
 const {compare: previousCompare}=await import(pathToFileURL(path.resolve(previousStage,'rules.js')));
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
-const fixture=read(new URL('./fixtures/s19-raw-priority-29.json',import.meta.url));
+const fixture=read(new URL('./fixtures/'+fixtureName,import.meta.url));
 function load(dir){
  const index=read(path.join(dir,'index.json')),data={};
  for(const pc of index.passports){
@@ -19,8 +19,8 @@ function load(dir){
 }
 const old=load(oldDir),fresh=load(newDir),data=fresh.data;
 const rows=[], target=new Set(fixture.map(r=>r.passport+':'+r.destination));
-assert.equal(target.size,29);
-assert.equal(rawPriorityEvidence.length,29);
+assert.equal(target.size,Number(expectedCount));
+assert.equal(rawPriorityEvidence.length,128);
 const passenger=passport=>({passport,documents:[],facts:{},id:passport,name:passport});
 for(const row of fixture){
  const {passport,destination,new:raw,result,verify,expires}=row;
@@ -67,5 +67,5 @@ for(const passport of fresh.index.passports)for(const destination of fresh.index
 }
 const counts={total:rows.length,compared,changed,protected:rows.filter(r=>!r.overridden).length,
  classified:rows.filter(r=>!r.uiOptions.includes('pending')).length,pending:rows.filter(r=>r.uiOptions.includes('pending')).length};
-fs.mkdirSync(outDir,{recursive:true});fs.writeFileSync(path.join(outDir,'raw-priority-outcomes.json'),JSON.stringify({counts,rows},null,2)+'\n');
+fs.mkdirSync(outDir,{recursive:true});fs.writeFileSync(path.join(outDir,fixtureName.replace('.json','-outcomes.json')),JSON.stringify({counts,rows},null,2)+'\n');
 console.log('RAW_PRIORITY_SUMMARY '+JSON.stringify(counts));
