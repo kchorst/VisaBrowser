@@ -21,7 +21,7 @@ function load(dir){
 const old=load(oldDir),fresh=load(newDir),data=fresh.data;
 const rows=[], target=new Set(fixture.map(r=>r.passport+':'+r.destination));
 assert.equal(target.size,Number(expectedCount));
-assert.equal(rawPriorityEvidence.length,393);
+assert.equal(rawPriorityEvidence.length,434);
 const passenger=passport=>({passport,documents:[],facts:{},id:passport,name:passport});
 for(const row of fixture){
  const {passport,destination,new:raw,result,verify,expires}=row;
@@ -57,6 +57,13 @@ for(const row of fixture){
      const transit={...p,facts:{'china:route':route}};
      assert.deepEqual(reviewedRule(transit,destination,base,data),previous(transit,destination,base,data),'transit controls changed');
    }
+ }
+ if(row.supersedesIranMainland){
+   for(const route of ['kish','qeshm']){
+     const island={...p,facts:{'iran:route':route}};
+     assert.deepEqual(reviewedRule(island,destination,base,data),previous(island,destination,base,data),'Iran regional route changed');
+   }
+   assert.ok(next.controls.some(c=>c.field==='iran:route'),'Iran route selector missing');
  }
  const withDoc={...p,documents:[{id:'test',issuer:'US',type:'visa',valid:true}]};
  assert.deepEqual(reviewedRule(withDoc,destination,base,data),previous(withDoc,destination,base,data));

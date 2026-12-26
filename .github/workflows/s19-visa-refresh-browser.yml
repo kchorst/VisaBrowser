@@ -1,4 +1,4 @@
-name: S19 priority passport detail review
+name: S19 complete passport refresh and cross-app review
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -8,7 +8,7 @@ permissions:
 jobs:
   browser-audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
         with:
@@ -50,14 +50,14 @@ jobs:
           path: previous-stage
           persist-credentials: false
       - name: Exact raw priority scope and regression audit
-        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence s19-raw-priority-393.json 393
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence s19-raw-priority-434.json 434
       - uses: actions/checkout@v6
         with:
-          ref: e66255af1f7f9c0c1206732c5b64ad71e6c1e2a0
+          ref: 8208fa17182e03b0ee64c8f3fa778963ef391f10
           path: previous-raw-stage
           persist-credentials: false
-      - name: Priority 44 exact scope comparison
-        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-priority-batch-44.json 44
+      - name: Final 41 exact scope comparison
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-final-41.json 41
       - name: Node regression tests
         run: npm test
       - name: Python source and verification tests
@@ -69,16 +69,59 @@ jobs:
           pip install playwright==1.62.0
           python -m playwright install chromium
           python -u tests/browser_candidate_audit.py
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 88a0eec446ceeec62ab981214fcb65667817524b
+          path: travel-prep
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 0b8f390c5e8aa63c053652a504645968e18dac8f
+          path: travel-prep/baseline
+          persist-credentials: false
+      - name: Build and verify pinned Travel-Prep versions
+        working-directory: travel-prep
+        run: |
+          for dir in baseline .; do
+            (
+              cd "$dir"
+              npm ci
+              npm run build:css
+              node scripts/build-data-shards.mjs
+              node scripts/validate-data-shards.mjs
+              node scripts/prepare-pages-artifact.mjs
+            )
+          done
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: Cross-app upgrade rollback Croatia mixed passport and offline journeys
+        working-directory: travel-prep
+        run: |
+          PRODUCTION_ROOT=baseline/dist VISA_ROOT="$GITHUB_WORKSPACE/site" python -u scripts/test-zimbabwe-rehearsal.py
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          python -m http.server 8611 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/ python -u scripts/test-pages.py
+      - name: Full VisaBrowser acceptance against exact captured candidate
+        run: python -u tests/browser_acceptance.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-priority-batch-44-results
+          name: s19-final-passport-results
           path: |
             browser-audit-results.json
+            travel-prep/release-evidence/*.png
             evidence/reviewed-output-diff.json
             evidence/group-stage-outcomes.json
-            evidence/s19-raw-priority-393-outcomes.json
-            evidence/s19-raw-priority-batch-44-outcomes.json
+            evidence/s19-raw-priority-434-outcomes.json
+            evidence/s19-raw-final-41-outcomes.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate

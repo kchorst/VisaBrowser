@@ -1,0 +1,1991 @@
+[
+  {
+    "passport": "PS",
+    "destination": "MG",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "denied"
+      ],
+      "notes": [
+        "Although Palestinians can apply online for the eVisa at the platform but holders of a Palestinian Authority passport are not allowed to enter and transit."
+      ],
+      "sourceText": "Admission refused"
+    },
+    "new": {
+      "options": [
+        "denied"
+      ],
+      "notes": [
+        "Palestinians can apply online for the eVisa at the platform, but holders of a Palestinian Authority passport are not allowed to enter and transit."
+      ],
+      "sourceText": "Admission refused"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour",
+      "condition": "The reported passport recognition restriction is not established by a current Madagascar authority; online application availability does not establish admissibility. Confirm the exact Palestinian travel document with a competent consular authority before travel.",
+      "notes": [
+        "The reported passport recognition restriction is not established by a current Madagascar authority; online application availability does not establish admissibility. Confirm the exact Palestinian travel document with a competent consular authority before travel."
+      ],
+      "viaDocument": false,
+      "reason": "Palestinian passport recognition and tourist entry route require direct confirmation."
+    }
+  },
+  {
+    "passport": "LT",
+    "destination": "MR",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Available at Nouakchott–Oumtounsy International Airport."
+      ],
+      "condition": "Available at Nouakchott–Oumtounsy International Airport.",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://anrpts.gov.mr/visa/requestvisa",
+      "condition": "Obtain approved electronic visa before departure. Official portal lists 30, 90 and 360-day visa packages and international ports of entry; confirm applicable category, biometrics, fee and authorized stay.",
+      "notes": [
+        "Obtain approved electronic visa before departure. Official portal lists 30, 90 and 360-day visa packages and international ports of entry; confirm applicable category, biometrics, fee and authorized stay."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Mauritania official electronic approval portal",
+          "url": "https://anrpts.gov.mr/visa/requestvisa"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "NG",
+    "destination": "NE",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Nigerian citizens entering Niger cannot use their ECOWAS passports to enter, instead having to use the Nigerian international passports due to Niger leaving ECOWAS."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Nigerian citizens entering Niger cannot use their ECOWAS travel certificates to enter, instead having to use the Nigerian international passports due to Niger leaving ECOWAS."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has Niger immigration confirmed that your valid Nigerian international passport qualifies for visa-free entry at your intended crossing?",
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://diplomatie.gouv.ne/index.php/services-aux-usagers/entree-au-niger?tmpl=component",
+      "condition": "Niger permits visa exemptions under applicable bilateral or community agreements. Following Niger’s ECOWAS withdrawal, the Nigerian Institute of International Affairs reported rejection of ECOWAS travel certificates/passports used in lieu of a valid international passport. Confirm that visa-free admission of this nationality remains available and carry the valid Nigerian international passport; do not assume ECOWAS document acceptance.",
+      "notes": [
+        "Niger permits visa exemptions under applicable bilateral or community agreements. Following Niger’s ECOWAS withdrawal, the Nigerian Institute of International Affairs reported rejection of ECOWAS travel certificates/passports used in lieu of a valid international passport. Confirm that visa-free admission of this nationality remains available and carry the valid Nigerian international passport; do not assume ECOWAS document acceptance."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Nigerian Institute of International Affairs report",
+          "url": "https://niia.gov.ng/wp-content/uploads/2025/02/GLIC-Weekly-Report-February-21.pdf"
+        },
+        {
+          "title": "ECOWAS withdrawal statement",
+          "url": "https://www.ecowas.int/wp-content/uploads/2025/01/FINAL_Press-Statement-_-ECOWAS-_-Withdrawal-BURKINA_MALI_NIGER.pdf"
+        }
+      ]
+    },
+    "verifyReason": "Current Nigerian passport-specific admission after ECOWAS withdrawal requires confirmation."
+  },
+  {
+    "passport": "HK",
+    "destination": "TD",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "14 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://evisa.td/applicants/login",
+      "condition": "The Chad official exemption list does not list Hong Kong SAR despite the Hong Kong Immigration Department listing Chad as a visa-free or arrival destination. Clarify the applicable treatment of the exact HKSAR passport with Chad Immigration before travel; do not rely on an unconfirmed 14-day exemption.",
+      "notes": [
+        "The Chad official exemption list does not list Hong Kong SAR despite the Hong Kong Immigration Department listing Chad as a visa-free or arrival destination. Clarify the applicable treatment of the exact HKSAR passport with Chad Immigration before travel; do not rely on an unconfirmed 14-day exemption."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "HKSAR visa-free and arrival guidance",
+          "url": "https://www.immd.gov.hk/eng/service/travel_document/visa_free_access.html"
+        },
+        {
+          "title": "Chad electronic visa procedure",
+          "url": "https://www.evisa.td/articles/8/nouvelles-tarifications-des-visas-en-republique-du-tchad"
+        }
+      ],
+      "reason": "Conflicting official visa exemption information for HKSAR ordinary passports."
+    }
+  },
+  {
+    "passport": "SG",
+    "destination": "TD",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "According to the e-Visa site, citizens of Singapore are exempt from visa requirements. The change is not reflected in IATA Timatic, so travelers may be denied boarding."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "SG"
+          ],
+          "note": "According to the e-Visa site, citizens of Singapore are exempt from visa requirements. The change is not reflected in IATA Timatic, so travelers may be denied boarding."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.td/applicants/login",
+      "condition": "Singapore is not on the official Chad exemption list. Obtain the approved electronic tourist visa via the official platform before travel; apply at least seven days ahead and confirm permitted stay as granted and vaccination documentation.",
+      "notes": [
+        "Singapore is not on the official Chad exemption list. Obtain the approved electronic tourist visa via the official platform before travel; apply at least seven days ahead and confirm permitted stay as granted and vaccination documentation."
+      ],
+      "viaDocument": false,
+      "flags": [
+        "Health documentation",
+        "Obtain eVisa before travel"
+      ],
+      "routes": [
+        {
+          "title": "Official online visa requirements",
+          "url": "https://www.evisa.td/articles/8/nouvelles-tarifications-des-visas-en-republique-du-tchad"
+        },
+        {
+          "title": "Chad eVisa official portal",
+          "url": "https://evisa.td/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "DZ",
+    "destination": "ZA",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “style=\"background:#9EFF9E;color:black;vertical-align:middle;text-align:center;\" class=\"table-yes skin-invert\"|Electronic Travel Authorization”. The tourist entry status needs review.",
+      "notes": [
+        "x"
+      ],
+      "sourceText": "style=\"background:#9EFF9E;color:black;vertical-align:middle;text-align:center;\" class=\"table-yes skin-invert\"|Electronic Travel Authorization"
+    },
+    "new": {
+      "reason": "Wikipedia lists “Electronic Travel Authorization”. The tourist entry status needs review.",
+      "notes": [],
+      "sourceText": "Electronic Travel Authorization"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://eta.dha.gov.za/eta-landing",
+      "condition": "The electronic travel authorization for eligible visa-required travelers is distinct from visa-free entry. The portal identifies four approved airports; confirm Algeria passport eligibility and port on the official application route before travel.",
+      "notes": [
+        "The electronic travel authorization for eligible visa-required travelers is distinct from visa-free entry. The portal identifies four approved airports; confirm Algeria passport eligibility and port on the official application route before travel."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official ETA eligibility and application",
+          "url": "https://eta.dha.gov.za/eta-landing"
+        }
+      ],
+      "reason": "Algerian passport ETA eligibility must be confirmed with Home Affairs."
+    }
+  },
+  {
+    "passport": "IN",
+    "destination": "DM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "6 months",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Up to 6 months for holders of a valid visa issued by Canada, the United States, the United Kingdom or a Schengen state."
+      ],
+      "stay": "21 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://dominica.gov.dm/services/passports-and-travel-documents-non-nationals/do-i-need-a-visa-to-enter-into-dominica",
+      "condition": "Indian passport holders are Commonwealth citizens eligible for visa-free visits, subject to the period permitted and entry conditions. Carry return/onward ticket and sufficient funds.",
+      "notes": [
+        "Indian passport holders are Commonwealth citizens eligible for visa-free visits, subject to the period permitted and entry conditions. Carry return/onward ticket and sufficient funds."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 6 months"
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "DO",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Holders of a valid visa or a residence permit of any member state of the Schengen Area, Canada, Cyprus, Ireland, the United Kingdom or the United States may enter the Dominican Republic without a visa.",
+        "travelers who wants to enter must submit an E-Ticket when enter/exit and present the QR code at immigration."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "cumulative": true,
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "CY",
+            "GB",
+            "IE",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Holders of a valid visa or a residence permit of any member state of the Schengen Area, Canada, Cyprus, Ireland, the United Kingdom or the United States may enter the Dominican Republic without a visa."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Holders of a valid visa or a residence permit of any member state of the Schengen Area, Canada, Cyprus, Ireland, the United Kingdom or the United States may enter the Dominican Republic without a visa.",
+        "Travelers who want to enter must submit an E-Ticket when enter/exit and present the QR code at immigration."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "cumulative": true,
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "CY",
+            "GB",
+            "IE",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Holders of a valid visa or a residence permit of any member state of the Schengen Area, Canada, Cyprus, Ireland, the United Kingdom or the United States may enter the Dominican Republic without a visa."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=174&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+      "condition": "Ordinary Palestinian passport requires a tourist visa before travel. A qualifying existing visa or permanent residence document from an eligible country may be a separate exemption. Complete the official electronic arrival and departure ticket.",
+      "notes": [
+        "Ordinary Palestinian passport requires a tourist visa before travel. A qualifying existing visa or permanent residence document from an eligible country may be a separate exemption. Complete the official electronic arrival and departure ticket."
+      ],
+      "viaDocument": false,
+      "flags": [
+        "Complete entry and exit E-Ticket"
+      ],
+      "routes": [
+        {
+          "title": "Dominican Republic E-Ticket",
+          "url": "https://eticket.migracion.gob.do/"
+        },
+        {
+          "title": "Consular travel FAQs",
+          "url": "https://usa.mirex.gob.do/preguntas-frecuentes/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PG",
+    "destination": "MS",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "6 months"
+      ],
+      "stay": "6 months",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.gov.ms/wp-content/uploads/2026/02/13.01-Immigration-Act.pdf#page=83",
+      "condition": "Papua New Guinea is specifically visa-exempt in the Immigration Order; admission and duration depend on the immigration officer.",
+      "notes": [
+        "Papua New Guinea is specifically visa-exempt in the Immigration Order; admission and duration depend on the immigration officer."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 6 months at officer discretion"
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "MU",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "120 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf#page=1",
+      "condition": "Australian ordinary passports exempt for tourism. Immigration sets the actual stay, subject to the tourist maximum; the 120-day rule applies to business, not tourism.",
+      "notes": [
+        "Australian ordinary passports exempt for tourism. Immigration sets the actual stay, subject to the tourist maximum; the 120-day rule applies to business, not tourism."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 6 months in a calendar year as authorized",
+      "routes": [
+        {
+          "title": "Mauritius passport and immigration guidance",
+          "url": "https://passport.govmu.org/passport/?page_id=605"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RU",
+    "destination": "MX",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “Electronic Authorization”. The tourist entry status needs review.",
+      "notes": [
+        "Electronic permit gives the right to enter the country only by air.",
+        "180 days for valid Canada, Japan, USA, United Kingdom or a Schengen Member State visa holders."
+      ],
+      "sourceText": "Electronic Authorization"
+    },
+    "new": {
+      "reason": "Wikipedia lists “Electronic Authorization (SAE)”. The tourist entry status needs review.",
+      "notes": [
+        "Electronic permit gives the right to enter the country only by air.",
+        "180 days visa-free for valid Canada, Japan, United States, United Kingdom or a Schengen Member State visa holders."
+      ],
+      "sourceText": "Electronic Authorization (SAE)"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Will you fly into Mexico on a participating airline and obtain a valid SAE authorization before departure?",
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://embamex.sre.gob.mx/austria/es/english?catid=2&id=338%3Asistema-de-autorizacion-electronica-sae&view=article",
+      "condition": "Electronic Authorization System (SAE) is a pre-travel authorization, not a conventional visa. Single entry; valid for use within 30 days. Air only with participating carrier; land or sea requires a consular visa unless a separate document exemption applies. Print authorization.",
+      "notes": [
+        "Electronic Authorization System (SAE) is a pre-travel authorization, not a conventional visa. Single entry; valid for use within 30 days. Air only with participating carrier; land or sea requires a consular visa unless a separate document exemption applies. Print authorization."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 180 days as authorized on entry",
+      "flags": [
+        "Obtain SAE before air travel"
+      ],
+      "routes": [
+        {
+          "title": "Mexican government visa guidance",
+          "url": "https://embamex.sre.gob.mx/alemania/es/sc/753-visas-for-foreigners"
+        }
+      ]
+    },
+    "verifyReason": "Confirm the air-only SAE route; other arrival routes may require a visa."
+  },
+  {
+    "passport": "TM",
+    "destination": "NI",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Transit without a visa is generally allowed for travelers who normally require a visa but are transiting within 24 hours and hold onward tickets."
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Citizens of Turkmenistan are eligible to obtain an electronic visa in advance.",
+        "Transit without a visa is generally allowed for travelers who normally require a visa but are transiting within 24 hours and hold onward tickets."
+      ],
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.mint.gob.ni/migracion/disposicion-n-002-2026-cambio-de-categorias-migratorias-de-visa-para-ingresar-a-nicaragua/",
+      "condition": "Under Disposition 002-2026 effective February 16, 2026, Turkmenistan is Category C, requiring a consulted visa and prior immigration authorization. Do not rely on standalone eVisa or visa on arrival.",
+      "notes": [
+        "Under Disposition 002-2026 effective February 16, 2026, Turkmenistan is Category C, requiring a consulted visa and prior immigration authorization. Do not rely on standalone eVisa or visa on arrival."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Government visa category notice",
+          "url": "https://www.el19digital.com/articulos/ver/173675-cambio-de-categorias-migratorias-de-visas-para-ingresar-a-nicaragua"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "LT",
+    "destination": "NR",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa applications can be submitted by email prior to arrival."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://naoero.gov.nr/about-naoero/visiting-naoero/visa-requirements.aspx",
+      "condition": "Visa required before arrival; apply by email. Lithuania appears in Schedule 4 simplified visa procedure, not a visa waiver.",
+      "notes": [
+        "Visa required before arrival; apply by email. Lithuania appears in Schedule 4 simplified visa procedure, not a visa waiver."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Nauru immigration legislation",
+          "url": "https://ronlaw.gov.nr/assets/docs/acts/2014/Immigration%20Act%202014_serv6.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MW",
+    "destination": "PN",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "14 days visa free and landing fee 35 USD or tax of 5 USD if not going ashore."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "14 days visa free and landing fee US$35 or tax of US$5 if not going ashore."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Will you arrive and depart on the same vessel within 14 days and meet the short visitor entry requirements?",
+    "result": {
+      "options": [
+        "arrival"
+      ],
+      "official": "https://www.government.pn/immigration",
+      "condition": "Short-term visitor visa at arrival for eligible visitors departing on the same vessel within 14 days. Confirm character, health, insurance, funds and biosecurity requirements; different vessel or longer stay requires a separate advance route.",
+      "notes": [
+        "Short-term visitor visa at arrival for eligible visitors departing on the same vessel within 14 days. Confirm character, health, insurance, funds and biosecurity requirements; different vessel or longer stay requires a separate advance route."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 14 days"
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "SV",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "3 months",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "6 months",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://rree.gob.sv/visas-para-extranjeros/",
+      "condition": "Tourist visa exemption, tourist card required; immigration sets actual period. CA-4 shared stay clock begins at first regional entry, not each country.",
+      "notes": [
+        "Tourist visa exemption, tourist card required; immigration sets actual period. CA-4 shared stay clock begins at first regional entry, not each country."
+      ],
+      "viaDocument": false,
+      "stay": "Generally up to 90 days within CA-4",
+      "routes": [
+        {
+          "title": "Australian government travel entry advice",
+          "url": "https://www.smartraveller.gov.au/destinations/americas/el-salvador"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "BY",
+    "destination": "GI",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visitos with a \"C\" or \"D\" visa issued by another Schengen Member State do not need a visa for a maximum of 90 days."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "From July 15, 2026 the treaty provisionally applies: a Schengen short-stay visa is required for this nationality; Spain is competent if Gibraltar is the main destination. Qualifying existing visa separately recognized; combined Gibraltar and Schengen 90/180 clock.",
+      "notes": [
+        "From July 15, 2026 the treaty provisionally applies: a Schengen short-stay visa is required for this nationality; Spain is competent if Gibraltar is the main destination. Qualifying existing visa separately recognized; combined Gibraltar and Schengen 90/180 clock."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days in any 180 days, combined"
+    }
+  },
+  {
+    "passport": "CA",
+    "destination": "KZ",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "QazETA November 1, 2026: start of deployment at Aktaou International Airport and at four road border posts: Ourlioutobé (Pavlodar region), Aoukhatti (Jambyl region), Atameken (Turkestan region), and Nourly Zhol (Jetyssu region)."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.gov.kz/org/mfa-ottawa/press/news/details/1324789?lang=en",
+      "condition": "Canadian ordinary passport visa-free stay. QazETA phased rollout starts November 2026; voluntary through June 30, 2027 and scheduled mandatory July 1, 2027. Check current ports and application requirements; apply 72 hours before travel when required. Authorization validity is not length of stay.",
+      "notes": [
+        "Canadian ordinary passport visa-free stay. QazETA phased rollout starts November 2026; voluntary through June 30, 2027 and scheduled mandatory July 1, 2027. Check current ports and application requirements; apply 72 hours before travel when required. Authorization validity is not length of stay."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days per visit; 90 in 180",
+      "routes": [
+        {
+          "title": "Kazakhstan consular QazETA guidance",
+          "url": "https://www.gov.kz/org/mfa-toronto/activities/52809?lang=en"
+        },
+        {
+          "title": "Canadian government travel guidance",
+          "url": "https://travel.gc.ca/destinations/kazakhstan"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "DE",
+    "destination": "IR",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Passengers who have already made an application, at least 2 days before arrival, at the Iranian Ministry of Foreign Affair's e-Visa website and present the submission notification at the airport's visa desk may obtain a visa on arrival."
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa applications with status waiting for verification are not accepted. Travelers must have a printed e-visa confirmation."
+      ],
+      "stay": "30 days",
+      "condition": "Visa applications with status waiting for verification are not accepted. Travelers must have a printed e-visa confirmation.",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://evisa.mfa.ir/en/",
+      "condition": "For mainland Iran obtain the actual visitor visa before travel; the online application is the first step and may require consular issuance or interview. Do not rely on a pending application or reference alone. Carry the granted visa and check current route, validity, health and safety advice.",
+      "notes": [
+        "For mainland Iran obtain the actual visitor visa before travel; the online application is the first step and may require consular issuance or interview. Do not rely on a pending application or reference alone. Carry the granted visa and check current route, validity, health and safety advice."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Iran MFA online visa application",
+          "url": "https://evisatraveller.mfa.ir/en/request/applyrequest/"
+        }
+      ]
+    },
+    "supersedesIranMainland": true
+  },
+  {
+    "passport": "MW",
+    "destination": "LK",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “Electronic Travel Authorization/ Visa on arrival”. The tourist entry status needs review.",
+      "notes": [
+        "Electronic Travel Authorization can also be obtained on arrival.",
+        "30 days extendable to 6 months.",
+        "The standard visitor visa allows a stay of 60 days within any 6-month period.",
+        "Visa fees (for Standard visitor visa): SAARC - USD 35 Non SAARC - USD 75",
+        "e-Visa categories will be charged an additional USD 18.50 service fee.",
+        "If transiting from any of the Sri Lankan airports, An e-Visa is exempted (2 day transit period)."
+      ],
+      "sourceText": "Electronic Travel Authorization/ Visa on arrival"
+    },
+    "new": {
+      "reason": "Wikipedia lists “Electronic Travel Authorization/ Visa on arrival”. The tourist entry status needs review.",
+      "notes": [
+        "Electronic Travel Authorization can also be obtained on arrival.",
+        "30 days extendable to 6 months.",
+        "The standard visitor visa allows a stay of 60 days within any 6-month period.",
+        "Visa fees (for Standard visitor visa): SAARC - USD 35 Non SAARC - USD 75",
+        "e-Visa categories will be charged an additional US$18.50 service fee.",
+        "If transiting from any of the Sri Lankan airports, An e-Visa is exempted (2 day transit period)."
+      ],
+      "sourceText": "Electronic Travel Authorization/ Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.eta.gov.lk/slvisa/visainfo/center.jsp?locale=en_US",
+      "condition": "Obtain tourist ETA before arrival; prior online authorization is mandatory under the published May 2026 rules. Standard tourist visa double entry; Malawi is not on the free country list.",
+      "notes": [
+        "Obtain tourist ETA before arrival; prior online authorization is mandatory under the published May 2026 rules. Standard tourist visa double entry; Malawi is not on the free country list."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days, double entry",
+      "fee": "USD 50 standard online fee",
+      "flags": [
+        "Obtain approved ETA before travel"
+      ],
+      "routes": [
+        {
+          "title": "Sri Lanka immigration free ETA list",
+          "url": "https://immigration.gov.lk/pages_e.php?id=60"
+        },
+        {
+          "title": "Sri Lanka visa fees",
+          "url": "https://immigration.gov.lk/pages_e.php?id=45"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "KW",
+    "destination": "LS",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "evisa is suspended"
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "eVisa is suspended"
+      ],
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has Lesotho Immigration or the competent embassy confirmed and arranged your advance visa?",
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.homeaffairs.gov.ls/e-visa/",
+      "condition": "The official Lesotho eVisa portal is suspended. Contact Immigration or the competent embassy and arrange the approved visa before travel; current applications may be submitted by email. Do not rely on the suspended self-service eVisa.",
+      "notes": [
+        "The official Lesotho eVisa portal is suspended. Contact Immigration or the competent embassy and arrange the approved visa before travel; current applications may be submitted by email. Do not rely on the suspended self-service eVisa."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Lesotho missions",
+          "url": "https://foreignaffairs.gov.ls/Home/Missions"
+        }
+      ]
+    },
+    "verifyReason": "Confirm current consular or email visa procedure while the electronic portal is suspended."
+  },
+  {
+    "passport": "TR",
+    "destination": "LY",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “Visa not required (conditional) / eVisa”. The tourist entry status needs review.",
+      "notes": [
+        "Visitors under 16 years of age and over 55 years of age can enter without a visa.",
+        "Persons with passports indication previous travel to Israel will be denied entry to Libya."
+      ],
+      "sourceText": "Visa not required (conditional) / eVisa"
+    },
+    "new": {
+      "reason": "Wikipedia lists “Visa not required (conditional) / eVisa”. The tourist entry status needs review.",
+      "notes": [
+        "Visitors under 16 years of age and over 55 years of age can enter without a visa.",
+        "Persons with passports indication previous travel to Israel will be denied entry to Libya.",
+        "Libyan East (Hafter) Government approves visa exemption for Turkish nationals."
+      ],
+      "sourceText": "Visa not required (conditional) / eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+      "condition": "Official Turkish consular sources describe visa requirements and conflicting age-related exceptions; current regional authority, age and itinerary matter. Verify eVisa eligibility and any approved invitation or age exception directly; do not assume the general exemption.",
+      "notes": [
+        "Official Turkish consular sources describe visa requirements and conflicting age-related exceptions; current regional authority, age and itinerary matter. Verify eVisa eligibility and any approved invitation or age exception directly; do not assume the general exemption."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Turkish MFA Libya travel guidance",
+          "url": "https://www.mfa.gov.tr/libya-seyahat.tr.mfa"
+        },
+        {
+          "title": "Libyan eVisa portal",
+          "url": "https://evisa.gov.ly/"
+        }
+      ],
+      "reason": "Conflicting regional and age-based visa information for Turkish ordinary passports."
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "PS",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Arrival by sea to Gaza Strip not allowed."
+      ],
+      "condition": "Arrival by sea to Gaza Strip not allowed.",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Arrival by sea to Gaza Strip not allowed.",
+        "Due to security concerns, ongoing war, armed conflict, civil unrest and terrorism, the Australian government advises its citizens not to visit Gaza and the West Bank (excluding Jerusalem)."
+      ],
+      "condition": "Arrival by sea to Gaza Strip not allowed.",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.smartraveller.gov.au/destinations/middle-east/palestine",
+      "condition": "West Bank and Gaza access and permissions depend on the crossing and applicable authorities; Australian travel guidance records severe restrictions. Confirm lawful entry and any Israeli or Palestinian controls. Do not equate passport exemption with access to Gaza.",
+      "notes": [
+        "West Bank and Gaza access and permissions depend on the crossing and applicable authorities; Australian travel guidance records severe restrictions. Confirm lawful entry and any Israeli or Palestinian controls. Do not equate passport exemption with access to Gaza."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the intended crossing and applicable permissions."
+    }
+  },
+  {
+    "passport": "JO",
+    "destination": "RU",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "For a maximum total stay of 90 days within one calendar year period"
+      ],
+      "cumulative": true,
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+      "condition": "Mutual ordinary passport visa-free agreement effective December 13, 2025; passport must meet eligibility including national number. Not for employment, study or residence. Check route requirements.",
+      "notes": [
+        "Mutual ordinary passport visa-free agreement effective December 13, 2025; passport must meet eligibility including national number. Not for employment, study or residence. Check route requirements."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days per visit; 90 days per calendar year",
+      "routes": [
+        {
+          "title": "Russian MFA Jordan bilateral agreement",
+          "url": "https://www.kdmid.ru/docs/jordan/regulatory-framework-for-bilateral-consular-relations/"
+        }
+      ],
+      "cumulative": true
+    }
+  },
+  {
+    "passport": "VN",
+    "destination": "RU",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa not required from 15 October 2026 to 15 October 2027"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "For a maximum total stay of 90 days within one calendar year period",
+        "Visa not required from 15 October 2026 to 15 October 2027"
+      ],
+      "cumulative": true,
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": "2027-10-16T00:00:00+03:00",
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+      "condition": "Temporary ordinary-passport tourist waiver through October 15, 2027. Confirm trip conditions and cumulative limits before repeat visits. Separate unified eVisa route may be available after the waiver; do not automatically reinstate it.",
+      "notes": [
+        "Temporary ordinary-passport tourist waiver through October 15, 2027. Confirm trip conditions and cumulative limits before repeat visits. Separate unified eVisa route may be available after the waiver; do not automatically reinstate it."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days per visit",
+      "routes": [
+        {
+          "title": "Vietnam government confirmation",
+          "url": "https://en.baochinhphu.vn/viet-nam-welcomes-russias-visa-free-entry-offer-to-vietnamese-citizens-111261016101232532.htm"
+        },
+        {
+          "title": "Unified Russian eVisa official portal",
+          "url": "https://electronic-visa.kdmid.ru/pages/en/country_en.html"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "UA",
+    "destination": "SY",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "arrival"
+      ],
+      "notes": [
+        "Visa approval (security clearance) is mandatory for those flying directly to Syria.",
+        "e-Visa website is not working.",
+        "Holders of passports containing an Israeli stamp or visa will be refused entry in Syria."
+      ],
+      "stay": "15 days",
+      "sourceText": "Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "arrival"
+      ],
+      "notes": [
+        "e-Visa website is not working.",
+        "Holders of passports containing an Israeli stamp or visa will be refused entry in Syria."
+      ],
+      "stay": "15 days",
+      "sourceText": "Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/document/full-aip-repaired-20261028.pdf#page=18",
+      "condition": "Current Syrian aviation publication requires visas in advance except exempt travelers. The Ukrainian passport-specific arrival route and reported 15-day stay were not confirmed. Check the current consular route and port before travel.",
+      "notes": [
+        "Current Syrian aviation publication requires visas in advance except exempt travelers. The Ukrainian passport-specific arrival route and reported 15-day stay were not confirmed. Check the current consular route and port before travel."
+      ],
+      "viaDocument": false,
+      "reason": "Ukrainian passport-specific visa-on-arrival status not established."
+    }
+  },
+  {
+    "passport": "KR",
+    "destination": "X-SOM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “Visa on arrivalTravel banned”. The tourist entry status needs review.",
+      "notes": [
+        "As of 2007, due to safety concerns, the South Korean government bans its citizens from visiting Somalia. The travel ban includes visiting Somaliland."
+      ],
+      "sourceText": "Visa on arrivalTravel banned"
+    },
+    "new": {
+      "reason": "Wikipedia lists “Visa on arrival}}</ref>Travel banned”. The tourist entry status needs review.",
+      "notes": [
+        "As of 2007, due to safety concerns, the South Korean government bans its citizens from visiting Somalia. The travel ban includes visiting Somaliland."
+      ],
+      "sourceText": "Visa on arrival}}</ref>Travel banned"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.0404.go.kr/bbs/safetyNtc/1343100/detail2?ntnCd=75",
+      "condition": "South Korean authorities publish a Somalia travel ban through July 31, 2027 with statutory exception permission. Confirm applicability to Somaliland and any required permission separately from local immigration. Somaliland sources conflict about visa on arrival for this passport.",
+      "notes": [
+        "South Korean authorities publish a Somalia travel ban through July 31, 2027 with statutory exception permission. Confirm applicability to Somaliland and any required permission separately from local immigration. Somaliland sources conflict about visa on arrival for this passport."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Korean statutory travel advisory",
+          "url": "https://www.0404.go.kr/ntnSafetyInfo/120/detail"
+        },
+        {
+          "title": "Somaliland official immigration circular",
+          "url": "https://www.govsomaliland.org/uploads/files/2025/07/2025-07-29-08-35-26-7388-1753821326.pdf#page=2"
+        }
+      ],
+      "reason": "Confirm Korean statutory travel permission and Somaliland admission requirements."
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "X-ABK",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Tourists from all countries (except Georgia) can visit Abkhazia for a period not exceeding 24 hours as part of an organized tourist group."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Tourists from all countries (except Georgia) can visit Abkhazia for a period not exceeding 24 hours as part of an organized tourist group.",
+        "Due to the risk of landmines, violence and fighting, the Australian government advises its citizens not to visit Abkhazia."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.smartraveller.gov.au/destinations/europe/georgia",
+      "condition": "The Georgian government restricts entry via these regions; Australian government guidance warns against travel and identifies entering Georgia via the regions as illegal. Confirm lawful route and permission with Georgian authorities; a de facto entry permit does not establish lawful travel.",
+      "notes": [
+        "The Georgian government restricts entry via these regions; Australian government guidance warns against travel and identifies entering Georgia via the regions as illegal. Confirm lawful route and permission with Georgian authorities; a de facto entry permit does not establish lawful travel."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Georgian law on occupied territories",
+          "url": "https://matsne.gov.ge/en/document/view/19132"
+        }
+      ],
+      "reason": "Lawful access and competent authority permission require confirmation."
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "X-SOS",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "condition": "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days.",
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days.",
+        "Due to the risk of landmines, violence and fighting, the Australian government advises its citizens not to visit South Ossetia."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "condition": "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days.",
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.smartraveller.gov.au/destinations/europe/georgia",
+      "condition": "The Georgian government restricts entry via these regions; Australian government guidance warns against travel and identifies entering Georgia via the regions as illegal. Confirm lawful route and permission with Georgian authorities; a de facto entry permit does not establish lawful travel.",
+      "notes": [
+        "The Georgian government restricts entry via these regions; Australian government guidance warns against travel and identifies entering Georgia via the regions as illegal. Confirm lawful route and permission with Georgian authorities; a de facto entry permit does not establish lawful travel."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Georgian law on occupied territories",
+          "url": "https://matsne.gov.ge/en/document/view/19132"
+        }
+      ],
+      "reason": "Lawful access and competent authority permission require confirmation."
+    }
+  },
+  {
+    "passport": "AL",
+    "destination": "YE",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
+        "Wikipedia row: Special permission required",
+        "Special permission needed for travel outside Sanaa or Aden."
+      ],
+      "sourceText": "Visa required / Special permission required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: eVisa",
+        "Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
+        "Wikipedia row: Special permission required",
+        "Special permission needed for travel outside Sanaa or Aden."
+      ],
+      "sourceText": "eVisa / Special permission required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "hold",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.mofa-ye.org/Pages/32929/",
+      "condition": "Yemen MFA identifies an electronic visa portal for eligible categories; tourist group applications require recognized tourism agency documentation and group of at least ten. Individual Albanian eligibility, visa issuance, route and relevant authority permission are not established.",
+      "notes": [
+        "Yemen MFA identifies an electronic visa portal for eligible categories; tourist group applications require recognized tourism agency documentation and group of at least ten. Individual Albanian eligibility, visa issuance, route and relevant authority permission are not established."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official Yemen visa categories",
+          "url": "https://yemenevisa.org/Types-of-Visas"
+        },
+        {
+          "title": "Official visa FAQ",
+          "url": "https://yemenevisa.org/FAQ"
+        }
+      ],
+      "reason": "Confirm passport, authorized tour and controlling-authority entry conditions."
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "BI",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "From December 2021, passengers of all countries that required visa, can now obtain visa on arrival at Bujumbura International Airport, and all land borders."
+      ],
+      "stay": "1 month",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "stay": "1 month",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "official": "https://migration.gov.bi/Apply/step1/8",
+      "condition": "Visa required; apply online or obtain visa at Bujumbura Melchior Ndadaye International Airport. Consular alternative; official fee sources conflict, confirm actual fee and permitted entry point.",
+      "notes": [
+        "Visa required; apply online or obtain visa at Bujumbura Melchior Ndadaye International Airport. Consular alternative; official fee sources conflict, confirm actual fee and permitted entry point."
+      ],
+      "viaDocument": false,
+      "stay": "Up to one month",
+      "routes": [
+        {
+          "title": "Burundi tourism visa guidance",
+          "url": "https://tourisme.gov.bi/en/visa_/"
+        }
+      ],
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "DE",
+    "destination": "CD",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "7 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "A Letter of Invitation and a local contact are required in order to apply.",
+        "The eVisa is usually processed within 72 hours and costs $300. An additional $90 must be paid at the point of entry. According to the eVisa website it can be used at any point of entry (land, sea, air)."
+      ],
+      "stay": "7 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.auswaertiges-amt.de/de/service/laender/kongodemokratischerepublik-node/kongodemokratischerepubliksicherheit-203202?isLocal=false&isPreview=false",
+      "condition": "German ordinary passports may apply online for the seven-day flying visa. Obtain approval before travel; do not assume border issuance without approval. Host/contact requirements apply; standard consular visa for longer visits. Carry yellow fever vaccination certificate.",
+      "notes": [
+        "German ordinary passports may apply online for the seven-day flying visa. Obtain approval before travel; do not assume border issuance without approval. Host/contact requirements apply; standard consular visa for longer visits. Carry yellow fever vaccination certificate."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 7 days",
+      "flags": [
+        "Obtain visa approval before departure",
+        "Health documentation"
+      ],
+      "routes": [
+        {
+          "title": "DR Congo DGM eVisa portal",
+          "url": "https://evisa.gouv.cd/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "CD",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "7 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "A Letter of Invitation and a local contact are required in order to apply.",
+        "The eVisa is usually processed within 72 hours and costs $300. An additional $90 must be paid at the point of entry. According to the eVisa website it can be used at any point of entry (land, sea, air)."
+      ],
+      "stay": "7 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has DRC Immigration confirmed that your ordinary Romanian passport, invitation and intended entry point qualify for the approved flying visa?",
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.gouv.cd/",
+      "condition": "The online seven-day flying visa requires immigration approval; host documentation and passport-specific availability must be confirmed. Standard tourist visa from consular mission may be required. Do not assume unconditional airport issuance. Carry yellow fever vaccination certificate.",
+      "notes": [
+        "The online seven-day flying visa requires immigration approval; host documentation and passport-specific availability must be confirmed. Standard tourist visa from consular mission may be required. Do not assume unconditional airport issuance. Carry yellow fever vaccination certificate."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 7 days if flying visa granted",
+      "flags": [
+        "Health documentation"
+      ],
+      "routes": [
+        {
+          "title": "SADC entry and investment guidance",
+          "url": "https://invest.sadc.int/how-invest/dr-congo"
+        }
+      ]
+    },
+    "verifyReason": "Confirm passport-specific eligibility and host/route approval before relying on the seven-day electronic visa."
+  },
+  {
+    "passport": "US",
+    "destination": "CD",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required.",
+        "Registration required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "stay": "7 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "A Letter of Invitation and a local contact are required in order to apply.",
+        "The eVisa is usually processed within 72 hours and costs $300. An additional $90 must be paid at the point of entry. According to the eVisa website it can be used at any point of entry (land, sea, air).",
+        "International Certificate of Vaccination or Prophylaxis required.",
+        "Registration required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "stay": "7 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://travel.state.gov/en/international-travel/travel-advisories/democratic-republic-of-the-congo.html",
+      "condition": "US government advises obtaining the visa before arrival in country of residence. Seven-day electronic flying visa may be possible if DGM confirms eligibility and route; do not assume approval on arrival. Carry required yellow fever vaccination certificate.",
+      "notes": [
+        "US government advises obtaining the visa before arrival in country of residence. Seven-day electronic flying visa may be possible if DGM confirms eligibility and route; do not assume approval on arrival. Carry required yellow fever vaccination certificate."
+      ],
+      "viaDocument": false,
+      "flags": [
+        "Health documentation"
+      ],
+      "routes": [
+        {
+          "title": "DR Congo DGM flying visa portal",
+          "url": "https://evisa.gouv.cd/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CA",
+    "destination": "CF",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "The Canadian government advises its citizens not to visit the Central African Republic due to the unstable security situation activities of armed rebel groups and the high level of violent crime.",
+        "A letter of invitation to the Central African Republic must be applied 2 weeks in advance before the planned date of travel."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "The Canadian government advises its citizens not to visit the Central African Republic due to the unstable security situation activities of armed rebel groups and the high level of violent crime.",
+        "A letter of invitation to the Central African Republic must be applied 2 weeks in advance before the planned date of travel.",
+        "e-Visa portal exists,however it's operating in a \"Test mode\" and claims that \"electronic visa processing is currently not possible\""
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://travel.gc.ca/destinations/central-african-republic",
+      "condition": "Obtain tourist visa from competent consular authority before travel. The reported electronic portal is operating in test mode; do not rely on electronic issuance. Check invitation and health documentation.",
+      "notes": [
+        "Obtain tourist visa from competent consular authority before travel. The reported electronic portal is operating in test mode; do not rely on electronic issuance. Check invitation and health documentation."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Central African Republic embassy visa requirements",
+          "url": "https://www.usrcaembassy.org/visa"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CA",
+    "destination": "CG",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visas and invitation letters are only approved via tour operators except passengers with a VIP invitation.",
+        "Travelers must obtain a visa from the Republic of the Congo embassy. However, they can also apply for the visa online at the website of at the Republic of the Congo embassy in France."
+      ],
+      "condition": "Travelers must obtain a visa from the Republic of the Congo embassy. However, they can also apply for the visa online at the website of at the Republic of the Congo embassy in France.",
+      "sourceText": "Online Visa required"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visas and invitation letters are only approved via tour operators except passengers with a VIP invitation.",
+        "Travelers must obtain a visa from the Republic of the Congo embassy. However, they can also apply for the visa online at the website of at the Republic of the Congo embassy in France."
+      ],
+      "stay": "30 days",
+      "condition": "Travelers must obtain a visa from the Republic of the Congo embassy. However, they can also apply for the visa online at the website of at the Republic of the Congo embassy in France.",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://travel.gc.ca/destinations/congo-brazzaville",
+      "condition": "Obtain visa from the competent Republic of Congo embassy before departure; Canadian guidance identifies the embassy in Ottawa. Online filing elsewhere is not automatic eligibility. Check invitation or accommodation and required health documentation.",
+      "notes": [
+        "Obtain visa from the competent Republic of Congo embassy before departure; Canadian guidance identifies the embassy in Ottawa. Online filing elsewhere is not automatic eligibility. Check invitation or accommodation and required health documentation."
+      ],
+      "viaDocument": false
+    }
+  },
+  {
+    "passport": "US",
+    "destination": "CG",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required.",
+        "In April 2019 Congolese authorities announced a plan to introduce an electronic visa in August 2019. Visa applications can already be submitted online at the Republic of the Congo embassy in France website."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "International Certificate of Vaccination or Prophylaxis required."
+      ],
+      "flags": [
+        "Health documentation"
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.ambacongo-us.org/en/embassy-services/consular/visa",
+      "condition": "Obtain consular visa before travel; port issuance is not an ordinary alternative. Provide required accommodation or invitation and trip documents; carry yellow fever vaccination certificate.",
+      "notes": [
+        "Obtain consular visa before travel; port issuance is not an ordinary alternative. Provide required accommodation or invitation and trip documents; carry yellow fever vaccination certificate."
+      ],
+      "viaDocument": false,
+      "flags": [
+        "Health documentation"
+      ],
+      "routes": [
+        {
+          "title": "US Department of State Congo entry guidance",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/republic-of-congo.html"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "CV",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "As of Jan 1st 2026 its a must to register online before arrival",
+        "Also pay the airport security fee of CVE 3400 online."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "EASE"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "As of 1 January 2026 visitors must register online before arrival",
+        "Also pay the airport security fee of CVE 3400 online."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "condition": "As of 1 January 2026 visitors must register online before arrival",
+      "sourceText": "EASE"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gov.cv/en/paises-com-visto-obrigatorio-para-cabo-verde",
+      "condition": "Palestine is expressly visa-required; obtain a visa from the competent consular authority before travel. EASE preregistration and applicable airport security fee are separate from a visa; submit the registration at least five days before travel.",
+      "notes": [
+        "Palestine is expressly visa-required; obtain a visa from the competent consular authority before travel. EASE preregistration and applicable airport security fee are separate from a visa; submit the registration at least five days before travel."
+      ],
+      "viaDocument": false,
+      "flags": [
+        "Complete EASE preregistration and applicable airport security fee"
+      ],
+      "routes": [
+        {
+          "title": "Cabo Verde visa and registration guidance",
+          "url": "https://www.gov.cv/en/pedir-visto"
+        },
+        {
+          "title": "Consular guidance",
+          "url": "https://portalconsular.mnec.gov.cv/en/vistos"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "CV",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Must register online at least five days prior to arrival."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "condition": "Must register online at least five days prior to arrival.",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Must register online at least five days prior to arrival.",
+        "Visitors must pay the Airport Security Fee (TSA) before visiting. The cost is 3,400 CVE (approx. 31 EUR) and can be paid via the online platform (EASE)."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "condition": "Must register online at least five days prior to arrival. Visitors must pay the Airport Security Fee (TSA) before visiting. The cost is 3,400 CVE (approx. 31 EUR) and can be paid via the online platform (EASE).",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.gov.cv/en/paises-isentos-de-visto-para-cabo-verde",
+      "condition": "Romania is expressly visa-exempt for short visits. EASE preregistration and applicable airport security fee are separate from a visa; submit the registration at least five days before travel.",
+      "notes": [
+        "Romania is expressly visa-exempt for short visits. EASE preregistration and applicable airport security fee are separate from a visa; submit the registration at least five days before travel."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days",
+      "flags": [
+        "Complete EASE preregistration and applicable airport security fee"
+      ],
+      "routes": [
+        {
+          "title": "Cabo Verde visa and registration guidance",
+          "url": "https://www.gov.cv/en/pedir-visto"
+        },
+        {
+          "title": "Consular guidance",
+          "url": "https://portalconsular.mnec.gov.cv/en/vistos"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "DZ",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa Issuance for passengers with a boarding authorization traveling as tourists to cities in the south of Algeria (Timimoun, Ghardaia, Ilizi, Djanet or Tamanraset) can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation."
+      ],
+      "condition": "Visa Issuance for passengers with a boarding authorization traveling as tourists to cities in the south of Algeria (Timimoun, Ghardaia, Ilizi, Djanet or Tamanraset) can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation.",
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa Issuance for passengers with a boarding authorization traveling as tourists to Algeria can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation."
+      ],
+      "condition": "Visa Issuance for passengers with a boarding authorization traveling as tourists to Algeria can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation.",
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria",
+      "condition": "Obtain consular tourist visa before travel; passport valid at least six months, insurance and accommodation documentation. Organized southern Sahara tourism may have a separate preauthorized agency arrival visa route, not a general visa on arrival.",
+      "notes": [
+        "Obtain consular tourist visa before travel; passport valid at least six months, insurance and accommodation documentation. Organized southern Sahara tourism may have a separate preauthorized agency arrival visa route, not a general visa on arrival."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days as granted",
+      "routes": [
+        {
+          "title": "Southern Algeria organized tour visa guidance",
+          "url": "https://embwashington.mfa.gov.dz/en/announcements/introduction-of-regularization-visas-visas-upon-arrival-for-tourists-traveling-to-the-south-of-algeria-1"
+        },
+        {
+          "title": "Palestinian travel document official report",
+          "url": "https://www.ecoi.net/en/file/local/2105663/notat_algeria-entry-residence-and-readmission-for-palestinians-2024.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "SG",
+    "destination": "GA",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "According to a document published by the Ministry of foreign affairs of Gabon, citizens of Singapore are exempt from visa requirements. The change is not reflected in IATA Timatic, so travelers may be denied boarding."
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "SG"
+          ],
+          "note": "According to a document published by the Ministry of foreign affairs of Gabon, citizens of Singapore are exempt from visa requirements. The change is not reflected in IATA Timatic, so travelers may be denied boarding."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has Gabon Immigration confirmed that this Singapore passport requires and qualifies for the electronic tourist visa and your Libreville air arrival?",
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.dgdi.ga/?lang=en",
+      "condition": "Gabon published Singapore in a proposed 30-day exemption list, but implementation is not established. The DGDI eVisa route is by air to Libreville, with preapproval receipt. Confirm whether visa exemption or electronic tourist visa actually applies before travel.",
+      "notes": [
+        "Gabon published Singapore in a proposed 30-day exemption list, but implementation is not established. The DGDI eVisa route is by air to Libreville, with preapproval receipt. Confirm whether visa exemption or electronic tourist visa actually applies before travel."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Gabon MFA exemption policy document",
+          "url": "https://affaires-etrangeres.gouv.ga/object.getObject.do?id=1681&mime=file-mime&object=file#page=4"
+        },
+        {
+          "title": "Singapore MFA official travel guidance",
+          "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/gabon/"
+        }
+      ]
+    },
+    "verifyReason": "Official waiver and visa route information conflict; confirm which route applies to this passport."
+  },
+  {
+    "passport": "RU",
+    "destination": "GM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Listed under \"Countries With Visa Exemption Agreement\" by Gambia Immigration Department.",
+        "However, visa exemption agreement signed in 2017 only covers service and diplomatic passports"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Listed under \"Countries With Visa Exemption Agreement\" by Gambia Immigration Department. However, visa exemption agreement signed in 2017 only covers service and diplomatic passports",
+        "Listed under \"Visa-exempt foreign nationals\" on the Banjul International Airport's website. However, the page hasn't been updated since 2019 and contains erroneous information (e.g. Slovakia's status)"
+      ],
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "SK"
+          ],
+          "note": "Listed under \"Visa-exempt foreign nationals\" on the Banjul International Airport's website. However, the page hasn't been updated since 2019 and contains erroneous information (e.g. Slovakia's status)"
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.kdmid.ru/docs/gambia/information-about-the-country/",
+      "condition": "Russian ordinary passports require a visa per Russian MFA; the bilateral agreement concerns diplomatic and service passports. Gambia immigration generic agreement list is ambiguous; confirm the competent consular route, not unconditional visa on arrival.",
+      "notes": [
+        "Russian ordinary passports require a visa per Russian MFA; the bilateral agreement concerns diplomatic and service passports. Gambia immigration generic agreement list is ambiguous; confirm the competent consular route, not unconditional visa on arrival."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Gambia immigration visa list",
+          "url": "https://gid.gov.gm/visa/"
+        },
+        {
+          "title": "Gambia 2026 new visa policy",
+          "url": "https://gambiahcsenegal.com/wp-content/uploads/2026/02/ENTRY-REQUIREMENTS-TO-THE-GAMBIA-NEW-VISA-POLICY-3.pdf"
+        }
+      ]
+    }
+  }
+]
