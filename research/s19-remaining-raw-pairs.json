@@ -3,100 +3,10 @@
   "raw_queue_sha256": "0e1e44334b049ebd2c2a9fdc38323b64681e5ec0ca0e3fae4aa887528279c03a",
   "remaining": [
     {
-      "passport": "DE",
-      "destination": "AF",
-      "category": "details_changed",
-      "position": 191
-    },
-    {
-      "passport": "PS",
-      "destination": "AF",
-      "category": "details_changed",
-      "position": 192
-    },
-    {
-      "passport": "DE",
-      "destination": "AG",
-      "category": "details_changed",
-      "position": 193
-    },
-    {
-      "passport": "RO",
-      "destination": "AG",
-      "category": "details_changed",
-      "position": 194
-    },
-    {
-      "passport": "RU",
-      "destination": "AL",
-      "category": "details_changed",
-      "position": 195
-    },
-    {
-      "passport": "IQ",
-      "destination": "AM",
-      "category": "details_changed",
-      "position": 196
-    },
-    {
-      "passport": "PS",
-      "destination": "AM",
-      "category": "details_changed",
-      "position": 197
-    },
-    {
-      "passport": "KR",
-      "destination": "AZ",
-      "category": "details_changed",
-      "position": 198
-    },
-    {
-      "passport": "DE",
-      "destination": "BB",
-      "category": "details_changed",
-      "position": 199
-    },
-    {
-      "passport": "MK",
-      "destination": "BB",
-      "category": "details_changed",
-      "position": 200
-    },
-    {
-      "passport": "RO",
-      "destination": "BB",
-      "category": "details_changed",
-      "position": 201
-    },
-    {
       "passport": "RO",
       "destination": "BI",
       "category": "details_changed",
       "position": 202
-    },
-    {
-      "passport": "CN",
-      "destination": "BR",
-      "category": "details_changed",
-      "position": 203
-    },
-    {
-      "passport": "CO",
-      "destination": "BT",
-      "category": "details_changed",
-      "position": 204
-    },
-    {
-      "passport": "DE",
-      "destination": "BZ",
-      "category": "details_changed",
-      "position": 209
-    },
-    {
-      "passport": "RO",
-      "destination": "BZ",
-      "category": "details_changed",
-      "position": 210
     },
     {
       "passport": "DE",
@@ -135,18 +45,6 @@
       "position": 216
     },
     {
-      "passport": "KM",
-      "destination": "CR",
-      "category": "details_changed",
-      "position": 290
-    },
-    {
-      "passport": "PH",
-      "destination": "CR",
-      "category": "details_changed",
-      "position": 291
-    },
-    {
       "passport": "PS",
       "destination": "CV",
       "category": "details_changed",
@@ -157,12 +55,6 @@
       "destination": "CV",
       "category": "details_changed",
       "position": 293
-    },
-    {
-      "passport": "RU",
-      "destination": "CZ",
-      "category": "details_changed",
-      "position": 294
     },
     {
       "passport": "IN",
@@ -201,40 +93,10 @@
       "position": 306
     },
     {
-      "passport": "RO",
-      "destination": "ID",
-      "category": "details_changed",
-      "position": 307
-    },
-    {
-      "passport": "CN",
-      "destination": "IE",
-      "category": "details_changed",
-      "position": 308
-    },
-    {
       "passport": "DE",
       "destination": "IR",
       "category": "details_changed",
       "position": 313
-    },
-    {
-      "passport": "VA",
-      "destination": "IT",
-      "category": "details_changed",
-      "position": 314
-    },
-    {
-      "passport": "RO",
-      "destination": "JO",
-      "category": "details_changed",
-      "position": 315
-    },
-    {
-      "passport": "RO",
-      "destination": "KW",
-      "category": "details_changed",
-      "position": 321
     },
     {
       "passport": "CA",
@@ -262,45 +124,9 @@
     },
     {
       "passport": "PS",
-      "destination": "MD",
-      "category": "details_changed",
-      "position": 331
-    },
-    {
-      "passport": "PS",
       "destination": "MG",
       "category": "details_changed",
       "position": 332
-    },
-    {
-      "passport": "MW",
-      "destination": "MK",
-      "category": "details_changed",
-      "position": 333
-    },
-    {
-      "passport": "RU",
-      "destination": "MK",
-      "category": "details_changed",
-      "position": 334
-    },
-    {
-      "passport": "DE",
-      "destination": "MM",
-      "category": "details_changed",
-      "position": 335
-    },
-    {
-      "passport": "KR",
-      "destination": "MM",
-      "category": "details_changed",
-      "position": 336
-    },
-    {
-      "passport": "RO",
-      "destination": "MM",
-      "category": "details_changed",
-      "position": 337
     },
     {
       "passport": "LT",
@@ -327,12 +153,6 @@
       "position": 341
     },
     {
-      "passport": "IN",
-      "destination": "MY",
-      "category": "details_changed",
-      "position": 342
-    },
-    {
       "passport": "NG",
       "destination": "NE",
       "category": "details_changed",
@@ -351,24 +171,6 @@
       "position": 345
     },
     {
-      "passport": "BY",
-      "destination": "OM",
-      "category": "details_changed",
-      "position": 346
-    },
-    {
-      "passport": "CN",
-      "destination": "PH",
-      "category": "details_changed",
-      "position": 347
-    },
-    {
-      "passport": "LT",
-      "destination": "PK",
-      "category": "details_changed",
-      "position": 348
-    },
-    {
       "passport": "MW",
       "destination": "PN",
       "category": "details_changed",
@@ -381,24 +183,6 @@
       "position": 350
     },
     {
-      "passport": "PS",
-      "destination": "RO",
-      "category": "details_changed",
-      "position": 351
-    },
-    {
-      "passport": "KW",
-      "destination": "RS",
-      "category": "details_changed",
-      "position": 352
-    },
-    {
-      "passport": "PS",
-      "destination": "RS",
-      "category": "details_changed",
-      "position": 353
-    },
-    {
       "passport": "JO",
       "destination": "RU",
       "category": "details_changed",
@@ -409,18 +193,6 @@
       "destination": "RU",
       "category": "details_changed",
       "position": 355
-    },
-    {
-      "passport": "AU",
-      "destination": "SA",
-      "category": "details_changed",
-      "position": 356
-    },
-    {
-      "passport": "CA",
-      "destination": "SG",
-      "category": "details_changed",
-      "position": 357
     },
     {
       "passport": "AU",
@@ -445,42 +217,6 @@
       "destination": "TD",
       "category": "details_changed",
       "position": 361
-    },
-    {
-      "passport": "PH",
-      "destination": "TH",
-      "category": "details_changed",
-      "position": 362
-    },
-    {
-      "passport": "PS",
-      "destination": "TH",
-      "category": "details_changed",
-      "position": 363
-    },
-    {
-      "passport": "TR",
-      "destination": "TH",
-      "category": "details_changed",
-      "position": 364
-    },
-    {
-      "passport": "KW",
-      "destination": "US",
-      "category": "details_changed",
-      "position": 412
-    },
-    {
-      "passport": "ML",
-      "destination": "US",
-      "category": "details_changed",
-      "position": 413
-    },
-    {
-      "passport": "PS",
-      "destination": "US",
-      "category": "details_changed",
-      "position": 414
     },
     {
       "passport": "AU",

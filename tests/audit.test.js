@@ -64,12 +64,13 @@ test('China and Brazil display independently sourced waiver deadlines and keep m
   assert.equal(mainland.stay, 'Up to 30 days');
   assert.match(mainland.condition, extended ? /December 31, 2028/ : /December 31, 2026/);
   assert.doesNotMatch(mainland.condition, /transit/i);
+  const extendedBrazil = rawPriorityEvidence.some(r=>r.passport==='CN' && r.destination==='BR' && r.supersedesBrazilWaiver && stable(data.CN?.rules?.BR)===stable(r.new));
   const toBrazil = atTime(duringWaiver,()=>row(person('CN'), 'BR'));
   assert.match(toBrazil.stay, /30 days total in 12 months/);
-  assert.match(toBrazil.condition, /December 31, 2026/);
+  assert.match(toBrazil.condition, extendedBrazil ? /December 31, 2028/ : /December 31, 2026/);
   assert.equal(status(person('BR', { 'china:route': '24h', 'china:transit:24h': 'yes', 'china:stay-airside': 'yes' }), 'CN'), 'transit');
   for (const [passport, place, midnight] of [
-    ['BR', 'CN', extended ? '2029-01-01T00:00:00+08:00' : '2027-01-01T00:00:00+08:00'], ['CN', 'BR', '2027-01-01T00:00:00-03:00']
+    ['BR', 'CN', extended ? '2029-01-01T00:00:00+08:00' : '2027-01-01T00:00:00+08:00'], ['CN', 'BR', extendedBrazil ? '2029-01-01T00:00:00-03:00' : '2027-01-01T00:00:00-03:00']
   ]) {
     // Check the rule's time gate directly, independent of stale-snapshot UI handling.
     const get=()=>reviewedRule(person(passport),place,data[passport].rules[place],data);
