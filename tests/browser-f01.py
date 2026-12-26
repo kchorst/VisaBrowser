@@ -30,6 +30,8 @@ with serve(root/'travel-prep/dist') as tp,serve(root/'site') as vb,sync_playwrig
     expect(locator.locator('a')).to_have_attribute('href',r['url'])
    else:
     form=page.get_by_role('form',name='First traveler details')
+    locator=page.locator('details li').filter(has_text=r['text'])
+    form.or_(locator).first.wait_for(state='attached')
     if form.count():
      form.get_by_label('Traveler name or initials').fill('Visitor')
      form.get_by_label('Passport country').select_option('US')

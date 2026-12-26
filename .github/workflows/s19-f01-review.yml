@@ -57,9 +57,13 @@ jobs:
           node scripts/test-destination-index.mjs
           node scripts/test-travel-topics.mjs
           node scripts/test-priority.mjs
+          cp research/s10-coverage.csv ../evidence/f01-coverage-before.csv
+          cp research/s10-review.csv ../evidence/f01-review-before.csv
+          node scripts/test-coverage.mjs --report
           node scripts/test-coverage.mjs
+          python ../scripts/verify-f01-coverage.py
           python scripts/test-first-scan-alerts.py
-          git diff --exit-code -- research/s10-coverage.csv research/s10-review.csv
+          git diff -- research/s10-coverage.csv research/s10-review.csv > ../evidence/f01-coverage.patch
       - name: Browser candidate and regression checks
         run: |
           pip install playwright==1.62.0
