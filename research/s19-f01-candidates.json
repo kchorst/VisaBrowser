@@ -1,0 +1,258 @@
+[
+  {
+    "rank": 8,
+    "code": "ZW",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-008",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If eligible for visa-free entry or visa on arrival in Zimbabwe, you can pre-fill the immigration entry declaration online through the official eVisa platform before travel.",
+      "scope": "Category A (visa-free) and B (visa on arrival) passport holders; not a health declaration or visa approval.",
+      "type": "Scoped official advisory",
+      "authority": "Zimbabwe Department of Immigration eVisa FAQ",
+      "url": "https://www.evisa.gov.zw/faq.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 11,
+    "code": "TK",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-011",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "When travelling to Tokelau via Apia and entering Samoa before or after the ferry, complete Samoa’s arrival and declaration cards supplied by the carrier or at the immigration arrival booths.",
+      "scope": "Conditional on entering Samoa via the air or sea border, not a Tokelau-specific form; check Samoa visa/admission requirements separately.",
+      "type": "Scoped official advisory",
+      "authority": "Samoa Immigration",
+      "url": "https://immigration.gov.ws/border-services/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 17,
+    "code": "TJ",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-017",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Tajik Government Resolution No. 207 (31 March 2020), rule 10, provides for a migration card at border crossing for foreign or stateless travelers aged 16 and over unless another applicable legal rule provides otherwise. Keep the card for return to border officials on departure.",
+      "scope": "Age 16+ and applicable exceptions; confirm current instructions at intended crossing. Distinct from post-arrival registration.",
+      "type": "Scoped official guidance",
+      "authority": "Tajik Government Resolution 207 (CIS statistical authority)",
+      "url": "https://new.cisstat.org/documents/20143/570526/3_TA_Resolution%2Bof%2Bthe%2BGovernment%2Bof%2BTajikistan-Rules%2Bof%2BArrival%2Band%2BStay%2Bof%2BForeign%2BCitizens%2B2020.pdf/3ba225e0-c1de-e394-b20e-ab65e3db9ae2?t=1675065787415#page=2",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 18,
+    "code": "TM",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-018",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Canadian and Australian official travel advice still describes a migration card and migration fee on arrival. Canadian guidance says keep the copy and return it at exit. Confirm current procedure with your sponsor or competent border authority in light of digital migration changes.",
+      "scope": "Consular advisory for Canadian/Australian travelers; current implementation, exceptions and fee should be confirmed, not a blanket passport-independent rule.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice",
+      "url": "https://travel.gc.ca/destinations/turkmenistan",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 23,
+    "code": "UA",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f01-023",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "For essential travel, check that the health insurance covers needed local treatment and medical evacuation; confirm whether traveling against official warnings invalidates coverage. Ukraine’s tourism agency provides information on licensed insurers covering foreign tourists.",
+      "scope": "Health insurance safety advisory only; not a visa-application document or universal border requirement. Follow current regional travel warnings.",
+      "type": "Scoped official advisory",
+      "authority": "Ukraine State Agency for Tourism Development",
+      "url": "https://www.tourism.gov.ua/en/eng-blogs/life-and-health-insurance-for-foreign-tourists",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 28,
+    "code": "RU",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-028",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Russian transport prosecutors explain that personal medicines containing narcotic or psychotropic substances require supporting medical documents listing the medicine and quantity, in Russian or with a notarized Russian translation, and a written passenger customs declaration. Check the ingredient classification before travel.",
+      "scope": "Travelers personally importing or exporting medicines containing narcotic or psychotropic substances through Russian customs; not general medicines, not automatic admissibility.",
+      "type": "Scoped official guidance",
+      "authority": "Russian transport prosecutors",
+      "url": "https://epp.genproc.gov.ru/ru/vstp/activity/legal-education/explain/e2149071/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 31,
+    "code": "GW",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f01-031",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Guinea-Bissau Customs limits the medicine quantity eligible for traveler duty exemption to the traveler’s personal needs. Keep carried medicines within that personal-use scope; confirm any controlled ingredient restrictions with Customs.",
+      "scope": "Noncommercial personal luggage under the ordinary traveler duty-exemption scheme; separate overall customs-value rules and local frequent-border-crossing exceptions may apply. No fixed days or controlled-medicine permission established.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs",
+      "url": "https://alfandegas.mef.gw/isencoes-de-pagamentos-de-direitos/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 39,
+    "code": "X-SHT",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f01-039",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "St Helena airport customs instructions list controlled drugs among restricted or prohibited goods that must be declared. Before carrying a controlled medicine, ask St Helena Customs to confirm whether it is admissible and what advance authorization is required. A declaration or prescription alone does not establish permission.",
+      "scope": "St Helena airport arrivals only; not Ascension or Tristan da Cunha.",
+      "type": "Scoped official guidance",
+      "authority": "St Helena Airport passenger customs guidance",
+      "url": "https://sthelenaairport.com/st-helena/arriving/customs-excise-requirements/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 42,
+    "code": "GG",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f01-042",
+      "phase": "before_go",
+      "title": "Import customs, declarations and restricted goods",
+      "text": "Before bringing purchases or duty-free goods to Guernsey, check the allowance for your route. The official visitor guidance distinguishes commercial and private air/sea arrivals, counts all alcohol and tobacco you carry, and says multiple travelers cannot combine allowances for a single item. Confirm current limits with the Guernsey Border Agency before packing.",
+      "scope": "Guernsey passenger baggage; current monetary or quantity limits not asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Visit Guernsey official visitor guidance",
+      "url": "https://www.visitguernsey.com/planning/useful-information/travelling-to-guernsey/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 44,
+    "code": "BB",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-044",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If arriving in Barbados carrying foreign currency worth BDS$10,000 or more, tell Customs and ask how to make the current declaration before clearing the border. Keep proof of funds intended for re-export; the separate transfer-reporting law does not establish the passenger declaration boundary.",
+      "scope": "Barbados arrivals with foreign currency, conservative declaration advice; separate transfer-reporting law and departure restrictions.",
+      "type": "Scoped official advisory",
+      "authority": "Barbados Customs passenger SOP",
+      "url": "https://asycuda.customs.gov.bb/documents/PassengerSop.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 45,
+    "code": "CG",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-045",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying substantial cash into or out of the Republic of Congo, confirm the current declaration threshold and procedure directly with Customs before traveling. The regional financial-transfer guidance and local event guidance give different thresholds; do not assume an exemption.",
+      "scope": "Republic of Congo, not DRC; external CEMAC border regulatory rule versus event guidance; verify local procedure.",
+      "type": "Scoped official advisory",
+      "authority": "Republic of Congo Financial Transfers Regulatory Agency",
+      "url": "https://www.artf.cg/storage/download/publications/tCw5wc3bY46xAssqZXXiL14XXnVuqhSkFPdjJLxF.pdf#page=35",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 46,
+    "code": "GD",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-046",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before departing Grenada with foreign currency over US$10,000, ask Customs about the currency declaration and any authorization needed. The Caribbean Financial Action Task Force reports the 2024 Foreign Currency Export Order requires declaring amounts over that threshold. Arrival paperwork and currency rules are separate; confirm them with Customs before travel.",
+      "scope": "Grenada departure, foreign currency; official intergovernmental compliance report, not a definitive arrival threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Caribbean Financial Action Task Force",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-fur/CFATF-Grenada-FUR.pdf.coredownload.inline.pdf#page=16",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 47,
+    "code": "ML",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-047",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 48,
+    "code": "SN",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-048",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 49,
+    "code": "TD",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f01-049",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Canadian government travel guidance advises declaring currency on arrival in Chad, keeping the entry declaration and checking with a local commercial bank about proof of funds. Before departure, confirm currency export limits and declaration procedures directly with Customs.",
+      "scope": "Chad; Canadian consular advisory, not a universal statutory threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice",
+      "url": "https://travel.gc.ca/destinations/chad#laws",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 50,
+    "code": "TG",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f01-050",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  }
+]
