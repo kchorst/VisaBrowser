@@ -21,5 +21,26 @@
     "VU",
     "ZM"
   ],
-  "next_check": "These 17 passports are outside this 39-record cohort; update the existing general Hainan policy in a separate tightly scoped audit. Also review the 2027-02-01 Guangzhou connection gate for all Hainan-specific eligible passports, and the nationwide waiver changes for mainland China."
+  "next_check": "Cook Islands and Niue not distinct supported passport codes in captured index; do not create new passport records without a verified issuer/document model. Guangzhou routing remains future-effective February 1, 2027; verify and implement date-aware route control separately.",
+  "supported_reviewed": [
+    "BO",
+    "FM",
+    "GY",
+    "KI",
+    "LA",
+    "MD",
+    "NI",
+    "NP",
+    "NR",
+    "PG",
+    "TL",
+    "TN",
+    "TZ",
+    "VU",
+    "ZM"
+  ],
+  "unsupported_passport_codes": [
+    "CK",
+    "NU"
+  ]
 }

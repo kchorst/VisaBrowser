@@ -21,12 +21,12 @@ function load(dir){
 const old=load(oldDir),fresh=load(newDir),data=fresh.data;
 const rows=[], target=new Set(fixture.map(r=>r.passport+':'+r.destination));
 assert.equal(target.size,Number(expectedCount));
-assert.equal(rawPriorityEvidence.length,190);
+assert.equal(rawPriorityEvidence.length,325);
 const passenger=passport=>({passport,documents:[],facts:{},id:passport,name:passport});
 for(const row of fixture){
  const {passport,destination,new:raw,result,verify,expires}=row;
  const p=passenger(passport),base=data[passport].rules[destination];
- assert.deepEqual(base,raw,'wrong captured rule');
+ assert.deepEqual(row.allowMissing ? (base??null) : base,raw,'wrong captured rule');
  assert.equal(rawPriorityEvidence.find(r=>r.passport===passport&&r.destination===destination).result.official,result.official);
  const prior=previous(p,destination,base,data),next=reviewedRule(p,destination,base,data);
  const overridden=JSON.stringify(prior)!==JSON.stringify(next);
@@ -50,8 +50,14 @@ for(const row of fixture){
    assert.ok(prior!==base||prior?.official,'unreviewed raw row escaped guard');
  }
  // A change to any source field must disable the exact-match rule, as must a document-specific context.
- const altered={...base,notes:[...(base.notes??[]),'synthetic changed source revision']};
+ const altered={...base,notes:[...(base?.notes??[]),'synthetic changed source revision']};
  assert.deepEqual(reviewedRule(p,destination,altered,data),previous(p,destination,altered,data));
+ if(row.supersedesChinaVisit){
+   for(const route of ['24h','240h']){
+     const transit={...p,facts:{'china:route':route}};
+     assert.deepEqual(reviewedRule(transit,destination,base,data),previous(transit,destination,base,data),'transit controls changed');
+   }
+ }
  const withDoc={...p,documents:[{id:'test',issuer:'US',type:'visa',valid:true}]};
  assert.deepEqual(reviewedRule(withDoc,destination,base,data),previous(withDoc,destination,base,data));
  rows.push({passport,destination,disposition:row.disposition,priorOptions:priorUi.options,uiOptions:ui.options,
