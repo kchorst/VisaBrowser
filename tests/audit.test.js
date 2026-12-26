@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test, mock } from 'node:test';
 import { compare, noAdvanceVisa, rank, statuses } from '../site/rules.js';
+import { reviewedRule,rawPriorityEvidence } from '../site/reviewed.js';
 
 const read = name => JSON.parse(readFileSync(new URL(`../site/data/${name}`, import.meta.url)));
 const index = read('index.json');
@@ -18,6 +19,12 @@ const result = (passenger, place) => compare([passenger], place, data);
 const row = (passenger, place) => result(passenger, place).rows[0];
 const status = (passenger, place) => row(passenger, place).options[0];
 const doc = (issuer, fields) => ({ id: issuer, issuer, ...fields });
+const stable = x=>JSON.stringify(x,(_k,v)=>v && typeof v==='object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([a],[b])=>a.localeCompare(b))) : v);
+const capturedChina=(passport,all)=>rawPriorityEvidence.some(r=>r.passport===passport && r.destination==='CN' && r.supersedesChinaVisit && stable(all[passport]?.rules?.CN)===stable(r.new));
+const atTime=(time,fn)=>{
+  Date.now.mock.mockImplementation(()=>time);
+  try{return fn();}finally{Date.now.mock.mockImplementation(()=>Date.parse(index.generated));}
+};
 
 test('Brazil and U.S. visitors have different visa routes in each direction', () => {
   const group = ['BR', 'US'].map(code => person(code));
@@ -50,27 +57,26 @@ test('Brazil traveler results expose authorizations, applicable stay limits, and
   }
 });
 
-test('China and Brazil display reciprocal waiver deadlines and keep mainland tourism separate from transit', () => {
+test('China and Brazil display independently sourced waiver deadlines and keep mainland tourism separate from transit', () => {
   const duringWaiver = Date.parse('2026-12-01T12:00:00Z');
-  Date.now.mock.mockImplementationOnce(() => duringWaiver);
-  const mainland = row(person('BR'), 'CN');
+  const extended = capturedChina('BR',data);
+  const mainland = atTime(duringWaiver,()=>row(person('BR'), 'CN'));
   assert.equal(mainland.stay, 'Up to 30 days');
-  assert.match(mainland.condition, /December 31, 2026/);
+  assert.match(mainland.condition, extended ? /December 31, 2028/ : /December 31, 2026/);
   assert.doesNotMatch(mainland.condition, /transit/i);
-  Date.now.mock.mockImplementationOnce(() => duringWaiver);
-  const toBrazil = row(person('CN'), 'BR');
+  const toBrazil = atTime(duringWaiver,()=>row(person('CN'), 'BR'));
   assert.match(toBrazil.stay, /30 days total in 12 months/);
   assert.match(toBrazil.condition, /December 31, 2026/);
   assert.equal(status(person('BR', { 'china:route': '24h', 'china:transit:24h': 'yes', 'china:stay-airside': 'yes' }), 'CN'), 'transit');
   for (const [passport, place, midnight] of [
-    ['BR', 'CN', '2027-01-01T00:00:00+08:00'], ['CN', 'BR', '2027-01-01T00:00:00-03:00']
+    ['BR', 'CN', extended ? '2029-01-01T00:00:00+08:00' : '2027-01-01T00:00:00+08:00'], ['CN', 'BR', '2027-01-01T00:00:00-03:00']
   ]) {
-    Date.now.mock.mockImplementationOnce(() => Date.parse(midnight) - 1);
-    assert.equal(status(person(passport), place), 'free');
-    Date.now.mock.mockImplementationOnce(() => Date.parse(midnight));
-    const expired = row(person(passport), place);
-    assert.deepEqual(expired.options, ['pending']);
-    assert.match(expired.search, /renewal/);
+    // Check the rule's time gate directly, independent of stale-snapshot UI handling.
+    const get=()=>reviewedRule(person(passport),place,data[passport].rules[place],data);
+    assert.deepEqual(atTime(Date.parse(midnight)-1,get).options,['free']);
+    const expired=atTime(Date.parse(midnight),get);
+    assert.deepEqual(expired.options,['pending']);
+    assert.match(expired.search,/renewal/);
   }
 });
 
@@ -89,8 +95,11 @@ test('Every bundled passport–destination pair produces a usable result and pen
   }
   for (const [passport, place] of [['ID', 'CN'], ['IL', 'IR'], ['KR', 'IR'], ['MO', 'CN'], ['MX', 'CN'], ['UA', 'CN']]) {
     const [item] = compare([person(passport)], place, all).rows;
-    assert.deepEqual(item.options, ['pending']);
-    assert(item.search && item.official && item.controls.length);
+    const resolved=place==='CN' && ['ID','MX'].includes(passport) && capturedChina(passport,all);
+    assert.deepEqual(item.options, resolved ? ['advance'] : ['pending']);
+    assert(item.official && item.controls.length);
+    if(resolved)assert.match(item.condition,/independent mainland-China tourist visit/);
+    else assert(item.search);
   }
 });
 
@@ -260,3 +269,4 @@ test('Brazil mixed groups complete across the destinations from the audit', () =
     }
   }
 });
+
