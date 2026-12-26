@@ -1,4 +1,4 @@
-name: S19 three priority passport checks
+name: S19 Ghana eligibility checker audit
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -58,7 +58,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-three-priority-results
+          name: s19-ghana-eligibility-results
           path: |
             browser-audit-results.json
             evidence/reviewed-output-diff.json

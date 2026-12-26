@@ -46,3 +46,14 @@ test('Three priority cases have passport-specific official evidence and restrict
  assert.deepEqual(so.options,['denied']); assert.match(so.condition,/4021\(b\)/);
  assert.match(so.condition,/not a blanket nationality ban/); assert.ok(so.official);
 });
+
+test('Exact Ghana checker routes require ETA and do not assume blanket eligibility',()=>{
+  for(const p of 'AO BB BI BS CD CF CG CM DJ DM DZ EG ER ET GA GD GQ GY JM KE KM KN LS MG MR MU MW MZ NA RW SC SD SG SO SS SZ TD TN TT TZ UG VC ZA ZM ZW'.split(' ')){
+    const label=p==='DZ'?'ETA (Electronic travel authorization)':'Electronic Travel Authorisation (ETA)';
+    const raw=pending(label), r=reviewedRule(passenger(p),'GH',raw,{});
+    assert.deepEqual(r.options,['free'],p);assert.equal(r.official,'https://evisa.immigration.gov.gh/visa-information',p);
+    assert.match(r.flags.join(' '),/ETA before travel/);assert.match(r.condition,/Confirm the authorized stay/);
+  }
+  const raw=pending('Electronic Travel Authorisation (ETA)');
+  assert.equal(reviewedRule(passenger('CN'),'GH',raw,{}).reason,raw.reason);
+});

@@ -1539,16 +1539,15 @@ export const refreshGroupEvidence = [
     "options": [
       "free"
     ],
-    "official": "https://evisa.immigration.gov.gh/eta-applicant-guide.html",
+    "official": "https://evisa.immigration.gov.gh/visa-information",
     "flags": [
-      "Obtain free Ghana ETA before travel if the official checker requires one"
+      "Obtain free Ghana ETA before travel"
     ],
-    "condition": "Use the current Ghana eligibility checker for the exact nationality, passport type and trip. Follow its Visa-Free or eVisa Required route instead if returned. Confirm the actual authorized stay; the ETA maximum is 90 days and bilateral limits may be shorter.",
-    "verify": "Does the current official Ghana eligibility checker show ETA Required for this passport and tourist trip?",
+    "condition": "The official nationality checker individually confirms a required free single-entry ETA valid for 90 days. Confirm the authorized stay, passport type and current requirements before departure; ETA approval does not guarantee admission.",
     "routes": [
       {
-        "title": "Ghana eVisa/ETA portal",
-        "url": "https://evisa.immigration.gov.gh/"
+        "title": "Official Ghana ETA applicant guide",
+        "url": "https://evisa.immigration.gov.gh/eta-applicant-guide.html"
       }
     ],
     "labelsByPassport": {
