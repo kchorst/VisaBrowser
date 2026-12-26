@@ -30,7 +30,7 @@ test('Each grouped route is nationality- and exact captured label-scoped, offici
   }
 });
 test('No generic ETA promotion for unreviewed nationality or withheld passport type',()=>{
-  for(const [p,d,label] of [['PS','KE','Electronic Travel Authorisation'],['CN','KN','Electronic Travel Authorisation'],['TW','CA','Electronic Travel Authority']]){
+  for(const [p,d,label] of [['PS','KE','Electronic Travel Authorisation'],['BOC','LK','Electronic Travel Authorization'],['BOTC','KR','K-ETA']]){
     const raw=pending(label);
     assert.equal(reviewedRule(passenger(p),d,raw,{}).reason,raw.reason);
   }
@@ -56,4 +56,22 @@ test('Exact Ghana checker routes require ETA and do not assume blanket eligibili
   }
   const raw=pending('Electronic Travel Authorisation (ETA)');
   assert.equal(reviewedRule(passenger('CN'),'GH',raw,{}).reason,raw.reason);
+});
+
+test('Remaining passport groups preserve visa vs travel authorization and conditional passport facts',()=>{
+ const get=(p,d,label,facts={})=>reviewedRule(passenger(p,facts),d,pending(label),{});
+ for(const p of 'AO BB BS BW CR GH GM LC MC RW TT TZ'.split(' ')){
+   assert.deepEqual(get(p,'PK','Electronic Travel Authorization').options,['evisa']);
+ }
+ assert.deepEqual(get('US','NF','Electronic Travel Authority').options,['evisa']);
+ assert.match(get('NO','NF','eVisitor').condition,/Domestic travel/);
+ for(const d of ['GG','IM','JE'])assert.deepEqual(get('CZ',d,'Electronic Travel Authorisation').options,['free']);
+ for(const p of 'CN CU MK VA ZA'.split(' '))assert.deepEqual(get(p,'KN','Electronic Travel Authorisation').options,['free']);
+ assert.deepEqual(get('KW','SO','Electronic travel Authorisation').options,['evisa']);
+ assert.deepEqual(get('TW','AS','Electronic Travel Authorization').options,['advance']);
+ assert.deepEqual(get('UA','MX','Electronic Travel Authorization').options,['evisa','advance']);
+ assert.deepEqual(get('TW','CA','Electronic Travel Authority').options,['pending']);
+ assert.deepEqual(get('TW','CA','Electronic Travel Authority',{'s19:CA:TW':'yes'}).options,['free']);
+ assert.deepEqual(get('MD','IL','Electronic Travel Authorization').options,['pending']);
+ assert.deepEqual(get('MD','IL','Electronic Travel Authorization',{'s19:IL:MD':'yes'}).options,['free']);
 });

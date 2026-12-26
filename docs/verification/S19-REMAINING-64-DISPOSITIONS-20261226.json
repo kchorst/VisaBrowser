@@ -1,0 +1,806 @@
+[
+  {
+    "destination": "PK",
+    "passport": "AO",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "BB",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "BS",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "BW",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "CR",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "GH",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "GM",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "LC",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "MC",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "RW",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "TT",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "PK",
+    "passport": "TZ",
+    "disposition": "classification_candidate",
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "NF",
+    "passport": "JP",
+    "disposition": "classification_candidate",
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "condition": "When entering from abroad, Australian immigration applies and non-citizens need an Australian visa in advance. These passports are eligible for ETA subclass 601. Domestic travel from the Australian mainland requires photographic government ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "NF",
+    "passport": "KR",
+    "disposition": "classification_candidate",
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "condition": "When entering from abroad, Australian immigration applies and non-citizens need an Australian visa in advance. These passports are eligible for ETA subclass 601. Domestic travel from the Australian mainland requires photographic government ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "NF",
+    "passport": "US",
+    "disposition": "classification_candidate",
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "condition": "When entering from abroad, Australian immigration applies and non-citizens need an Australian visa in advance. These passports are eligible for ETA subclass 601. Domestic travel from the Australian mainland requires photographic government ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "NF",
+    "passport": "IT",
+    "disposition": "classification_candidate",
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "condition": "When entering from abroad, Australian immigration applies. Italian and Norwegian citizens with valid national passports are eligible for eVisitor. Domestic travel from the Australian mainland requires government photographic ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "NF",
+    "passport": "NO",
+    "disposition": "classification_candidate",
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "condition": "When entering from abroad, Australian immigration applies. Italian and Norwegian citizens with valid national passports are eligible for eVisitor. Domestic travel from the Australian mainland requires government photographic ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "GG",
+    "passport": "CZ",
+    "disposition": "classification_candidate",
+    "official": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "condition": "Czechia is on the ETA-eligible list. Visits may be permitted for up to six months. Check the entry route and Common Travel Area exceptions; a valid recognized ETA or relevant immigration permission may satisfy the requirement. ETA is not a visa or assurance of admission.",
+    "routes": [
+      {
+        "title": "Destination/UK government guidance",
+        "url": "https://www.gov.uk/eta"
+      },
+      {
+        "title": "ETA exceptions",
+        "url": "https://www.gov.uk/eta/when-not-need-eta"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "IM",
+    "passport": "CZ",
+    "disposition": "classification_candidate",
+    "official": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "condition": "Czechia is on the ETA-eligible list. Visits may be permitted for up to six months. Check the entry route and Common Travel Area exceptions; a valid recognized ETA or relevant immigration permission may satisfy the requirement. ETA is not a visa or assurance of admission.",
+    "routes": [
+      {
+        "title": "Destination/UK government guidance",
+        "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/news/?altTemplate=ViewCategorisedNews&id=200906"
+      },
+      {
+        "title": "ETA exceptions",
+        "url": "https://www.gov.uk/eta/when-not-need-eta"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "JE",
+    "passport": "CZ",
+    "disposition": "classification_candidate",
+    "official": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "condition": "Czechia is on the ETA-eligible list. Visits may be permitted for up to six months. Check the entry route and Common Travel Area exceptions; a valid recognized ETA or relevant immigration permission may satisfy the requirement. ETA is not a visa or assurance of admission.",
+    "routes": [
+      {
+        "title": "Destination/UK government guidance",
+        "url": "https://www.gov.je/Travel/InformationAdvice/Visitors/Pages/GetETA.aspx"
+      },
+      {
+        "title": "ETA exceptions",
+        "url": "https://www.gov.uk/eta/when-not-need-eta"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "KN",
+    "passport": "CN",
+    "disposition": "classification_candidate",
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "condition": "All five were checked against the complete live official list of 67 visa-required nationalities and are not listed. The government eTA applies to non-exempt visitors. Confirm permitted stay and passport category; entry is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      },
+      {
+        "title": "China MFA ordinary-passport guidance",
+        "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/bmz_655327/sjchnws_657269/"
+      },
+      {
+        "title": "South Africa DIRCO travel information",
+        "url": "https://dirco.gov.za/bilateral-relations/"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "KN",
+    "passport": "CU",
+    "disposition": "classification_candidate",
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "condition": "All five were checked against the complete live official list of 67 visa-required nationalities and are not listed. The government eTA applies to non-exempt visitors. Confirm permitted stay and passport category; entry is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      },
+      {
+        "title": "China MFA ordinary-passport guidance",
+        "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/bmz_655327/sjchnws_657269/"
+      },
+      {
+        "title": "South Africa DIRCO travel information",
+        "url": "https://dirco.gov.za/bilateral-relations/"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "KN",
+    "passport": "MK",
+    "disposition": "classification_candidate",
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "condition": "All five were checked against the complete live official list of 67 visa-required nationalities and are not listed. The government eTA applies to non-exempt visitors. Confirm permitted stay and passport category; entry is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      },
+      {
+        "title": "China MFA ordinary-passport guidance",
+        "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/bmz_655327/sjchnws_657269/"
+      },
+      {
+        "title": "South Africa DIRCO travel information",
+        "url": "https://dirco.gov.za/bilateral-relations/"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "KN",
+    "passport": "VA",
+    "disposition": "classification_candidate",
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "condition": "All five were checked against the complete live official list of 67 visa-required nationalities and are not listed. The government eTA applies to non-exempt visitors. Confirm permitted stay and passport category; entry is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      },
+      {
+        "title": "China MFA ordinary-passport guidance",
+        "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/bmz_655327/sjchnws_657269/"
+      },
+      {
+        "title": "South Africa DIRCO travel information",
+        "url": "https://dirco.gov.za/bilateral-relations/"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "KN",
+    "passport": "ZA",
+    "disposition": "classification_candidate",
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "condition": "All five were checked against the complete live official list of 67 visa-required nationalities and are not listed. The government eTA applies to non-exempt visitors. Confirm permitted stay and passport category; entry is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      },
+      {
+        "title": "China MFA ordinary-passport guidance",
+        "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/bmz_655327/sjchnws_657269/"
+      },
+      {
+        "title": "South Africa DIRCO travel information",
+        "url": "https://dirco.gov.za/bilateral-relations/"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "MA",
+    "passport": "GH",
+    "disposition": "classification_candidate",
+    "official": "https://passport.mfa.gov.gh/visa-free-countries",
+    "condition": "Ghana MFA lists the ordinary-passport waiver with a required free ETA. Confirm the current route, permitted stay and documentation with Moroccan authorities; the live Accès Maroc eligibility form produced a technical error during this review.",
+    "routes": [
+      {
+        "title": "Morocco official eligibility portal",
+        "url": "https://www.acces-maroc.ma/"
+      },
+      {
+        "title": "2026 African Development Bank visa openness report",
+        "url": "https://vcda.afdb.org/system/files/report/2026AVOI-final_R10dec26.pdf#page=40"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "SA",
+    "passport": "GB",
+    "disposition": "classification_candidate",
+    "official": "https://visa.visitsaudi.com/Home/TermsConditions?googsrc=ai-uk",
+    "condition": "Saudi Ministry of Tourism lists United Kingdom citizens as eligible for tourist eVisa. British citizen passport holders may also use other authorization routes under current UK guidance. Check current route, conditions, authorized stay and insurance; Hajj requires a separate visa.",
+    "routes": [
+      {
+        "title": "UK official Saudi entry information",
+        "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/entry-requirements"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "SO",
+    "passport": "KW",
+    "disposition": "classification_candidate",
+    "official": "https://www.immigration.gov.so/news/somalia-launches-e-visa-etas-system",
+    "condition": "Federal Somalia immigration requires foreign nationals to obtain online entry authorization in advance from 1 September 2025. This is an eVisa/ETAS, not a visa waiver. Verify the exact destination, port and jurisdiction, as Somaliland maintains separate entry arrangements. Check current security advice independently.",
+    "routes": [
+      {
+        "title": "Official ETAS portal",
+        "url": "https://etas.gov.so/"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "MX",
+    "passport": "UA",
+    "disposition": "classification_candidate",
+    "official": "https://embamex.sre.gob.mx/ucrania/index.php/servicios-consulares/visa-electronica",
+    "condition": "Ukrainian ordinary passport holders require a visa unless independently exempt. The SAE is available for qualifying travel by air only; confirm airline participation and obtain a consular visa for land or sea entry when no exemption applies. The stay is determined at admission.",
+    "routes": [
+      {
+        "title": "Mexican Embassy in Japan visa information",
+        "url": "https://embamex.sre.gob.mx/japon/index.php/en/visas-en"
+      },
+      {
+        "title": "Mexican SAE portal",
+        "url": "https://www.inm.gob.mx/sae/publico/solicitud.html"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "AS",
+    "passport": "TW",
+    "disposition": "classification_candidate",
+    "official": "https://legalaffairs.as.gov/visitor-visa-home",
+    "condition": "Taiwan passport holders qualifying for the US Visa Waiver Program may apply online for the separate American Samoa 30-day nonextendable permit; passport without national ID number requires locally sponsored permit unless another qualifying route applies. Taiwan consular guidance confirms this distinction. A qualifying short cruise visit may have separate transit procedures. Do not use ESTA alone.",
+    "routes": [
+      {
+        "title": "30-day visitor permit",
+        "url": "https://legalaffairs.as.gov/usvisa30day"
+      },
+      {
+        "title": "Taiwan consular travel advice",
+        "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-284-cd545-02-1.html"
+      }
+    ],
+    "verification": null
+  },
+  {
+    "destination": "IL",
+    "passport": "MD",
+    "disposition": "conditional",
+    "official": "https://embassies.gov.il/kishinev/en/services/foreign-citizens/application-eta-il-approval",
+    "condition": "Moldovan nationals with biometric passports may use ETA-IL for visa-exempt short visits; non-biometric passport holders need a tourist visa in advance. Check the passport type and admission conditions.",
+    "routes": [
+      {
+        "title": "PIBA ETA-IL help centre",
+        "url": "https://israel-entry.piba.gov.il/get-help"
+      }
+    ],
+    "verification": "Do you hold a biometric Moldovan national passport?"
+  },
+  {
+    "destination": "CA",
+    "passport": "TW",
+    "disposition": "conditional",
+    "official": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "condition": "Taiwanese travelers with an ordinary passport issued by Taiwan MFA containing personal identification number are visa exempt, but require eTA for arrival by air. Other Taiwanese passports require a visa. Verify travel route and specific passport conditions.",
+    "routes": [
+      {
+        "title": "IRCC official eligibility checker",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html"
+      }
+    ],
+    "verification": "Does your ordinary Taiwan MFA passport contain your personal identification number?"
+  },
+  {
+    "destination": "KE",
+    "passport": "AF",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "KE",
+    "passport": "AM",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "KE",
+    "passport": "AZ",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "KE",
+    "passport": "BNO",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "General eTA rule and statutory exemptions verified. Exact eligibility/recognition of this passport category not established; consult Kenyan immigration before travel."
+  },
+  {
+    "destination": "NZ",
+    "passport": "BNO",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Hong Kong resident travelling on BNO passport; alternative qualifying British non-citizen permanent UK residency route must be confirmed separately."
+  },
+  {
+    "destination": "LK",
+    "passport": "BOC",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://www.eta.gov.lk/slvisa/",
+    "condition": "General advance ETA tourist visa rule verified, but exact recognition and application eligibility for this passport/document category not established; no free-fee or ordinary UK equivalence inferred."
+  },
+  {
+    "destination": "KR",
+    "passport": "BOTC",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://www.gov.uk/foreign-travel-advice/south-korea/entry-requirements",
+    "condition": "British government guidance explicitly limited to full British citizen passports; BOTC eligibility unverified."
+  },
+  {
+    "destination": "LK",
+    "passport": "BOTC",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://www.eta.gov.lk/slvisa/",
+    "condition": "General advance ETA tourist visa rule verified, but exact recognition and application eligibility for this passport/document category not established; no free-fee or ordinary UK equivalence inferred."
+  },
+  {
+    "destination": "MA",
+    "passport": "CG",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://vcda.afdb.org/system/files/report/2026AVOI-final_R10dec26.pdf#page=40",
+    "condition": "2026 AfDB report indicates Congo/Guinea still need AEVM and Mali recently exempted. Moroccan live checker returned technical error twice; exact route not promoted without destination confirmation."
+  },
+  {
+    "destination": "IL",
+    "passport": "DE",
+    "disposition": "retain_existing_conditional",
+    "official": "https://israel-entry.piba.gov.il/learn-about",
+    "condition": "Were you born in 1928 or later?"
+  },
+  {
+    "destination": "NZ",
+    "passport": "EE",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Estonian citizens only."
+  },
+  {
+    "destination": "IL",
+    "passport": "GB",
+    "disposition": "retain_existing_conditional",
+    "official": "https://israel-entry.piba.gov.il/learn-about",
+    "condition": "Do you hold a full British citizen passport?"
+  },
+  {
+    "destination": "NZ",
+    "passport": "GB",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: UK citizens and other British passport holders who have permanent right of residence in UK; up to six months if qualifying."
+  },
+  {
+    "destination": "MA",
+    "passport": "GN",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://vcda.afdb.org/system/files/report/2026AVOI-final_R10dec26.pdf#page=40",
+    "condition": "2026 AfDB report indicates Congo/Guinea still need AEVM and Mali recently exempted. Moroccan live checker returned technical error twice; exact route not promoted without destination confirmation."
+  },
+  {
+    "destination": "NZ",
+    "passport": "GR",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Greek passport issued on or after 1 January 2006."
+  },
+  {
+    "destination": "KE",
+    "passport": "IQ",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "KE",
+    "passport": "KP",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "KE",
+    "passport": "LB",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "NZ",
+    "passport": "LT",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Lithuanian citizens only."
+  },
+  {
+    "destination": "NZ",
+    "passport": "LV",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Latvian citizens only."
+  },
+  {
+    "destination": "KE",
+    "passport": "LY",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "MA",
+    "passport": "ML",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://vcda.afdb.org/system/files/report/2026AVOI-final_R10dec26.pdf#page=40",
+    "condition": "2026 AfDB report indicates Congo/Guinea still need AEVM and Mali recently exempted. Moroccan live checker returned technical error twice; exact route not promoted without destination confirmation."
+  },
+  {
+    "destination": "NZ",
+    "passport": "MO",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Macau resident travelling on MSAR passport."
+  },
+  {
+    "destination": "KE",
+    "passport": "PS",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "General eTA rule and statutory exemptions verified. Exact eligibility/recognition of this passport category not established; consult Kenyan immigration before travel."
+  },
+  {
+    "destination": "LK",
+    "passport": "PS",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://www.eta.gov.lk/slvisa/",
+    "condition": "General advance ETA tourist visa rule verified, but exact recognition and application eligibility for this passport/document category not established; no free-fee or ordinary UK equivalence inferred."
+  },
+  {
+    "destination": "SY",
+    "passport": "PS",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://www.mofa.pna.ps/",
+    "condition": "Contemporary reporting quotes Palestinian embassy saying ordinary Palestinian passports need prior approval, with Syrian travel document exception. Direct current official statement not independently captured; retain pending."
+  },
+  {
+    "destination": "NZ",
+    "passport": "PT",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Portuguese passport holder with permanent right to live in Portugal."
+  },
+  {
+    "destination": "KE",
+    "passport": "SY",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "KE",
+    "passport": "TJ",
+    "disposition": "retain_existing_conditional",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "Have Kenyan immigration authorities confirmed that your passport is eligible for the ordinary eTA route without additional authorization?"
+  },
+  {
+    "destination": "NZ",
+    "passport": "TW",
+    "disposition": "retain_existing_conditional",
+    "official": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+    "condition": "Does your passport and residence status meet this condition: Taiwan permanent resident travelling on Taiwan passport containing personal identity number."
+  },
+  {
+    "destination": "IL",
+    "passport": "VA",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://www.gov.il/en/departments/dynamiccollectors/ashrotzarim",
+    "condition": "Israeli government historic tourist visa table lists Holy See national passports as visa-required, in conflict with captured ETA label; current passport-specific confirmation required."
+  },
+  {
+    "destination": "KE",
+    "passport": "XK",
+    "disposition": "hold_for_specific_evidence",
+    "official": "https://etakenya.go.ke/general-information",
+    "condition": "General eTA rule and statutory exemptions verified. Exact eligibility/recognition of this passport category not established; consult Kenyan immigration before travel."
+  }
+]

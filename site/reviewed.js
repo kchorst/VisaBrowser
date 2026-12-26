@@ -2063,6 +2063,351 @@ export const refreshGroupEvidence = [
     "labelsByPassport": {
       "SO": "Admission restricted"
     }
+  },
+  {
+    "destination": "PK",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://dgip.gov.pk/visa/categories.php",
+    "flags": [
+      "Obtain an approved Pakistan tourist visa or eligible prior-arrival authorization before travel"
+    ],
+    "condition": "Pakistan immigration lists all twelve nationalities for eVisa. Apply using the official online visa system; check current eligibility for the Visa Prior to Arrival category, required documents, fee and permitted stay. Electronic authorization is not visa-free admission.",
+    "routes": [
+      {
+        "title": "Pakistan Online Visa System",
+        "url": "https://visa.nadra.gov.pk/"
+      },
+      {
+        "title": "Pakistan MFA VPA announcement",
+        "url": "https://mofa.gov.pk/press-releases/the-pakistani-government-has-launched-the-visa-prior-to-arrival-vpa-category?mission=brussels-belgium"
+      }
+    ],
+    "labelsByPassport": {
+      "AO": "Electronic Travel Authorization",
+      "BB": "Electronic Travel Authorization",
+      "BS": "Electronic Travel Authorization",
+      "BW": "Electronic Travel Authorization",
+      "CR": "Electronic Travel Authorization",
+      "GH": "Electronic Travel Authorization",
+      "GM": "Electronic Travel Authorization",
+      "LC": "Electronic Travel Authorization",
+      "MC": "Electronic Travel Authorization",
+      "RW": "Electronic Travel Authorization",
+      "TT": "Electronic Travel Authorization",
+      "TZ": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "NF",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+    "flags": [
+      "Obtain Australian ETA subclass 601 visa before travel from outside Australia"
+    ],
+    "condition": "When entering from abroad, Australian immigration applies and non-citizens need an Australian visa in advance. These passports are eligible for ETA subclass 601. Domestic travel from the Australian mainland requires photographic government ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "labelsByPassport": {
+      "JP": "Electronic Travel Authority",
+      "KR": "Electronic Travel Authority",
+      "US": "Electronic Travel Authority"
+    }
+  },
+  {
+    "destination": "NF",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "flags": [
+      "Obtain Australian eVisitor subclass 651 visa before entering from abroad"
+    ],
+    "condition": "When entering from abroad, Australian immigration applies. Italian and Norwegian citizens with valid national passports are eligible for eVisitor. Domestic travel from the Australian mainland requires government photographic ID, not a separate passport or visa.",
+    "routes": [
+      {
+        "title": "Norfolk Island government travel information",
+        "url": "https://www.infrastructure.gov.au/territories-regions-cities/territories/norfolk-island/travel-information"
+      },
+      {
+        "title": "Australian AIP immigration instructions",
+        "url": "https://www.airservicesaustralia.com/aip/current/aip/complete_03SEP2026.pdf#page=96"
+      }
+    ],
+    "labelsByPassport": {
+      "IT": "eVisitor",
+      "NO": "eVisitor"
+    }
+  },
+  {
+    "destination": "GG",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "flags": [
+      "Get an approved UK/Crown Dependencies ETA before travel if required"
+    ],
+    "condition": "Czechia is on the ETA-eligible list. Visits may be permitted for up to six months. Check the entry route and Common Travel Area exceptions; a valid recognized ETA or relevant immigration permission may satisfy the requirement. ETA is not a visa or assurance of admission.",
+    "routes": [
+      {
+        "title": "Destination/UK government guidance",
+        "url": "https://www.gov.uk/eta"
+      },
+      {
+        "title": "ETA exceptions",
+        "url": "https://www.gov.uk/eta/when-not-need-eta"
+      }
+    ],
+    "labelsByPassport": {
+      "CZ": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "IM",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "flags": [
+      "Get an approved UK/Crown Dependencies ETA before travel if required"
+    ],
+    "condition": "Czechia is on the ETA-eligible list. Visits may be permitted for up to six months. Check the entry route and Common Travel Area exceptions; a valid recognized ETA or relevant immigration permission may satisfy the requirement. ETA is not a visa or assurance of admission.",
+    "routes": [
+      {
+        "title": "Destination/UK government guidance",
+        "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/news/?altTemplate=ViewCategorisedNews&id=200906"
+      },
+      {
+        "title": "ETA exceptions",
+        "url": "https://www.gov.uk/eta/when-not-need-eta"
+      }
+    ],
+    "labelsByPassport": {
+      "CZ": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "JE",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+    "flags": [
+      "Get an approved UK/Crown Dependencies ETA before travel if required"
+    ],
+    "condition": "Czechia is on the ETA-eligible list. Visits may be permitted for up to six months. Check the entry route and Common Travel Area exceptions; a valid recognized ETA or relevant immigration permission may satisfy the requirement. ETA is not a visa or assurance of admission.",
+    "routes": [
+      {
+        "title": "Destination/UK government guidance",
+        "url": "https://www.gov.je/Travel/InformationAdvice/Visitors/Pages/GetETA.aspx"
+      },
+      {
+        "title": "ETA exceptions",
+        "url": "https://www.gov.uk/eta/when-not-need-eta"
+      }
+    ],
+    "labelsByPassport": {
+      "CZ": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "KN",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+    "flags": [
+      "Obtain Saint Kitts and Nevis eTA before travel unless exempt"
+    ],
+    "condition": "All five were checked against the complete live official list of 67 visa-required nationalities and are not listed. The government eTA applies to non-exempt visitors. Confirm permitted stay and passport category; entry is decided at the border.",
+    "routes": [
+      {
+        "title": "Government e-Border entry guidance",
+        "url": "https://technology.gov.kn/portfolio/kn-travel-2/"
+      },
+      {
+        "title": "China MFA ordinary-passport guidance",
+        "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/bmz_655327/sjchnws_657269/"
+      },
+      {
+        "title": "South Africa DIRCO travel information",
+        "url": "https://dirco.gov.za/bilateral-relations/"
+      }
+    ],
+    "labelsByPassport": {
+      "CN": "Electronic Travel Authorisation",
+      "CU": "Electronic Travel Authorisation",
+      "MK": "Electronic Travel Authorisation",
+      "VA": "Electronic Travel Authorisation",
+      "ZA": "Electronic Travel Authorisation"
+    }
+  },
+  {
+    "destination": "MA",
+    "options": [
+      "free"
+    ],
+    "official": "https://passport.mfa.gov.gh/visa-free-countries",
+    "flags": [
+      "Obtain free Morocco electronic travel authorization (AEVM) before travel"
+    ],
+    "condition": "Ghana MFA lists the ordinary-passport waiver with a required free ETA. Confirm the current route, permitted stay and documentation with Moroccan authorities; the live Accès Maroc eligibility form produced a technical error during this review.",
+    "routes": [
+      {
+        "title": "Morocco official eligibility portal",
+        "url": "https://www.acces-maroc.ma/"
+      },
+      {
+        "title": "2026 African Development Bank visa openness report",
+        "url": "https://vcda.afdb.org/system/files/report/2026AVOI-final_R10dec26.pdf#page=40"
+      }
+    ],
+    "labelsByPassport": {
+      "GH": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "SA",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://visa.visitsaudi.com/Home/TermsConditions?googsrc=ai-uk",
+    "flags": [
+      "Check current tourist eVisa or electronic authorization route before travel"
+    ],
+    "condition": "Saudi Ministry of Tourism lists United Kingdom citizens as eligible for tourist eVisa. British citizen passport holders may also use other authorization routes under current UK guidance. Check current route, conditions, authorized stay and insurance; Hajj requires a separate visa.",
+    "routes": [
+      {
+        "title": "UK official Saudi entry information",
+        "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia/entry-requirements"
+      }
+    ],
+    "labelsByPassport": {
+      "GB": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "SO",
+    "options": [
+      "evisa"
+    ],
+    "official": "https://www.immigration.gov.so/news/somalia-launches-e-visa-etas-system",
+    "flags": [
+      "Obtain Somalia electronic entry authorization before departure"
+    ],
+    "condition": "Federal Somalia immigration requires foreign nationals to obtain online entry authorization in advance from 1 September 2025. This is an eVisa/ETAS, not a visa waiver. Verify the exact destination, port and jurisdiction, as Somaliland maintains separate entry arrangements. Check current security advice independently.",
+    "routes": [
+      {
+        "title": "Official ETAS portal",
+        "url": "https://etas.gov.so/"
+      }
+    ],
+    "labelsByPassport": {
+      "KW": "Electronic travel Authorisation"
+    }
+  },
+  {
+    "destination": "MX",
+    "options": [
+      "evisa",
+      "advance"
+    ],
+    "official": "https://embamex.sre.gob.mx/ucrania/index.php/servicios-consulares/visa-electronica",
+    "flags": [
+      "Obtain Mexican SAE electronic authorization before flying, or an appropriate visa for other arrival routes"
+    ],
+    "condition": "Ukrainian ordinary passport holders require a visa unless independently exempt. The SAE is available for qualifying travel by air only; confirm airline participation and obtain a consular visa for land or sea entry when no exemption applies. The stay is determined at admission.",
+    "routes": [
+      {
+        "title": "Mexican Embassy in Japan visa information",
+        "url": "https://embamex.sre.gob.mx/japon/index.php/en/visas-en"
+      },
+      {
+        "title": "Mexican SAE portal",
+        "url": "https://www.inm.gob.mx/sae/publico/solicitud.html"
+      }
+    ],
+    "labelsByPassport": {
+      "UA": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "AS",
+    "options": [
+      "advance"
+    ],
+    "official": "https://legalaffairs.as.gov/visitor-visa-home",
+    "flags": [
+      "Obtain the applicable American Samoa visitor permit in advance"
+    ],
+    "condition": "Taiwan passport holders qualifying for the US Visa Waiver Program may apply online for the separate American Samoa 30-day nonextendable permit; passport without national ID number requires locally sponsored permit unless another qualifying route applies. Taiwan consular guidance confirms this distinction. A qualifying short cruise visit may have separate transit procedures. Do not use ESTA alone.",
+    "routes": [
+      {
+        "title": "30-day visitor permit",
+        "url": "https://legalaffairs.as.gov/usvisa30day"
+      },
+      {
+        "title": "Taiwan consular travel advice",
+        "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-284-cd545-02-1.html"
+      }
+    ],
+    "labelsByPassport": {
+      "TW": "Electronic Travel Authorization"
+    }
+  },
+  {
+    "destination": "IL",
+    "options": [
+      "free"
+    ],
+    "official": "https://embassies.gov.il/kishinev/en/services/foreign-citizens/application-eta-il-approval",
+    "flags": [
+      "Obtain approved ETA-IL before travel"
+    ],
+    "condition": "Moldovan nationals with biometric passports may use ETA-IL for visa-exempt short visits; non-biometric passport holders need a tourist visa in advance. Check the passport type and admission conditions.",
+    "routes": [
+      {
+        "title": "PIBA ETA-IL help centre",
+        "url": "https://israel-entry.piba.gov.il/get-help"
+      }
+    ],
+    "labelsByPassport": {
+      "MD": "Electronic Travel Authorization"
+    },
+    "verify": "Do you hold a biometric Moldovan national passport?"
+  },
+  {
+    "destination": "CA",
+    "options": [
+      "free"
+    ],
+    "official": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+    "flags": [
+      "Obtain Canadian eTA before flying if required"
+    ],
+    "condition": "Taiwanese travelers with an ordinary passport issued by Taiwan MFA containing personal identification number are visa exempt, but require eTA for arrival by air. Other Taiwanese passports require a visa. Verify travel route and specific passport conditions.",
+    "routes": [
+      {
+        "title": "IRCC official eligibility checker",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html"
+      }
+    ],
+    "labelsByPassport": {
+      "TW": "Electronic Travel Authority"
+    },
+    "verify": "Does your ordinary Taiwan MFA passport contain your personal identification number?"
   }
 ];
 
