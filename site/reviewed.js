@@ -3349,7 +3349,725 @@ const ghanaEvisaResult = {
   "viaDocument": false
 };
 const ghanaEvisaEvidence = [{"passport":"AD","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"AF","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"AM","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"AR","new":{"options":["evisa"],"notes":["International Certificate of Vaccination or Prophylaxis required."],"flags":["Health documentation"],"sourceText":"eVisa"},"extra":[]},{"passport":"AT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"AZ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BA","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BD","new":{"options":["evisa"],"sourceText":"eVisa required"},"extra":[]},{"passport":"BE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"BG","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"BH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"BY","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"BZ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CH","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"CL","new":{"options":["evisa"],"notes":["International Certificate of Vaccination or Prophylaxis required."],"flags":["Health documentation"],"sourceText":"eVisa"},"extra":[]},{"passport":"CO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CR","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CU","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CY","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"CZ","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"DO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"EC","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"EE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"ES","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"FI","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"FJ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"FM","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"GE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"GR","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"GT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"HN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"HT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"HU","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"ID","new":{"options":["evisa"],"notes":["Visa on arrival or an emergency entry visa may be obtained."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"IE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"IN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"IS","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"IT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"KG","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"KH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"KI","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"KP","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"KZ","new":{"options":["evisa"],"notes":["Pre-arranged emergency visa can be picked up on arrival."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"LA","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"LI","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"LK","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"LT","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"LU","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"LV","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MC","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"ME","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MH","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MK","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MM","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"MN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"MO","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"MT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"MX","new":{"options":["evisa"],"stay":"30 days","sourceText":"eVisa"},"extra":[]},{"passport":"NI","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"NL","new":{"options":["evisa"],"notes":["Pre-approved visa can be picked up on arrival."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"NO","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"NP","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"NR","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"OM","new":{"options":["evisa"],"stay":"30 days","sourceText":"eVisa"},"extra":[]},{"passport":"PE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"PG","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"PL","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PT","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PW","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"PY","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"QA","new":{"options":["evisa"],"notes":["Pre-arranged visa can be picked up on arrival."],"sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"RS","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SA","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"SB","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SE","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SK","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SM","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"SR","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"SV","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"SY","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TH","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TJ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TL","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TO","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"TR","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"TV","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"UY","new":{"options":["evisa"],"notes":["International Certificate of Vaccination or Prophylaxis required.","Multiple entry visa valid for 1 year from date of issue upon arrival into Ghana is mandatory."],"flags":["Health documentation"],"entry":"See the source notes for the entry window or single- and multiple-entry terms.","sourceText":"eVisa"},"extra":["Earlier source mentions special or pre-arranged issuance on arrival; the live official checker directs this nationality to eVisa. Confirm any exceptional arrival route independently."]},{"passport":"UZ","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"VA","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"VE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"VN","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"VU","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"WS","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"XK","new":{"options":["evisa"],"stay":"90 days","sourceText":"eVisa"},"extra":[]},{"passport":"YE","new":{"options":["evisa"],"sourceText":"eVisa"},"extra":[]},{"passport":"AE","new":{"options":["evisa"],"notes":["According to IATA, UAE citizens can no longer obtain a visa on arrival."],"stay":"30 days","sourceText":"eVisa"},"extra":["Earlier Ghana MFA guidance listed a paid arrival visa for UAE citizens. The current Ghana immigration eligibility checker specifically directs UAE citizens to the eVisa route. Do not rely on arrival issuance without separate official authorization."]}];
-export const rawPriorityEvidence = [...rawPriorityInitialEvidence, ...ghanaEvisaEvidence.map(({passport,new: raw,extra}) => ({passport,destination:"GH",new:raw,result:{...ghanaEvisaResult,notes:[...ghanaEvisaResult.notes,...extra]},expires:null,verify:null}))];
+const rawFinalStatusEvidence = [
+  {
+    "passport": "ER",
+    "destination": "AF",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.",
+        "e-Visa : Visitors must arrive at Kabul International (KBL)."
+      ],
+      "condition": "e-Visa : Visitors must arrive at Kabul International (KBL).",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://embassy.mfa.gov.af/en/visa/",
+      "condition": "Complete the application and arrange issuance through the embassy or consulate before travel. The online application form is not evidence of an electronically issued visa for this passport.",
+      "notes": [
+        "Complete the application and arrange issuance through the embassy or consulate before travel. The online application form is not evidence of an electronically issued visa for this passport."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://mfa.gov.af/en/page/38999"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "AL",
+    "destination": "CF",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://paris.diplomatie.gouv.cf/services/24/visa-court-sejour/",
+      "condition": "Arrange an approved visa before departure through the appropriate consulate. The short-stay application requires consular processing; electronic issuance for Albanian passports was not established.",
+      "notes": [
+        "Arrange an approved visa before departure through the appropriate consulate. The short-stay application requires consular processing; electronic issuance for Albanian passports was not established."
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "AL",
+    "destination": "CG",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://us.ambacongo.org/en/consular-services/visa/",
+      "condition": "Arrange the visa with the consulate responsible for your place of residence before departure. A government proposal for electronic issuance does not establish a currently operational passport-specific eVisa route.",
+      "notes": [
+        "Arrange the visa with the consulate responsible for your place of residence before departure. A government proposal for electronic issuance does not establish a currently operational passport-specific eVisa route."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.primature.gouv.cg/wp-content/uploads/2026/10/COMPTE-RENDU-DU-CONSEIL-DES-MINISTRES-DU-MERCREDI-14-OCTOBRE-2026.pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "PS",
+    "destination": "CG",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://us.ambacongo.org/en/consular-services/visa/",
+      "condition": "Arrange the visa with the consulate responsible for your place of residence before departure. A government proposal for electronic issuance does not establish a currently operational passport-specific eVisa route.",
+      "notes": [
+        "Arrange the visa with the consulate responsible for your place of residence before departure. A government proposal for electronic issuance does not establish a currently operational passport-specific eVisa route."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.primature.gouv.cg/wp-content/uploads/2026/10/COMPTE-RENDU-DU-CONSEIL-DES-MINISTRES-DU-MERCREDI-14-OCTOBRE-2026.pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "RU",
+    "destination": "CG",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://us.ambacongo.org/en/consular-services/visa/",
+      "condition": "Arrange the visa with the consulate responsible for your place of residence before departure. A government proposal for electronic issuance does not establish a currently operational passport-specific eVisa route.",
+      "notes": [
+        "Arrange the visa with the consulate responsible for your place of residence before departure. A government proposal for electronic issuance does not establish a currently operational passport-specific eVisa route."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.primature.gouv.cg/wp-content/uploads/2026/10/COMPTE-RENDU-DU-CONSEIL-DES-MINISTRES-DU-MERCREDI-14-OCTOBRE-2026.pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "PA",
+    "destination": "CU",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Can be extended up to 180 days"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://evisacuba.cu/en/inicio",
+      "condition": "Cuba has a tourist eVisa system, but the specific visa requirement and online eligibility for an ordinary Panama passport were not confirmed. Consult the responsible Cuban consulate, including for arrival by sea.",
+      "notes": [
+        "Cuba has a tourist eVisa system, but the specific visa requirement and online eligibility for an ordinary Panama passport were not confirmed. Consult the responsible Cuban consulate, including for arrival by sea."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "IR",
+    "destination": "CV",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Since November 4, 2026, new regulations have allowed nationals of 91 countries and territories to apply for a visa to Cape Verde online, without reinstating visas on arrival(including Iran). At the same time, the country's airport security fee has increased from 3,400 to 4,400 Cape Verdean escudos, approximately $44, with the new rate now reflected on the official EASE"
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "90 days",
+      "fee": "$44",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gov.cv/en/paises-com-visto-obrigatorio-para-cabo-verde",
+      "condition": "Iran is listed among passports requiring a visa before travel. Check with the responsible embassy or consulate and complete any required registration; the newer digital request provisions do not establish eligibility for issuance on arrival.",
+      "notes": [
+        "Iran is listed among passports requiring a visa before travel. Check with the responsible embassy or consulate and complete any required registration; the newer digital request provisions do not establish eligibility for issuance on arrival."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://boe.incv.cv/Bulletins/View/114435"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "GB",
+    "destination": "DJ",
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.evisa.gouv.dj/applicant-api/",
+      "condition": "Obtain the electronic visa before travel. UK travel guidance also mentions airport issuance, but Djibouti describes the eVisa as replacing entry-point issuance; check directly before relying on arrival arrangements.",
+      "notes": [
+        "Obtain the electronic visa before travel. UK travel guidance also mentions airport issuance, but Djibouti describes the eVisa as replacing entry-point issuance; check directly before relying on arrival arrangements."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.gov.uk/foreign-travel-advice/djibouti/entry-requirements"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "LY",
+    "destination": "EC",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.cancilleria.gob.ec/suecia/2026/10/19/670/",
+      "condition": "Libya is on the visa-required list. The ministry describes online visa processing; secure authorization before departure and check the issued conditions.",
+      "notes": [
+        "Libya is on the visa-required list. The ministry describes online visa processing; secure authorization before departure and check the issued conditions."
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "TW",
+    "destination": "ID",
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "An e-Visa can be applied for through the official website https://evisa.imigrasi.go.id/"
+      ],
+      "stay": "30 days",
+      "sourceText": "e-Visa / Visa on arrival"
+    },
+    "result": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "official": "https://kanwilsultra.imigrasi.go.id/wna/daftar-subjek-voa-bvk-calling-visa",
+      "condition": "Taiwan is on the visa-on-arrival eligibility list. Check the approved entry point and use the official electronic visa-on-arrival application or arrange issuance at an eligible arrival point.",
+      "notes": [
+        "Taiwan is on the visa-on-arrival eligibility list. Check the approved entry point and use the official electronic visa-on-arrival application or arrange issuance at an eligible arrival point."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://evisa.imigrasi.go.id/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "KZ",
+    "destination": "IL",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://embassies.gov.il/kazakhstan/en/services/foreign-citizens/entry-visa-visiting-or-touring-israel",
+      "condition": "Apply for the B/2 tourist visa online and obtain approval before departure. Follow any required appointment or supporting-document instructions.",
+      "notes": [
+        "Apply for the B/2 tourist visa online and obtain approval before departure. Follow any required appointment or supporting-document instructions."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://embassies.gov.il/singapore/en/announcements/notice-regarding-b-2-tourist-visa-application-evisa"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "RU",
+    "destination": "KW",
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Visa regime was simplified in November 2026"
+      ],
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://kuwaitvisa.moi.gov.kw/",
+      "condition": "An expanded electronic or arrival visa route has been reported, but the current passport-specific destination-authority eligibility could not be verified. Confirm before relying on either route.",
+      "notes": [
+        "An expanded electronic or arrival visa route has been reported, but the current passport-specific destination-authority eligibility could not be verified. Confirm before relying on either route."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "IR",
+    "destination": "PH",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "59 Days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://evisa.gov.ph/visa-policy",
+      "condition": "The Philippines announced expansion of eVisa processing to Tehran; the place of application does not by itself establish eligibility for every Iranian passport. Obtain confirmation and approval before travel.",
+      "notes": [
+        "The Philippines announced expansion of eVisa processing to Tehran; the place of application does not by itself establish eligibility for every Iranian passport. Obtain confirmation and approval before travel."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.cab.gov.ph/announcements?args%5B0%5D=37174a296a2edfa387abd1bcc1688d89&element=f85c494b-2b32-4109-b8c1-083cca2b7db6&format=raw&item_id=3947&method=download&task=callelement"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": "Have you confirmed eligibility for an electronic tourist visa through the Philippine Embassy in Tehran or another participating post?"
+  },
+  {
+    "passport": "RS",
+    "destination": "PH",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Single-entry and multiple-entry (6-month or 1-year) options are available."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa",
+        "advance"
+      ],
+      "official": "https://mfa.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/philippines",
+      "condition": "Serbian citizens need a visa; Serbian foreign ministry guidance identifies both the electronic tourist visa and consular application in Belgrade. Obtain approval before departure and complete required eTravel registration.",
+      "notes": [
+        "Serbian citizens need a visa; Serbian foreign ministry guidance identifies both the electronic tourist visa and consular application in Belgrade. Obtain approval before departure and complete required eTravel registration."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://evisa.gov.ph"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "GY",
+    "destination": "SA",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "eVisa and VoA allowed as of October 2026."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://visa.visitsaudi.com/Home/TermsConditions",
+      "condition": "Guyana is included in the official tourist eVisa nationality list. Obtain the visa online before departure; arrival issuance was not independently confirmed.",
+      "notes": [
+        "Guyana is included in the official tourist eVisa nationality list. Obtain the visa online before departure; arrival issuance was not independently confirmed."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://visa.visitsaudi.com/?lang=en"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "JP",
+    "destination": "SB",
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Visitors may obtain a permit valid for 3 months within any 1-year period on arrival."
+      ],
+      "stay": "3 months",
+      "sourceText": "eVisa / Visitor's Permit on arrival"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://solomons.gov.sb/immigration-briefs-diplomatic-corps-on-new-border-management-and-e-visa-system/",
+      "condition": "The government describes pre-travel electronic approval for noncitizens, alongside existing concessions. Confirm the current passport-specific concession and receive the required authorization before boarding; do not assume arrival issuance.",
+      "notes": [
+        "The government describes pre-travel electronic approval for noncitizens, alongside existing concessions. Confirm the current passport-specific concession and receive the required authorization before boarding; do not assume arrival issuance."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://immigration.gov.sb/wp-content/uploads/2025/06/Countries-with-Concessional-Entry-Arrangement.pdf"
+        }
+      ],
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "KR",
+    "destination": "SB",
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Visitors may obtain a permit valid for 3 months within any 1-year period on arrival."
+      ],
+      "stay": "3 months",
+      "sourceText": "eVisa / Visitor's Permit on arrival"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://solomons.gov.sb/immigration-briefs-diplomatic-corps-on-new-border-management-and-e-visa-system/",
+      "condition": "The government describes pre-travel electronic approval for noncitizens, alongside existing concessions. Confirm the current passport-specific concession and receive the required authorization before boarding; do not assume arrival issuance.",
+      "notes": [
+        "The government describes pre-travel electronic approval for noncitizens, alongside existing concessions. Confirm the current passport-specific concession and receive the required authorization before boarding; do not assume arrival issuance."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://immigration.gov.sb/wp-content/uploads/2025/06/Countries-with-Concessional-Entry-Arrangement.pdf"
+        }
+      ],
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "CA",
+    "destination": "SY",
+    "new": {
+      "options": [
+        "arrival"
+      ],
+      "notes": [
+        "The Canadian government advises its citizens not to visit Syria due to the ongoing armed conflict, terrorism, criminality, arbitrary detention, torture and forced disappearance.",
+        "Canadians that were born in Algeria, Jordan, Lebanon, Mauritania, Morocco, Somalia, Sudan, Syria, Tunisia, Yemen or GCC member state do not need a visa.",
+        "Canadians of Syrian origin don't need a visa, they must have a proof.",
+        "Canadians with a residence permit issued by GCC member state or Lebanon, can obtain a visa upon arrival. They must have a valid address in Syria, a contact number and sufficient funds to cover their stay.",
+        "Nationals of countries without any Syrian representation can obtain a visa on arrival.",
+        "Syria Visa Fees is 100 USD for Tourism duration of 1 month single entry."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "stay": "30 days",
+      "fee": "100 USD",
+      "condition": "Canadians of Syrian origin don't need a visa, they must have a proof. Canadians with a residence permit issued by GCC member state or Lebanon, can obtain a visa upon arrival. They must have a valid address in Syria, a contact number and sufficient funds to cover their stay.",
+      "sourceText": "Visa on arrival",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "LB"
+          ],
+          "note": "Canadians with a residence permit issued by GCC member state or Lebanon, can obtain a visa upon arrival. They must have a valid address in Syria, a contact number and sufficient funds to cover their stay."
+        }
+      ]
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://travel.gc.ca/destinations/syria",
+      "condition": "Canadian guidance requires a visa before travel for non-Arab nationals and advises against all travel. Confirm any exceptional entry permission separately; do not rely on arrival issuance.",
+      "notes": [
+        "Canadian guidance requires a visa before travel for non-Arab nationals and advises against all travel. Confirm any exceptional entry permission separately; do not rely on arrival issuance."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/document/full-aip-repaired-20261028.pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "HR",
+    "destination": "SY",
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/document/full-aip-repaired-20261028.pdf",
+      "condition": "The destination aeronautical publication requires prior authorization unless exempt. Current visa-on-arrival or electronic eligibility for this passport was not established; confirm with the responsible consulate and consult current travel warnings.",
+      "notes": [
+        "The destination aeronautical publication requires prior authorization unless exempt. Current visa-on-arrival or electronic eligibility for this passport was not established; confirm with the responsible consulate and consult current travel warnings."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "LT",
+    "destination": "SY",
+    "new": {
+      "options": [
+        "arrival"
+      ],
+      "sourceText": "Visa on arrival"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.eaip.gaca.gov.sy/eaip/SY-AIP-20261028T002236Z-cdec0a9a92c4/document/full-aip-repaired-20261028.pdf",
+      "condition": "The destination aeronautical publication requires prior authorization unless exempt. Current visa-on-arrival or electronic eligibility for this passport was not established; confirm with the responsible consulate and consult current travel warnings.",
+      "notes": [
+        "The destination aeronautical publication requires prior authorization unless exempt. Current visa-on-arrival or electronic eligibility for this passport was not established; confirm with the responsible consulate and consult current travel warnings."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "PA",
+    "destination": "TH",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "60 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://santiago.thaiembassy.org/es/page/informaci%C3%B3n-sobre-visas-para-ingresar-a-tailandia",
+      "condition": "The Thai embassy identifies a visa requirement for ordinary Panama passports from 15 September 2026. Apply using the official eVisa system and travel only after approval.",
+      "notes": [
+        "The Thai embassy identifies a visa requirement for ordinary Panama passports from 15 September 2026. Apply using the official eVisa system and travel only after approval."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://www.thaievisa.go.th/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "UA",
+    "destination": "TM",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "The government announced electronic tourist visas, but the Ukraine passport-specific availability and any invitation or approval requirement were not established. Confirm the operative route before travel.",
+      "notes": [
+        "The government announced electronic tourist visas, but the Ukraine passport-specific availability and any invitation or approval requirement were not established. Confirm the operative route before travel."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://migration.gov.tm/post/kamil-kanuncylyk-ygtybarly-binyat-10923495-69c2-42c8-9d3a-c8ee0afd7ee7"
+        }
+      ],
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "JP",
+    "destination": "X-SOM",
+    "new": {
+      "options": [
+        "arrival"
+      ],
+      "sourceText": "Visa on arrival"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.govsomaliland.org/uploads/files/2025/07/2025-07-29-08-35-26-7388-1753821326.pdf",
+      "condition": "The published Somaliland circular requires prior visas for nationalities not on the arrival-eligibility list, which does not list Japan. Confirm current instructions before travel, including separate Somaliland and Somalia authorizations.",
+      "notes": [
+        "The published Somaliland circular requires prior visas for nationalities not on the arrival-eligibility list, which does not list Japan. Confirm current instructions before travel, including separate Somaliland and Somalia authorizations."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Additional official guidance",
+          "url": "https://slimmigration.com/services/visa"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  }
+];
+export const rawPriorityEvidence = [...rawPriorityInitialEvidence, ...rawFinalStatusEvidence, ...ghanaEvisaEvidence.map(({passport,new: raw,extra}) => ({passport,destination:"GH",new:raw,result:{...ghanaEvisaResult,notes:[...ghanaEvisaResult.notes,...extra]},expires:null,verify:null}))];
 const rawPriorityByPair = new Map(rawPriorityEvidence.map(row => [row.destination+':'+row.passport,row]));
 const stableRaw = value => JSON.stringify(value, (_key, v) => v && typeof v === 'object' && !Array.isArray(v)
   ? Object.fromEntries(Object.entries(v).sort(([a],[b]) => a.localeCompare(b))) : v);
@@ -3362,7 +4080,7 @@ function rawPriorityRule(passenger, destination, base) {
   if (row.verify) {
     const control = fact('s19:raw:'+destination+':'+passenger.passport,row.verify);
     if (values(passenger)[control.field] !== 'yes')
-      return unknown('Verify the passport-specific eligibility condition before relying on the visa waiver.',result.official,'Current tourist entry requirements',[control],{condition:result.condition,routes:result.routes});
+      return unknown(destination==='PH' && passenger.passport==='IR' ? 'Verify passport-specific eligibility before relying on the electronic visa route.' : 'Verify the passport-specific eligibility condition before relying on the visa waiver.',result.official,'Current tourist entry requirements',[control],{condition:result.condition,routes:result.routes});
     return {...result,controls:[control]};
   }
   return {...result};

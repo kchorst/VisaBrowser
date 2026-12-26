@@ -8,7 +8,8 @@ const [oldDir,newDir,previousStage,outDir,fixtureName,expectedCount]=process.arg
 const {reviewedRule: previous}=await import(pathToFileURL(path.resolve(previousStage,'reviewed.js')));
 const {compare: previousCompare}=await import(pathToFileURL(path.resolve(previousStage,'rules.js')));
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
-const fixture=read(new URL('./fixtures/'+fixtureName,import.meta.url));
+const fixtureSpec=read(new URL('./fixtures/'+fixtureName,import.meta.url));
+const fixture=Array.isArray(fixtureSpec)?fixtureSpec:fixtureSpec.include.flatMap(name=>read(new URL('./fixtures/'+name,import.meta.url)));
 function load(dir){
  const index=read(path.join(dir,'index.json')),data={};
  for(const pc of index.passports){
@@ -20,7 +21,7 @@ function load(dir){
 const old=load(oldDir),fresh=load(newDir),data=fresh.data;
 const rows=[], target=new Set(fixture.map(r=>r.passport+':'+r.destination));
 assert.equal(target.size,Number(expectedCount));
-assert.equal(rawPriorityEvidence.length,128);
+assert.equal(rawPriorityEvidence.length,151);
 const passenger=passport=>({passport,documents:[],facts:{},id:passport,name:passport});
 for(const row of fixture){
  const {passport,destination,new:raw,result,verify,expires}=row;
