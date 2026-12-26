@@ -2414,12 +2414,976 @@ export const refreshGroupEvidence = [
 const refreshGroupByPair = new Map(refreshGroupEvidence.flatMap(group =>
   Object.keys(group.labelsByPassport).map(passport => [group.destination + ':' + passport, group])));
 
+// Exact captured raw-rule adjudications; never match a different source revision.
+export const rawPriorityEvidence = [
+  {
+    "passport": "PK",
+    "destination": "IN",
+    "new": {
+      "options": [
+        "denied"
+      ],
+      "notes": [
+        "Visa services for Pakistani nationals are suspended as of 24 April 2025, with existing visas revoked effective 27 April 2025 (29 April 2025 for medical visas), excluding diplomatic and official visas as well as existing Long Term Visas (LTVs) issued to Hindu Pakistani nationals.",
+        "Under standard baseline rules, tourist visas are not issued to Pakistani citizens; all applications involving Pakistani nationals or persons of Pakistani origin undergo a 100% prior reference process requiring clearance from the Ministry of Home Affairs.",
+        "Pakistani nationals holding dual citizenship must apply exclusively on their Pakistani passport.",
+        "Foreign passport holders of Pakistani origin (including those with Pakistani spouses, parents, or grandparents) are subject to the same prior clearance and must submit supporting documents such as a NICOP or a Citizenship Renunciation Certificate."
+      ],
+      "sourceText": "Admission refused"
+    },
+    "result": {
+      "options": [
+        "denied"
+      ],
+      "official": "https://cdn.s3waas.gov.in/s322fb0cee7e1f3bde58293de743871417/uploads/2025/05/2025050590.pdf",
+      "condition": "India suspended visa services for Pakistani nationals in April 2025 and revoked most existing visas. Ordinary tourism is not an available route under that order; exceptions for particular official and long-term visas are not a general admission ban.",
+      "notes": [
+        "India suspended visa services for Pakistani nationals in April 2025 and revoked most existing visas. Ordinary tourism is not an available route under that order; exceptions for particular official and long-term visas are not a general admission ban."
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "TW",
+    "destination": "KI",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Despite the Timatic system suggested that passengers must have a valid visa issued by Kiribati, serveral news coverage reported that Kiribati do not recognizes Taiwanese passports and therefore does not issue visas to Taiwanese citizens."
+      ],
+      "condition": "Despite the Timatic system suggested that passengers must have a valid visa issued by Kiribati, serveral news coverage reported that Kiribati do not recognizes Taiwanese passports and therefore does not issue visas to Taiwanese citizens.",
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.boca.gov.tw/sp-foof-countrycp-02-6-924c7-02-1.html",
+      "condition": "Taiwan consular advice says a visa is needed, but subsequent reporting disputes whether Kiribati accepts Taiwanese passport visa applications. Confirm recognition and issuance before travel.",
+      "notes": [
+        "Taiwan consular advice says a visa is needed, but subsequent reporting disputes whether Kiribati accepts Taiwanese passport visa applications. Confirm recognition and issuance before travel."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Kiribati official entry information",
+          "url": "https://kiribatitourism.gov.ki/entry-requirements-visa-info"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "TW",
+    "destination": "VE",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Passengers must have a valid visa issued by Venezuela.",
+        "Despite the Timatic system suggested, Venezuela usually does not issue business and travel visas to Taiwanese citizens due to the influence of the Chinese government."
+      ],
+      "condition": "Passengers must have a valid visa issued by Venezuela.",
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.boca.gov.tw/sp-foof-countrycp-02-205-20209-02-1.html",
+      "condition": "Taiwan consular advice reports that Venezuela generally does not issue tourist or business visas to Taiwanese passport holders. Do not assume a normal visa application is available.",
+      "notes": [
+        "Taiwan consular advice reports that Venezuela generally does not issue tourist or business visas to Taiwanese passport holders. Do not assume a normal visa application is available."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Venezuela tourist visa authority",
+          "url": "https://mppre.gob.ve/detalle_turismo/2"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "PG",
+    "destination": "AE",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "May apply using 'Smart service'."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.pmnec.gov.pg/png-and-uae-elevate-bilateral-relations-with-landmark-visa-waiver-agreement/",
+      "condition": "The bilateral announcement describes up to 30 days without a pre-arranged visa or with visa on arrival; 90 days and the exact implementation route are not established.",
+      "notes": [
+        "The bilateral announcement describes up to 30 days without a pre-arranged visa or with visa on arrival; 90 days and the exact implementation route are not established."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "UAE visa exemptions",
+          "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "JO",
+    "destination": "AZ",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "\"visa exempt for a maximum allowed stay of 90 days within a 180-day period\".",
+        "Due to a state of war with Armenia, the Government of Azerbaijan bans the entry of citizens from Armenia, as well as citizens of any other country who are of Armenian descent, to the Republic of Azerbaijan (though there have been exceptions, notably for Armenia's participation at the 2015 European Games held in Azerbaijan).",
+        "The government of Azerbaijan strictly bans any visit of foreign citizens to the separatist region of Nagorno-Karabakh (the de facto Nagorno-Karabakh Republic), its surrounding territories and the Azerbaijani exclaves of Karki, Yuxarı Əskipara, Barxudarlı and Sofulu which are de jure part of Azerbaijan but under control of Armenia, without prior consent of the Government of Azerbaijan. Foreign citizens who enter these occupied territories, will be permanently banned from entering the Republic of Azerbaijan and will be included into the \"list of persona non grata\"."
+      ],
+      "cumulative": true,
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://amman.mfa.gov.az/en/news/azerbaycan-ve-iordaniya-vetendaslari-ucun-qarsiliqli-viza-telebi-legv-edilib",
+      "condition": "From 22 November 2026, ordinary permanent Jordanian passports bearing a national number qualify for the bilateral short-stay waiver.",
+      "notes": [
+        "From 22 November 2026, ordinary permanent Jordanian passports bearing a national number qualify for the bilateral short-stay waiver."
+      ],
+      "viaDocument": false,
+      "stay": "90 days in any 180 days",
+      "routes": [
+        {
+          "title": "Jordan official news agency",
+          "url": "https://org.petra.gov.jo/Include/InnerPage.jsp?ID=93208&lang=en&name=en_news"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": "Does your ordinary permanent Jordanian passport bear a national number?"
+  },
+  {
+    "passport": "JP",
+    "destination": "AZ",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "As of 1 July 2026 to 30 June 2027, temporary visa-free for South Korean and Japanese.",
+        "Upon arrival at the any international airport, visitors can obtain visa through a kiosk.",
+        "e-Visa fee is free."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.tokyo.mfa.gov.az/en/content/36/view",
+      "condition": "Temporary waiver: at most three entries during the one-year period beginning 1 July 2026, up to 30 days each. Confirm that your trip falls within this period and entry limit.",
+      "notes": [
+        "Temporary waiver: at most three entries during the one-year period beginning 1 July 2026, up to 30 days each. Confirm that your trip falls within this period and entry limit."
+      ],
+      "viaDocument": false,
+      "stay": "30 days per entry; max three entries during waiver period"
+    },
+    "expires": "2027-07-01T00:00:00+04:00",
+    "verify": "Will your trip be within the waiver period and within the three-entry limit?"
+  },
+  {
+    "passport": "AE",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "De facto part of the Schengen Area."
+      ],
+      "cumulative": true,
+      "stay": "90 days within any 180 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "DM",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "De facto part of Schengen as of July 15, 2026."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "MV",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "De facto part of Schengen, effective July 15, 2026"
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "NR",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "De facto part of Schengen as of July 15, 2026."
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The EU waiver agreement for Nauru has not entered into force. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The EU waiver agreement for Nauru has not entered into force. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        },
+        {
+          "title": "EU Council December 2026 report",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-17567-2026-ADD-1/en/pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "PG",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "De facto part of the Schengen Area as of July 15, 2026."
+      ],
+      "cumulative": true,
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "TL",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "De facto part of Schengen as of July 15, 2026."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "VE",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "De facto part of Schengen as of July 15, 2026."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "XK",
+    "destination": "GI",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "De facto part of the Schengen Area as of 15 July 2026."
+      ],
+      "cumulative": true,
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. Schengen exemption is limited to qualifying biometric Kosovo passports. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "notes": [
+        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. Schengen exemption is limited to qualifying biometric Kosovo passports. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "LT",
+    "destination": "LS",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "14 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.lesothoemb-usa.gov.ls/visa/",
+      "condition": "The Lesotho embassy lists Lithuania as visa-required; the proposed 14-day waiver is not corroborated. Verify the visa route and any updated exemption.",
+      "notes": [
+        "The Lesotho embassy lists Lithuania as visa-required; the proposed 14-day waiver is not corroborated. Verify the visa route and any updated exemption."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "VU",
+    "destination": "ME",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "As noted by the Ministry of Foreign Affairs of Montenegro site."
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/vanuatu",
+      "condition": "The passport-specific government page requires a visa, but the general government visa page includes Vanuatu on its visa-exempt list. Verify the current regime; certain third-country visas or residence permits may qualify for a separate route.",
+      "notes": [
+        "The passport-specific government page requires a visa, but the general government visa page includes Vanuatu on its visa-exempt list. Verify the current regime; certain third-country visas or residence permits may qualify for a separate route."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "General visa list",
+          "url": "https://www.gov.me/en/article/visas"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "LT",
+    "destination": "NI",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://publicaciones.bdsasesores.com/hubfs/DISPOS_1%20NIC.pdf?hsLang=es-cr",
+      "condition": "The available copy of migration disposition 002-2026 lists Lithuania under a changed category reported as consulted visa. The proposed waiver is not verified; obtain confirmation from Nicaraguan immigration.",
+      "notes": [
+        "The available copy of migration disposition 002-2026 lists Lithuania under a changed category reported as consulted visa. The proposed waiver is not verified; obtain confirmation from Nicaraguan immigration."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Nicaraguan Ministry of the Interior",
+          "url": "https://www.mint.gob.ni/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "TN",
+    "destination": "TG",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://beta.voyage.gouv.tg/form",
+      "condition": "The official travel portal permits African nationals holding valid passports to visit for up to 30 days without a visa; submit the immigration form at least 24 hours before arrival.",
+      "notes": [
+        "The official travel portal permits African nationals holding valid passports to visit for up to 30 days without a visa; submit the immigration form at least 24 hours before arrival."
+      ],
+      "viaDocument": false,
+      "stay": "30 days"
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "CO",
+    "destination": "TH",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "60 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://tailandia.embajada.gov.co/sala-de-prensa/noticias/atencion-connacionales-que-desean-viajar-tailandia-visa-requerida-desde-el-15-de-septiembre-de-2026",
+      "condition": "Ordinary Colombian passports need a visa from 15 September 2026; apply through the Thai eVisa portal. Stay depends on visa granted; complete the digital arrival card.",
+      "notes": [
+        "Ordinary Colombian passports need a visa from 15 September 2026; apply through the Thai eVisa portal. Stay depends on visa granted; complete the digital arrival card."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Thai eVisa",
+          "url": "https://www.thaievisa.go.th/"
+        },
+        {
+          "title": "Thailand arrival card",
+          "url": "https://tdac.immigration.go.th/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "ME",
+    "destination": "TR",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gov.me/en/diplomatic-missions/diplomatic-missions-to-montenegro/turkey",
+      "condition": "Ordinary Montenegrin passport holders must obtain a visa; pre-apply electronically and attend the consular appointment. Official passports have separate rules.",
+      "notes": [
+        "Ordinary Montenegrin passport holders must obtain a visa; pre-apply electronically and attend the consular appointment. Official passports have separate rules."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Turkish consular visa application",
+          "url": "https://www.konsolosluk.gov.tr/Visa"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "PA",
+    "destination": "VE",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Introduction of Electronic Visa System for Tourist and Business Travelers."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://mppre.gob.ve/detalle_turismo/2",
+      "condition": "A November 2026 announcement reported removal of the visa requirement for Panamanians, but current official nationality scope and maximum stay need confirmation.",
+      "notes": [
+        "A November 2026 announcement reported removal of the visa requirement for Panamanians, but current official nationality scope and maximum stay need confirmation."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Report of November announcement",
+          "url": "https://www.prensa.com/politica/venezuela-elimina-visas-para-ciudadanos-panamenos/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "MK",
+    "destination": "ZM",
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/",
+      "condition": "Zambia immigration lists Macedonia among visa-exempt nationalities. Air arrivals need valid return tickets; land and water arrivals must have sufficient funds. Confirm the authorized stay at entry.",
+      "notes": [
+        "Zambia immigration lists Macedonia among visa-exempt nationalities. Air arrivals need valid return tickets; land and water arrivals must have sufficient funds. Confirm the authorized stay at entry."
+      ],
+      "viaDocument": false
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "ME",
+    "destination": "DZ",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Passengers with a boarding authorization issued by the Ministry of Tourism traveling as tourists can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket and a hotel reservation confirmation"
+      ],
+      "condition": "Passengers with a boarding authorization issued by the Ministry of Tourism traveling as tourists can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket and a hotel reservation confirmation",
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://embbelgrade.mfa.gov.dz/consular-services/tourist-visa",
+      "condition": "Algeria issues tourist visas through its embassy serving Montenegro. A possible special boarding-authorization route needs separate confirmation; do not assume ordinary visa-on-arrival eligibility.",
+      "notes": [
+        "Algeria issues tourist visas through its embassy serving Montenegro. A possible special boarding-authorization route needs separate confirmation; do not assume ordinary visa-on-arrival eligibility."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking."
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "IQ",
+    "destination": "EG",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Note: The Iraqi Prime Minister announced visa-free travel between Iraq and Egypt on November 23, 2026."
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "condition": "Iraq is not on the retrieved Egyptian eVisa list; a November 2026 easing was announced but current implementation and arrival conditions are unclear. Confirm with Egyptian consular authorities.",
+      "notes": [
+        "Iraq is not on the retrieved Egyptian eVisa list; a November 2026 easing was announced but current implementation and arrival conditions are unclear. Confirm with Egyptian consular authorities."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Published report on visa easing",
+          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/iraq-and-egypt-agree-to-ease-visa-requirements.pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "AE",
+    "destination": "GH",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "According to IATA, UAE citizens can no longer obtain a visa on arrival."
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://pretoria.mfa.gov.gh/wp-content/uploads/2026/04/UPDATED-VISA-WAIVER-REGIME-FOR-GHANA.pdf",
+      "condition": "Ghana MFA April 2026 guidance describes paid visa on arrival for UAE citizens; the refresh reports removal of that route. Confirm current authorization and whether pre-arrival approval is necessary.",
+      "notes": [
+        "Ghana MFA April 2026 guidance describes paid visa on arrival for UAE citizens; the refresh reports removal of that route. Confirm current authorization and whether pre-arrival approval is necessary."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "UAE travel guidance",
+          "url": "https://www.mofa.gov.ae/en/travel-updates?code=gha"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "RS",
+    "destination": "KW",
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/kuwait",
+      "condition": "Serbian MFA confirms ordinary passport holders need a visa. Eligibility for online or arrival issuance was not independently confirmed via the destination portal; check before relying on either.",
+      "notes": [
+        "Serbian MFA confirms ordinary passport holders need a visa. Eligibility for online or arrival issuance was not independently confirmed via the destination portal; check before relying on either."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Kuwait visa portal",
+          "url": "https://kuwaitvisa.moi.gov.kw/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "JP",
+    "destination": "PG",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Available at Gurney Airport (Alotau), Mount Hagen Airport, Port Moresby Airport and Tokua Airport (Rabaul)."
+      ],
+      "stay": "60 days",
+      "condition": "Available at Gurney Airport (Alotau), Mount Hagen Airport, Port Moresby Airport and Tokua Airport (Rabaul).",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://icsa.gov.pg/travel/visa-on-arrival",
+      "condition": "The immigration authority previously explicitly permitted Japanese passports to obtain visas on arrival at Jacksons International Airport; current authority page needs passport-specific confirmation before removing that route.",
+      "notes": [
+        "The immigration authority previously explicitly permitted Japanese passports to obtain visas on arrival at Jacksons International Airport; current authority page needs passport-specific confirmation before removing that route."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "PNG official 2023 announcement",
+          "url": "https://ica.gov.pg/press-releases/2023/papua-new-guinea-opens-visa-on-arrival-voa-with-selected-countries-on-reciprocal-basis"
+        },
+        {
+          "title": "PNG embassy in Japan",
+          "url": "https://en.png.or.jp/visa-requirements/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "US",
+    "destination": "SB",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "$50 eVisa fee + $50 Lodgement Fee"
+      ],
+      "stay": "3 months within 12 months.",
+      "fee": "$50",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "pending"
+      ],
+      "official": "https://immigration.gov.sb/visas/",
+      "condition": "The immigration division now directs short-term and exemption applications to the eVisa portal, while official tourism guidance describes arrival visitor permits for US citizens. Confirm which procedure applies before boarding.",
+      "notes": [
+        "The immigration division now directs short-term and exemption applications to the eVisa portal, while official tourism guidance describes arrival visitor permits for US citizens. Confirm which procedure applies before boarding."
+      ],
+      "viaDocument": false,
+      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
+      "routes": [
+        {
+          "title": "Tourism Solomons",
+          "url": "https://www.visitsolomons.com.sb/plan-your-adventure/visitor-visa-solomons/"
+        },
+        {
+          "title": "Concessional entry schedule",
+          "url": "https://immigration.gov.sb/wp-content/uploads/2025/06/Countries-with-Concessional-Entry-Arrangement.pdf"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  },
+  {
+    "passport": "LT",
+    "destination": "UG",
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "May apply online."
+      ],
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://washington.mofa.go.ug/consular/visas",
+      "condition": "Uganda requires non-exempt travelers to obtain online visa authorization before boarding. Do not rely on an unapproved arrival application.",
+      "notes": [
+        "Uganda requires non-exempt travelers to obtain online visa authorization before boarding. Do not rely on an unapproved arrival application."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official visa portal",
+          "url": "https://visas.immigration.go.ug/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null
+  }
+];
+const rawPriorityByPair = new Map(rawPriorityEvidence.map(row => [row.destination+':'+row.passport,row]));
+const stableRaw = value => JSON.stringify(value, (_key, v) => v && typeof v === 'object' && !Array.isArray(v)
+  ? Object.fromEntries(Object.entries(v).sort(([a],[b]) => a.localeCompare(b))) : v);
+function rawPriorityRule(passenger, destination, base) {
+  const row = rawPriorityByPair.get(destination+':'+passenger.passport);
+  if (!row || stableRaw(base) !== stableRaw(row.new)) return undefined;
+  const result = row.result;
+  if (row.expires && Date.now() >= Date.parse(row.expires))
+    return unknown('The reviewed temporary waiver has expired. Confirm current entry rules.',result.official,'Current tourist entry requirements',[],{condition:result.condition,routes:result.routes});
+  if (row.verify) {
+    const control = fact('s19:raw:'+destination+':'+passenger.passport,row.verify);
+    if (values(passenger)[control.field] !== 'yes')
+      return unknown('Verify the passport-specific eligibility condition before relying on the visa waiver.',result.official,'Current tourist entry requirements',[control],{condition:result.condition,routes:result.routes});
+    return {...result,controls:[control]};
+  }
+  return {...result};
+}
+
 export function reviewedRule(passenger, destination, base, data) {
   const prior = previouslyReviewedRule(passenger, destination, base, data);
   const group = refreshGroupByPair.get(destination + ':' + passenger.passport);
   const replaceGenericZA = group?.replaceGenericZA && destination === 'ZA' &&
     prior?.reason === 'The source gives an ETA label without confirming eligibility for this passport. Check the available visa route and participating entry points.';
   if ((!replaceGenericZA && (prior !== base || prior?.official)) || passenger.documents?.length) return prior;
+  const rawPriority = rawPriorityRule(passenger, destination, base);
+  if (rawPriority) return rawPriority;
   if (!group || base?.sourceText !== group.labelsByPassport[passenger.passport] ||
       base?.options?.length || !reviewedWaiverLabel(base, [group.labelsByPassport[passenger.passport]])) return prior;
   const { destination: _destination, labelsByPassport: _labels, verify, expires, expiryReason, replaceGenericZA: _replaceGenericZA, ...result } = group;

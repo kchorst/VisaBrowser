@@ -1,4 +1,4 @@
-name: S19 remaining passport review
+name: S19 raw priority passport review
 on:
   push:
     branches: [s19-passport-refresh-browser-20261223]
@@ -44,6 +44,13 @@ jobs:
           node tests/compare-remediation.mjs previous-baseline/site/data site/data evidence
       - name: Grouped rule user-visible outcome comparison
         run: node tests/compare-group-stage.mjs previous-baseline/site/data site/data tests/fixtures/s19-group-targets.json evidence
+      - uses: actions/checkout@v6
+        with:
+          ref: 05ef5c24592977d606fff9d6269c6c5afc132b3b
+          path: previous-stage
+          persist-credentials: false
+      - name: Exact raw priority scope and regression audit
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence
       - name: Node regression tests
         run: npm test
       - name: Python source and verification tests
@@ -58,11 +65,12 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-remaining-passport-results
+          name: s19-raw-priority-passport-results
           path: |
             browser-audit-results.json
             evidence/reviewed-output-diff.json
             evidence/group-stage-outcomes.json
+            evidence/raw-priority-outcomes.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate
