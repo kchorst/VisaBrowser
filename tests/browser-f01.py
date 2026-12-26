@@ -29,6 +29,10 @@ with serve(root/'travel-prep/dist') as tp,serve(root/'site') as vb,sync_playwrig
     expect(article).to_contain_text(r['scope'])
     expect(locator.locator('a')).to_have_attribute('href',r['url'])
    else:
+    if any(x['app']=='VB' for x in results):
+     discard=page.get_by_role('button',name='Discard',exact=True)
+     expect(discard).to_be_visible()
+     discard.click()
     form=page.get_by_role('form',name='First traveler details')
     locator=page.locator('details li').filter(has_text=r['text'])
     form.or_(locator).first.wait_for(state='attached')
