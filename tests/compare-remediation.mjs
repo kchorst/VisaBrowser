@@ -30,4 +30,8 @@ const result={audited_pairs:audited,previous_official_pairs:protectedPairs,chang
 fs.writeFileSync(path.join(out,'reviewed-output-diff.json'),JSON.stringify(result,null,2)+'\n');
 console.log('REVIEWED_SUMMARY '+JSON.stringify({...result,changes:undefined}));
 
-if (changed.some(x=>!x.new.official || JSON.stringify(x.old.options)!==JSON.stringify(x.new.options))) { console.error('Previously reviewed status or backing regressed'); process.exitCode=1; }
+const approvedNewHainan=read(new URL('./fixtures/s19-raw-new-39.json',import.meta.url)).filter(r=>r.approvedPendingToFree===true);
+const approvedUpgrade=x=>x.destination==='X-HAINAN' && ['BH','GD','KW'].includes(x.passport) &&
+  JSON.stringify(x.old.options)===JSON.stringify(['pending']) && JSON.stringify(x.new.options)===JSON.stringify(['free']) &&
+  approvedNewHainan.some(r=>r.passport===x.passport && r.destination===x.destination && r.result.official===x.new.official && r.result.stay===x.new.stay);
+if (changed.some(x=>!x.new.official || (JSON.stringify(x.old.options)!==JSON.stringify(x.new.options) && !approvedUpgrade(x)))) { console.error('Previously reviewed status or backing regressed'); process.exitCode=1; }

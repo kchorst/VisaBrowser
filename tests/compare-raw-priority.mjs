@@ -21,7 +21,7 @@ function load(dir){
 const old=load(oldDir),fresh=load(newDir),data=fresh.data;
 const rows=[], target=new Set(fixture.map(r=>r.passport+':'+r.destination));
 assert.equal(target.size,Number(expectedCount));
-assert.equal(rawPriorityEvidence.length,151);
+assert.equal(rawPriorityEvidence.length,190);
 const passenger=passport=>({passport,documents:[],facts:{},id:passport,name:passport});
 for(const row of fixture){
  const {passport,destination,new:raw,result,verify,expires}=row;
@@ -35,14 +35,14 @@ for(const row of fixture){
    assert.equal(next.official,result.official);
    assert.deepEqual(ui.options,verify?['pending']:result.options);
    if(verify){
-     const confirmed={...p,facts:{['s19:raw:'+destination+':'+passport]:'yes'}};
+     const confirmed={...p,facts:{[row.verifyField ?? 's19:raw:'+destination+':'+passport]:'yes'}};
      assert.deepEqual(compare([confirmed],destination,data).rows[0].options,result.options);
    }
    if(expires){
      const clock=Date.now;
      try{
        Date.now=()=>Date.parse(expires)+1;
-       const confirmed={...p,facts:{['s19:raw:'+destination+':'+passport]:'yes'}};
+       const confirmed={...p,facts:{[row.verifyField ?? 's19:raw:'+destination+':'+passport]:'yes'}};
        assert.deepEqual(reviewedRule(confirmed,destination,base,data).options,['pending']);
      }finally{Date.now=clock;}
    }
