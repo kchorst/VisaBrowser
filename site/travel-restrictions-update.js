@@ -8925,4 +8925,37 @@ for (const [code, notes] of Object.entries(f11Additions)) {
   (travelRestrictions[code] ??= []).push(...notes);
 }
 
+// S21B reviewed candidate additions; not a release.
+const s21bAdditions = {
+  "MY": [
+    {
+      "id": "s21b-20261227-my-before_go-health-yellow-fever",
+      "phase": "before_go",
+      "title": "Vaccinations, disease certificates, insurance",
+      "text": "Malaysia’s Immigration Department requires travelers arriving from countries at risk of yellow fever to present a vaccination certificate. Check the current Ministry of Health country list and confirm whether your transit stops or any age or medical exemptions affect the requirement before departure.",
+      "scope": "Malaysia arrivals with relevant travel history; not a universal vaccination requirement. Current risk-country list, precise transit threshold and exemptions not verified.",
+      "type": "Scoped official advisory",
+      "authority": "Malaysia Immigration Department, visa requirement by country, section 4",
+      "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "NR": [
+    {
+      "id": "s21b-20261227-nr-before_go-medicine-customs",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "If carrying a medicine classed as an illicit drug under Nauru’s Illicit Drugs Control Act, the traveler exemption applies to qualifying drugs lawfully prescribed by a health practitioner for treatment of you or a person under your care or supervision, up to one month of treatment. Travelers entering or transiting Nauru with such drugs must declare them to Customs on arrival. Confirm the qualifying medicine, prescription recognition and declaration procedure before travel.",
+      "scope": "Nauru statutory traveler exemption under section 13; not blanket import clearance, no assertion of automatic foreign-prescription recognition or greater-quantity permission.",
+      "type": "Scoped official advisory",
+      "authority": "Nauru Illicit Drugs Control Act 2004, current Service 6 consolidation, section 13",
+      "url": "https://ronlaw.gov.nr/assets/docs/acts/2004/Illicit%20Drugs%20Control%20Act%202004_serv6.pdf#page=12",
+      "checked": "2026-12-27"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(s21bAdditions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
 export { travelRestrictions };
