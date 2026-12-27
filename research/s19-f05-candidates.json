@@ -1,0 +1,130 @@
+[
+  {
+    "rank": 201,
+    "code": "RS",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f05-201",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Pack a reusable shopping bag for visits to Belgrade: the city adopted retail plastic carry-bag restrictions from January 2020. This is a local shopping measure, not a nationwide baggage ban.",
+      "scope": "Shopping in Belgrade; not border clearance elsewhere in Serbia.",
+      "type": "Scoped official advisory",
+      "authority": "City of Belgrade; Ministry of Environmental Protection",
+      "url": "https://www.beograd.rs/cir/beoinfo-vesti/a61163/Vesic-Zabrana-plasticnih-kesa-istorijska-odluka-za-Beograd.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 215,
+    "code": "CX",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f05-215",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Bring a reusable shopping bag for Christmas Island. The local law prevents retailers from supplying defined single-use plastic shopping bags, whether free or paid. This rule concerns retail supply, not a general ban on bringing plastics in baggage.",
+      "scope": "Shopping within Christmas Island district; covered handled thin plastic carry bags; defined alternative and presealed packaging exclusions.",
+      "type": "Scoped official guidance",
+      "authority": "Shire of Christmas Island",
+      "url": "https://www.shire.gov.cx/environmental-services",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 216,
+    "code": "DJ",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f05-216",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Minimize non-biodegradable plastic bags and packaging before travel to Djibouti. The 2016 order prohibits importing and marketing non-biodegradable bags and packaging not produced domestically. Ask Customs about your personal baggage and any exceptions before departure.",
+      "scope": "Foreign-produced non-biodegradable plastic bags and packaging; application to individual passenger effects not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Djibouti Journal Officiel, Order 2016-284/PRE",
+      "url": "https://www.journalofficiel.dj/texte-juridique/arrete-n2016-284-pre-portant-interdiction-dimportation-et-de-commercialisation-des-sacs-plastiques-non-biodegradables-non-produits-en-republique-de-djibouti/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 218,
+    "code": "EG",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f05-218",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Take reusable alternatives if visiting Egypt's Red Sea governorate and check current local rules with your accommodation. The environmental ministry reported a governor's decision in 2019 prohibiting plastic-bag use there; it was not a nationwide luggage rule.",
+      "scope": "Red Sea governorate tourism, local bag use rather than border import; current product exceptions and enforcement not independently established.",
+      "type": "Scoped official advisory",
+      "authority": "Egyptian Environmental Affairs Agency / Ministry of Environment",
+      "url": "https://www.eeaa.gov.eg/News/5880/Details",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 219,
+    "code": "ET",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f05-219",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing single-use plastic bags for Ethiopia; choose reusable alternatives. Proclamation 1383/2025 prohibits import and use of single-use plastic, with a directive-based special-condition regime that expressly excludes plastic bags. Confirm product-specific exceptions and handling of passenger personal effects with Customs before travel.",
+      "scope": "Single-use plastics including bags; not all plastic products; personal passenger baggage application and current special-condition directives not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Federal Negarit Gazette, Proclamation 1383/2025",
+      "url": "https://cerfepdb.gov.et/sites/default/files/2026-05/Proc.No%201383-2025%20Solid%20Waste%20Management%20and%20Disposal%20%281%29.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 224,
+    "code": "GT",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f05-224",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "If visiting San Pedro La Laguna, use reusable alternatives to disposable plastic bags, straws and expanded-polystyrene products. Municipal Agreement 111-2016 prohibits use, sale and distribution of listed items locally. Check for any current municipal changes; this is not a nationwide baggage ban.",
+      "scope": "San Pedro La Laguna municipality, Sololá; specified single-use products and use on site, not national border clearance.",
+      "type": "Scoped official guidance",
+      "authority": "San Pedro La Laguna Municipality; Official Gazette through AMSCLAE",
+      "url": "https://www.amsclae.gob.gt/wp-content/uploads/2021/11/snpedro2.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 236,
+    "code": "AM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f05-236",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Expect accommodation providers to collect guest information: the tourism law requires providers to maintain a customer register. Ask your provider which details are required.",
+      "scope": "Accommodation-provider recordkeeping under tourism law article 22; not a verified separate tourist police-registration requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Armenia official legal information system (ARLIS), Law on Tourism, art. 22",
+      "url": "https://www.arlis.am/hy/acts/225665/download/act#page=10",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 241,
+    "code": "DO",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f05-241",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "Hotels maintain guest registers with identity and address details under tourism law; expect to provide and sign your guest information at accommodation.",
+      "scope": "Hotel records under Law 541 article 35; not a separate traveler police-registration mandate.",
+      "type": "Scoped official guidance",
+      "authority": "Dominican Republic Ministry of Tourism, Law 541 art. 35",
+      "url": "https://eys.mitur.gob.do/wp-content/uploads/2021/02/Ley-No.-541-Orga%CC%81nica-de-Turismo.pdf#page=12",
+      "checked": "2026-12-26"
+    }
+  }
+]
