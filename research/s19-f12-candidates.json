@@ -1,0 +1,66 @@
+[
+  {
+    "rank": 565,
+    "code": "X-NCY",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f12-565",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "Before packing a model-aircraft or drone remote-control system for an already lawful itinerary in northern Cyprus, check whether prior import permission is required: the de facto import regulation lists these systems among controlled goods. Personal-baggage applicability and separate aviation permissions still need confirmation.",
+      "scope": "De facto northern Cyprus regulation; remote-control systems only, not a blanket drone ban or endorsement of an entry route.",
+      "type": "Scoped official guidance",
+      "authority": "De facto northern Cyprus import and export control regulation, list E item 26",
+      "url": "https://mevzuat.gov.ct.tr/Portals/48/Ithalat%20ve%20Ihracat%20%28Duzenleme%20ve%20Denetim%29%20Tuzugu%2025_11_26_1.pdf#page=29",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 566,
+    "code": "X-TDC",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f12-566",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If your drone controller contains a radio transmitter, ask Tristan da Cunha authorities whether an import permit applies before packing it. Section 8 of the telecommunications ordinance requires a permit for importing radiocommunication transmitting apparatus unless a trade licence applies; the status of individual drone controllers needs confirmation.",
+      "scope": "Radio transmitting apparatus only; specific device classification and any exceptions unresolved; separate flight permission.",
+      "type": "Scoped official guidance",
+      "authority": "Tristan da Cunha Telecommunications Ordinance, section 8",
+      "url": "https://www.sainthelena.gov.sh/documents/telecommunications-tdc-ordinance/#page=4",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 575,
+    "code": "MZ",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f12-575",
+      "phase": "before_go",
+      "title": "Drone import, customs declaration, temporary admission and permits",
+      "text": "If you plan to seek Category A drone authorization as a foreign or nonresident applicant in Mozambique, ask customs before travel how to document that the drone was brought in legally. The aviation rule also requires proof of possession or the owner’s permission; it does not specify the complete border procedure.",
+      "scope": "Foreign/nonresident Category A authorization applicants only; exact customs declaration or permit unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Mozambique IACM DOS 09-2018 RPAS rules",
+      "url": "https://www.iacm.gov.mz/app/uploads/2018/12/DOS-09-2018-Normas-de-Operacoes-de-Sistema-de-Aeronave-Pilotada-Remotamente-RPAS.pdf#page=12",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 595,
+    "code": "TO",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f12-595",
+      "phase": "during_visit",
+      "title": "Drone registration, pilot credentials, operational permits and no-fly areas",
+      "text": "Before flying a drone in Tonga, confirm current requirements with Tonga Civil Aviation Division. Tonga’s 2015 published civil aviation rules adopted the then-current New Zealand Part 101 model-aircraft rules with local substitutions; verify the currently applicable rules and any additional operational approval. Do not assume New Zealand authorization is transferable.",
+      "scope": "2015 flight operating framework only; current registration and local authority procedures unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Tonga official Gazette, Civil Aviation Rules 2015, Part 101",
+      "url": "https://ago.gov.to/cms/images/LEGISLATION/GAZETTES/2015/2015-0002/KaseteFakalahiMakeheFika1oe2015x.pdf#page=32",
+      "checked": "2026-12-26"
+    }
+  }
+]

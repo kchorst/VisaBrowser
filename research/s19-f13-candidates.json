@@ -1,0 +1,98 @@
+[
+  {
+    "rank": 612,
+    "code": "CC",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f13-612",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before operating an amateur radio in Cocos (Keeling) Islands, check that your foreign licence or qualification is recognized by ACMA and follow the amateur class licence conditions. ACMA allows qualifying overseas visitors to operate for up to 365 days without an individual licence, using their overseas call sign prefixed by VK.",
+      "scope": "Cocos (Keeling) Islands, local amateur-station operation under Australian class licence only. Not permission to import equipment or use other communications devices; check eligibility, frequency, device standards and exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Communications and Media Authority; Federal Register of Legislation, Radiocommunications Act 1992 s15",
+      "url": "https://www.legislation.gov.au/C2004A04465/2025-07-01/2025-07-01/text/original/pdf#page=50",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 613,
+    "code": "CX",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f13-613",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before operating an amateur radio in Christmas Island, check that your foreign licence or qualification is recognized by ACMA and follow the amateur class licence conditions. ACMA allows qualifying overseas visitors to operate for up to 365 days without an individual licence, using their overseas call sign prefixed by VK.",
+      "scope": "Christmas Island, local amateur-station operation under Australian class licence only. Not permission to import equipment or use other communications devices; check eligibility, frequency, device standards and exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Communications and Media Authority; Federal Register of Legislation, Radiocommunications Act 1992 s15",
+      "url": "https://www.legislation.gov.au/C2004A04465/2025-07-01/2025-07-01/text/original/pdf#page=50",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 614,
+    "code": "NF",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f13-614",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before operating an amateur radio in Norfolk Island, check that your foreign licence or qualification is recognized by ACMA and follow the amateur class licence conditions. ACMA allows qualifying overseas visitors to operate for up to 365 days without an individual licence, using their overseas call sign prefixed by VK.",
+      "scope": "Norfolk Island, local amateur-station operation under Australian class licence only. Not permission to import equipment or use other communications devices; check eligibility, frequency, device standards and exceptions.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Communications and Media Authority; Federal Register of Legislation, Radiocommunications Act 1992 s15",
+      "url": "https://www.legislation.gov.au/C2004A04465/2025-07-01/2025-07-01/text/original/pdf#page=50",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 618,
+    "code": "CI",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f13-618",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "If bringing non-type-approved audiovisual reception or broadcasting equipment to Côte d’Ivoire for a demonstration, exhibition or other justified temporary use, check HACA temporary authorization before travel. Its application process requires Customs temporary admission and the equipment’s technical documentation in French.",
+      "scope": "Specialized audiovisual equipment; not ordinary phones, GPS devices or all transmitters. Confirm approval and current fees, applicability and Customs process before travel.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire Ministry of Communication; Haute Autorité de la Communication Audiovisuelle",
+      "url": "https://www.communication.gouv.ci/uploads/publications/17143262982.pdf#page=205",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 622,
+    "code": "TK",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f13-622",
+      "phase": "before_go",
+      "title": "Drones, satellite phones, radio and GPS",
+      "text": "Before packing amateur-radio transmitting equipment for Tokelau, ask TELETOK about the licence requirement. Tokelau’s published consolidated Post Office Rules provide for TELETOK licensing of possession or operation of radio transmitters, with separate ship/aircraft, official-service and distress provisions.",
+      "scope": "Radio transmitter possession or operation on Tokelau only; check that the 2016 consolidated Rules remain operative and confirm equipment category, current licence procedure and exceptions before departure. No blanket restriction on ordinary phones or imports asserted.",
+      "type": "Scoped official advisory",
+      "authority": "Tokelau Post Office Rules 1991 as consolidated 2016; Tokelau Government telecommunications assessment",
+      "url": "https://www.paclii.org/tk/legis/consol_act_2016/por1991174.pdf#page=17",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 644,
+    "code": "CX",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f13-644",
+      "phase": "before_go",
+      "title": "Books, religious media and publications",
+      "text": "Before bringing films, publications or games into Christmas Island, ask ABF if any item falls within the objectionable-goods import prohibition and requires prior written permission. Ordinary media are not automatically prohibited.",
+      "scope": "Goods imported under Christmas Island customs ordinance; no blanket ordinary media or private digital-file ban; verify item classification and permission, and separate onward mainland route.",
+      "type": "Scoped official guidance",
+      "authority": "Federal Register of Legislation, Christmas Island Customs Ordinance ss4–5 and Customs (Prohibited Imports) Regulations reg4A; Australian Border Force",
+      "url": "https://www.legislation.gov.au/F2006B00138/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "checked": "2026-12-26"
+    }
+  }
+]
