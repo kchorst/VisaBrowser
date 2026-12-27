@@ -43,6 +43,7 @@ jobs:
           python scripts/stage-f01.py
           python scripts/stage-f02.py
           python scripts/stage-f03.py
+          node scripts/verify-f03-topic-labels.mjs
           python scripts/validate.py
           npm test
           python -m unittest discover -s tests -p 'test_*.py'
