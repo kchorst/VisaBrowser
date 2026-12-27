@@ -1,4 +1,6 @@
-# VisaBrowser v0.4.44 — User Guide
+# VisaBrowser v0.4.45 — User Guide
+
+Under **Preliminary passport and visa checks**, reviewed notices describe the specific scope, source and check date; they are not personalized or confirmed passport rules.
 
 Open **Border and baggage rules** in a destination result to see baggage and border advisories with their sources and check dates. A carrier policy applies to the named airline or route. Check your operating carrier for each leg.
 
