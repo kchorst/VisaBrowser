@@ -8545,4 +8545,384 @@ for (const [code, notes] of Object.entries(additions)) {
   (travelRestrictions[code] ??= []).push(...notes);
 }
 
+const f01Additions = {
+  "ZW": [
+    {
+      "id": "s19-f01-008",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "If eligible for visa-free entry or visa on arrival in Zimbabwe, you can pre-fill the immigration entry declaration online through the official eVisa platform before travel.",
+      "scope": "Category A (visa-free) and B (visa on arrival) passport holders; not a health declaration or visa approval.",
+      "type": "Scoped official advisory",
+      "authority": "Zimbabwe Department of Immigration eVisa FAQ",
+      "url": "https://www.evisa.gov.zw/faq.html",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TK": [
+    {
+      "id": "s19-f01-011",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "When travelling to Tokelau via Apia and entering Samoa before or after the ferry, complete Samoa’s arrival and declaration cards supplied by the carrier or at the immigration arrival booths.",
+      "scope": "Conditional on entering Samoa via the air or sea border, not a Tokelau-specific form; check Samoa visa/admission requirements separately.",
+      "type": "Scoped official advisory",
+      "authority": "Samoa Immigration",
+      "url": "https://immigration.gov.ws/border-services/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TJ": [
+    {
+      "id": "s19-f01-017",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Tajik Government Resolution No. 207 (31 March 2020), rule 10, provides for a migration card at border crossing for foreign or stateless travelers aged 16 and over unless another applicable legal rule provides otherwise. Keep the card for return to border officials on departure.",
+      "scope": "Age 16+ and applicable exceptions; confirm current instructions at intended crossing. Distinct from post-arrival registration.",
+      "type": "Scoped official guidance",
+      "authority": "Tajik Government Resolution 207 (CIS statistical authority)",
+      "url": "https://new.cisstat.org/documents/20143/570526/3_TA_Resolution%2Bof%2Bthe%2BGovernment%2Bof%2BTajikistan-Rules%2Bof%2BArrival%2Band%2BStay%2Bof%2BForeign%2BCitizens%2B2020.pdf/3ba225e0-c1de-e394-b20e-ab65e3db9ae2?t=1675065787415#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TM": [
+    {
+      "id": "s19-f01-018",
+      "phase": "before_go",
+      "title": "Entry declarations, onward travel, proof of funds",
+      "text": "Canadian and Australian official travel advice still describes a migration card and migration fee on arrival. Canadian guidance says keep the copy and return it at exit. Confirm current procedure with your sponsor or competent border authority in light of digital migration changes.",
+      "scope": "Consular advisory for Canadian/Australian travelers; current implementation, exceptions and fee should be confirmed, not a blanket passport-independent rule.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice",
+      "url": "https://travel.gc.ca/destinations/turkmenistan",
+      "checked": "2026-12-26"
+    }
+  ],
+  "RU": [
+    {
+      "id": "s19-f01-028",
+      "phase": "before_go",
+      "title": "Medicine, controlled substances, prescriptions",
+      "text": "Russian transport prosecutors explain that personal medicines containing narcotic or psychotropic substances require supporting medical documents listing the medicine and quantity, in Russian or with a notarized Russian translation, and a written passenger customs declaration. Check the ingredient classification before travel.",
+      "scope": "Travelers personally importing or exporting medicines containing narcotic or psychotropic substances through Russian customs; not general medicines, not automatic admissibility.",
+      "type": "Scoped official guidance",
+      "authority": "Russian transport prosecutors",
+      "url": "https://epp.genproc.gov.ru/ru/vstp/activity/legal-education/explain/e2149071/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BB": [
+    {
+      "id": "s19-f01-044",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If arriving in Barbados carrying foreign currency worth BDS$10,000 or more, tell Customs and ask how to make the current declaration before clearing the border. Keep proof of funds intended for re-export; the separate transfer-reporting law does not establish the passenger declaration boundary.",
+      "scope": "Barbados arrivals with foreign currency, conservative declaration advice; separate transfer-reporting law and departure restrictions.",
+      "type": "Scoped official advisory",
+      "authority": "Barbados Customs passenger SOP",
+      "url": "https://asycuda.customs.gov.bb/documents/PassengerSop.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ],
+  "CG": [
+    {
+      "id": "s19-f01-045",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "If carrying substantial cash into or out of the Republic of Congo, confirm the current declaration threshold and procedure directly with Customs before traveling. The regional financial-transfer guidance and local event guidance give different thresholds; do not assume an exemption.",
+      "scope": "Republic of Congo, not DRC; external CEMAC border regulatory rule versus event guidance; verify local procedure.",
+      "type": "Scoped official advisory",
+      "authority": "Republic of Congo Financial Transfers Regulatory Agency",
+      "url": "https://www.artf.cg/storage/download/publications/tCw5wc3bY46xAssqZXXiL14XXnVuqhSkFPdjJLxF.pdf#page=35",
+      "checked": "2026-12-26"
+    }
+  ],
+  "GD": [
+    {
+      "id": "s19-f01-046",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Before departing Grenada with foreign currency over US$10,000, ask Customs about the currency declaration and any authorization needed. The Caribbean Financial Action Task Force reports the 2024 Foreign Currency Export Order requires declaring amounts over that threshold. Arrival paperwork and currency rules are separate; confirm them with Customs before travel.",
+      "scope": "Grenada departure, foreign currency; official intergovernmental compliance report, not a definitive arrival threshold.",
+      "type": "Scoped official advisory",
+      "authority": "Caribbean Financial Action Task Force",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-fur/CFATF-Grenada-FUR.pdf.coredownload.inline.pdf#page=16",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ML": [
+    {
+      "id": "s19-f01-047",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "SN": [
+    {
+      "id": "s19-f01-048",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "TG": [
+    {
+      "id": "s19-f01-050",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "UEMOA nonresident travelers; foreign currency only, entry and exit. Effective August 1, 2025. Not a resident rule or general AML threshold.",
+      "type": "Scoped official guidance",
+      "authority": "BCEAO Instruction 06/07/2025/RFE",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f01Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f02Additions = {
+  "SB": [
+    {
+      "id": "s19-f02-053",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "For travel into or out of Solomon Islands, declare covered currency totaling SBD 50,000 or more (or foreign equivalent) to an authorized officer on the prescribed form. The Currency Declaration Act covers more than banknotes and coins, including negotiable instruments and specified valuables. Confirm the current form and exact threshold with Customs, especially at the boundary.",
+      "scope": "Both entry and departure; statutory minimum is inclusive unless changed by regulation. Statutory currency includes cash, monetary instruments, precious metals, precious stones, pearls, jewellery made of them and electronic currency.",
+      "type": "Scoped official guidance",
+      "authority": "Solomon Islands Attorney General’s Chambers, Currency Declaration Act 2009 ss2,3,16",
+      "url": "https://attorneygenerals.gov.sb/wp-content/uploads/2024/10/Currency-Declaration-Act-2009-No.-15-of-2009_as-at-010110.pdf#page=4",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BH": [
+    {
+      "id": "s19-f02-056",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "When entering Bahrain, be ready to disclose funds when requested by Customs and explain their source, type and amount; carry supporting evidence of the funds where appropriate. The disclosure-on-request rule also covers departure. Verify current declaration thresholds before traveling.",
+      "scope": "Bahrain airport, seaport or land customs offices; Article 3 disclosure upon request, not a numeric threshold or unlimited-cash entitlement.",
+      "type": "Scoped official guidance",
+      "authority": "Bahrain Ministry of Interior, Decision 207 of 2022, Article 3",
+      "url": "https://www.lloc.gov.bh/OG/3647.pdf#page=22",
+      "checked": "2026-12-26"
+    }
+  ],
+  "NE": [
+    {
+      "id": "s19-f02-057",
+      "phase": "before_go",
+      "title": "Cash, valuables and currency controls",
+      "text": "Under BCEAO Instruction 06/07/2025/RFE, nonresident travelers must declare foreign-currency cash means of payment in writing on entry and exit when their value exceeds XOF 500,000. Keep the entry declaration or an authorized foreign-banknote purchase receipt for re-export above that amount; the amount exported cannot exceed the declared or acquired amount. Other reporting requirements may apply.",
+      "scope": "Niger as UEMOA member; nonresident travelers, foreign currency only, entry and exit. Effective August 1, 2025. Not resident or general AML rule.",
+      "type": "Scoped official guidance",
+      "authority": "Central Bank of West African States (BCEAO)",
+      "url": "https://downloads.bceao.int/sites/default/files/2025-08/Instruction%20n%C2%B0%2006%2007%202025%20RFE%20relative%20%C3%A0%20la%20d%C3%A9livrance%20des%20allocations%20en%20devises%20aux%20voyageurs%20r%C3%A9sidents%20et%20non%20r%C3%A9sidents.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BN": [
+    {
+      "id": "s19-f02-068",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "Do not pack raw meat or raw fish products, temperature-sensitive processed meat or fish, or temperature-sensitive food without packaging that maintains its required temperature for personal import into Brunei. For other processed foods, check both BDFA personal import approval and Customs concession requirements before packing.",
+      "scope": "BDFA personal-consumption processed-food import guidance sections 1.1–1.2; no commercial import, fresh produce allowance, automatic release or specific concession quantity inferred.",
+      "type": "Scoped official guidance",
+      "authority": "Brunei Darussalam Food Authority",
+      "url": "https://bdfa.gov.bn/wp-content/uploads/2023/06/GUIDELINE-FOR-PERSONAL-CONCESSION-Public-13062023.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ],
+  "IL": [
+    {
+      "id": "s19-f02-069",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "When bringing regulated plant material in personal hand baggage through Ben Gurion airport, arrange the required plant-import authorisation in advance, notify the plant protection service before arrival, and show the material and approval to the inspector in the arrivals hall. The material may need transfer to the cargo quarantine station for inspection and clearance before release.",
+      "scope": "Ministry plant-quarantine procedure 01-02.03 dated 1 Jan 2019, Ben Gurion passenger terminal hand-baggage procedure for plant materials regulated by the 2009 regulations; confirm current advance-notice and clearance arrangements. Not all plants/foods at every crossing.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Ministry of Agriculture Plant Protection and Inspection Services",
+      "url": "https://www.gov.il/BlobFolder/policy/moag-pro-170/ar/procedure_yevu_tzmachim.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BD": [
+    {
+      "id": "s19-f02-074",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If arriving at Dhaka’s Hazrat Shahjalal International Airport with agricultural goods such as fruits, vegetables, spices or dried fruit, submit the plant-quarantine declaration at the arrivals desk. Arrange any required permit and phytosanitary certificate before travel with the plant quarantine authority. If departing with agricultural goods, apply to the quarantine office for the phytosanitary certificate 24 hours in advance.",
+      "scope": "Passenger procedures at Dhaka HSIA under Plant Quarantine Act 2011; specific items and applicable permits/exemptions must be checked. Do not extrapolate airport procedures to every border or the plant procedure to animal products.",
+      "type": "Scoped official guidance",
+      "authority": "Hazrat Shahjalal International Airport Plant Quarantine Office",
+      "url": "https://www.hsia.gov.bd/content-details/15/Plant-Quarantine",
+      "checked": "2026-12-26"
+    }
+  ],
+  "OM": [
+    {
+      "id": "s19-f02-075",
+      "phase": "before_go",
+      "title": "Food, plants, animals, soil and outdoor gear",
+      "text": "If travelling to Oman with live plants, arrange the applicable import permit through the customs declaration system before travel and confirm the plant-specific conditions with the agricultural authority.",
+      "scope": "Oman Embassy in the Netherlands advice for travellers to Oman; live plants only, especially travellers using that consular route; exact plant categories, exemptions, inspection and other food biosecurity conditions remain unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "Oman Ministry of Foreign Affairs, embassy in the Netherlands",
+      "url": "https://www.fm.gov.om/en/missions/om-nl-the-hague-em/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "BO": [
+    {
+      "id": "s19-f02-097",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check with Bolivian Customs and the health authorities before bringing vape devices or refill products. Article 14 of Law 1280 provides for regulation of imports and use of nicotine and nicotine-free electronic systems and heated tobacco. Ordinary tobacco baggage limits do not establish a vape allowance.",
+      "scope": "Framework law only; no verified current implementing passenger allowance, permission or ban.",
+      "type": "Scoped official advisory",
+      "authority": "Bolivia Official Gazette, Law 1280 Article 14",
+      "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/167994#page=5",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f02Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f03Additions = {
+  "IL": [
+    {
+      "id": "s19-f03-107",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For adult tourists entering Israel, Customs’ conditional personal-effects tax exemption covers through January 15, 2027, up to 10 mL of e-cigarette liquid, including liquid in cartridges or devices, and at most five filled non-refillable e-cigarettes. Under the published amendment, from January 16, 2027 through May 31, 2028 those limits reduce to 5 mL and three filled disposables. Check current Customs rules for your arrival date, especially from June 1, 2028, and declare goods outside the applicable exemption.",
+      "scope": "Ordinary tourist age 18 or older, accompanied conditional tax exemption only; quantities are joint restrictions, not cumulative extra liquid. Do not infer item admissibility beyond tax exemption, crew allowance, or Palestinian crossing treatment.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Tax Authority Customs Tariff rules, item 0071010000/9; Customs Tariff Amendment 9 of 2025",
+      "url": "https://shaarolami-query.customs.mof.gov.il/CustomspilotWeb/he/CustomsBook/Import/Rules?customsItemId=16026",
+      "checked": "2026-12-26"
+    }
+  ],
+  "MW": [
+    {
+      "id": "s19-f03-137",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping devices or refills into Malawi, ask Customs whether they must be declared and which duties or baggage exemptions apply. The gazetted 2025 tariff amendment raised import and excise duties on electronic cigarettes; the ordinary passenger cigarette allowance does not specify vaping goods.",
+      "scope": "Passenger baggage, including temporarily imported personal devices; tariff measures verified as enacted in 2025, not a verified current product-specific passenger rate, allowance or import prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Malawi Government Gazette, GN 25 (4 April 2025); Malawi Trade Portal",
+      "url": "https://portal.trade.gov.mw/en-gb/site/display/113",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f03Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f04Additions = {
+  "ML": [
+    {
+      "id": "s19-f04-174",
+      "phase": "before_go",
+      "title": "Camouflage, uniforms and symbolic attire",
+      "text": "Before packing clothing, fabric or accessories intended for military use (including military fatigues or camouflage) for Mali, obtain the Defence Ministry authorization required by Mali Customs or leave these items at home. Ask Customs before bringing civilian camouflage if its classification is unclear.",
+      "scope": "Import of military-use garments, fabrics and accessories; ordinary fashion camouflage not proven restricted; no public-wearing assertion.",
+      "type": "Scoped official guidance",
+      "authority": "Mali Customs, passenger declaration guidance and restrictive-prohibition list",
+      "url": "https://douanes.gouv.ml/quavez-vous-declarer",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f04Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f05Additions = {
+  "DJ": [
+    {
+      "id": "s19-f05-216",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Minimize non-biodegradable plastic bags and packaging before travel to Djibouti. The 2016 order prohibits importing and marketing non-biodegradable bags and packaging not produced domestically. Ask Customs about your personal baggage and any exceptions before departure.",
+      "scope": "Foreign-produced non-biodegradable plastic bags and packaging; application to individual passenger effects not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Djibouti Journal Officiel, Order 2016-284/PRE",
+      "url": "https://www.journalofficiel.dj/texte-juridique/arrete-n2016-284-pre-portant-interdiction-dimportation-et-de-commercialisation-des-sacs-plastiques-non-biodegradables-non-produits-en-republique-de-djibouti/",
+      "checked": "2026-12-26"
+    }
+  ],
+  "ET": [
+    {
+      "id": "s19-f05-219",
+      "phase": "before_go",
+      "title": "Plastic bags, disposable products and packaging",
+      "text": "Avoid packing single-use plastic bags for Ethiopia; choose reusable alternatives. Proclamation 1383/2025 prohibits import and use of single-use plastic, with a directive-based special-condition regime that expressly excludes plastic bags. Confirm product-specific exceptions and handling of passenger personal effects with Customs before travel.",
+      "scope": "Single-use plastics including bags; not all plastic products; personal passenger baggage application and current special-condition directives not confirmed.",
+      "type": "Scoped official guidance",
+      "authority": "Federal Negarit Gazette, Proclamation 1383/2025",
+      "url": "https://cerfepdb.gov.et/sites/default/files/2026-05/Proc.No%201383-2025%20Solid%20Waste%20Management%20and%20Disposal%20%281%29.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f05Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f10Additions = {
+  "MG": [
+    {
+      "id": "s19-f10-498",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying any protected wildlife specimen or souvenir out of Madagascar, ask the CITES management authority and Customs to identify its listing and applicable documentation. Law 2005-018 specifies export permits for Annex I–III specimens and exit authorization for Annex IV; certain dead-specimen personal or household effects under Annex II–IV have a limited statutory exception. Do not assume the exception applies to your item.",
+      "scope": "Listed wildlife specimens, parts or derivatives; local Annex IV separate; art. 23 exception limited to dead items/personal effects and chapter 3. Other bans, implementing rules and destination requirements may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Madagascar Law 2005-018 arts. 10, 23, official trade information portal",
+      "url": "https://www.pic.commerce.mg/sites/default/files/2023-02/L2005-018-VF.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f10Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
+const f11Additions = {
+  "TO": [
+    {
+      "id": "s19-f11-506",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before buying coral or giant-clam shell souvenirs in Tonga for export, check current CITES permit availability with the Ministry of Fisheries. Its coastal fisheries management plan addresses international trade in giant-clam shell souvenirs, and its FY2023–24 report describes unresolved negative non-detriment findings involving coral, giant clams and sharks. Do not assume souvenirs sold locally or a particular shell count are exportable.",
+      "scope": "Tonga listed marine specimens for international souvenir export. Management plan 2023–26 and historic ministry report; current permit issuance, specimen eligibility and personal allowances unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "Tonga Ministry of Fisheries",
+      "url": "https://tongafish.gov.to/images/Fisheries/National-Coastal-Fisheries-Management-and-Development-Plan-2023---2026.pdf#page=19",
+      "checked": "2026-12-26"
+    }
+  ]
+};
+for (const [code, notes] of Object.entries(f11Additions)) {
+  (travelRestrictions[code] ??= []).push(...notes);
+}
+
 export { travelRestrictions };
