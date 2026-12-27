@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.45 — User Guide
+# VisaBrowser v0.4.46 — User Guide
 
 Under **Preliminary passport and visa checks**, reviewed notices describe the specific scope, source and check date; they are not personalized or confirmed passport rules.
 
