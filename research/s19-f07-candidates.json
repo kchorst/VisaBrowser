@@ -1,0 +1,50 @@
+[
+  {
+    "rank": 334,
+    "code": "NE",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f07-334",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Canada advises against all travel to Niger. If already there, verify current curfew orders with local authorities before moving around and comply with the restrictions in affected areas. Emergency and movement measures apply in many regions; no nationwide uniform hours established.",
+      "scope": "Affected areas of Niger only; exact current hours, orders, and exceptions unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Global Affairs Canada",
+      "url": "https://travel.gc.ca/destinations/niger",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 344,
+    "code": "IM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f07-344",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "Check with the Isle of Man health authorities that your controlled medication qualifies under the local possession rules before relying on a prescription during your stay. The Manx Misuse of Drugs Act restricts possession subject to secondary legislation; prescription-based exemptions exist but foreign-prescription recognition is not established.",
+      "scope": "Controlled drugs in the Isle of Man during a stay; exact product and applicable secondary-legislation exemption, foreign prescription recognition and border permissions unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Isle of Man legislation; Tynwald",
+      "url": "https://legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/1976/1976-0021/1976-0021.pdf#page=11",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 345,
+    "code": "JM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f07-345",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "For medical cannabis in Jamaica, ask the Ministry of Health and Wellness whether the published nonresident medical-purpose permit procedure applies to you. Section 7D(10) of the Dangerous Drugs Act provides a conditional in-country purchase and possession provision for no more than two ounces at a time, requiring both supporting medical evidence and a valid Ministry permit. Do not assume a foreign prescription or decriminalization alone establishes lawful possession.",
+      "scope": "Nonresidents seeking to possess or purchase no more than two ounces of ganja at a time for medical or therapeutic purposes within Jamaica under the published section 7D(10), not import or general cannabis permission; current permit procedure and amendment status to verify.",
+      "type": "Scoped official guidance",
+      "authority": "Jamaica Ministry of Justice, Dangerous Drugs Act",
+      "url": "https://laws.moj.gov.jm/legislation/statutes/D/The%20Dangerous%20Drugs%20Act%20%282%29_0.pdf#page=13",
+      "checked": "2026-12-26"
+    }
+  }
+]

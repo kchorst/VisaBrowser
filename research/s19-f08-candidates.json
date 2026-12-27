@@ -1,0 +1,98 @@
+[
+  {
+    "rank": 360,
+    "code": "X-SAB",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f08-360",
+      "phase": "during_visit",
+      "title": "Medicines and substances while visiting",
+      "text": "If visiting Sabah or Sarawak with controlled medication, confirm whether it is lawful for you to possess under Malaysia's Dangerous Drugs Regulations. Regulation 6 requires authorized possession; specified lawful supply by registered practitioners or on lawfully issued prescriptions can qualify. Ask Malaysia's Pharmacy Enforcement Division about recognition of your exact foreign prescription; border allowance alone does not establish permission.",
+      "scope": "Sabah and Sarawak; drugs and preparations covered by regulation 6 during stay. Foreign prescriptions, ingredient-specific exceptions and lawful cross-border transport separately unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Malaysia Ministry of Health, Dangerous Drugs Regulations 1952 and Dangerous Drugs Act 1952",
+      "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/dangerous-drugs-regulations-1952-clean.pdf#page=4",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 378,
+    "code": "X-HAINAN",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f08-378",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "When visiting Hainan scenic attractions, respect local customs and posted visitor safety warnings; do not deface heritage sites, damage facilities or the environment, or ignore warnings against dangerous activities. The provincial scenic-area regulation provides for records of serious uncivilized visitor conduct.",
+      "scope": "Regulated scenic attractions in Hainan, article 29 and 30; not an island-wide general alcohol or tobacco rule.",
+      "type": "Scoped official guidance",
+      "authority": "National People’s Congress legal database, Hainan scenic-area management regulation arts. 29–30",
+      "url": "https://wb.flk.npc.gov.cn/dfxfg/PDF/d3092aef0959405591c0d3c33addfa14.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 381,
+    "code": "SX",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f08-381",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "Do not purchase alcohol to supply to minors on Sint Maarten. The police reminded adults that providing alcohol to minors is punishable, and vendors may request identification.",
+      "scope": "Dutch Sint Maarten; adult supply to minors and age verification, not a blanket public drinking prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Police Force of Sint Maarten (government notice, April 2026)",
+      "url": "https://www.sintmaartengov.org/news/Pages/KPSM-Urges-Strict-Age-Verification-During-Carnival-Season.aspx",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 384,
+    "code": "PF",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f08-384",
+      "phase": "during_visit",
+      "title": "Public conduct, alcohol, tobacco, vaping",
+      "text": "At tourism-service-managed public sites in French Polynesia, follow the site’s own rules and avoid drinking alcohol or creating disruptive noise there. Confirm specific restrictions at your chosen site.",
+      "scope": "Managed public sites, especially when occupying an area for an event; not a territory-wide alcohol or tobacco rule.",
+      "type": "Scoped official advisory",
+      "authority": "French Polynesia Service du Tourisme, site visits and occupation guidance",
+      "url": "https://www.service-public.pf/sdt/sites-touristiques-visites-et-occupations/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 387,
+    "code": "AS",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f08-387",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "Before organized filming or photography in the National Park of American Samoa, contact the park for a permit if the activity uses closed areas, exclusive site use, sets or staging beyond handheld equipment, or involves more than eight people. Confirm exceptions and any additional park requirements before shooting.",
+      "scope": "NPS park lands and waters; July 2026 superintendent compendium under 54 USC 100905, not all American Samoa photography.",
+      "type": "Scoped official guidance",
+      "authority": "National Park Service, American Samoa Superintendent’s Compendium (July 7 2026)",
+      "url": "https://www.nps.gov/npsa/learn/management/lawsandpolicies.htm",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 395,
+    "code": "HM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f08-395",
+      "phase": "during_visit",
+      "title": "Photography, filming, drones and privacy",
+      "text": "For a permitted expedition intending to photograph or film in the HIMI Marine Reserve’s yellow habitat-protection zone, check individual assessment and permits with the Australian Antarctic Division before departure. The zone’s published conditional approval covers photography and filming for both personal and commercial use only subject to specified usage rights and individual assessment.",
+      "scope": "Yellow IUCN IV zone, specified usage rights and permit assessment; not an island-wide prohibition or general authorization for ordinary cameras.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Antarctic Division, HIMI Marine Reserve IUCN IV zone approval",
+      "url": "https://www.antarctica.gov.au/site/assets/files/70005/heard_island_and_mcdonald_islands_marine_reserve_-_habitat_protection_yellow_zone_iucn_iv_-_general_approval.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  }
+]

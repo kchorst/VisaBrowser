@@ -1,0 +1,178 @@
+[
+  {
+    "rank": 251,
+    "code": "MR",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-251",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into accommodation in Mauritania, be ready to give your name, usual residence, nationality and arrival/departure details. The accommodation operator must maintain a register of overnight guests for administrative inspection.",
+      "scope": "Overnight guests in covered accommodation; operator recordkeeping, not a distinct personal police reporting obligation.",
+      "type": "Scoped official guidance",
+      "authority": "Mauritania Ministry of Interior, Decree 1964.169 Article 35(4)",
+      "url": "https://dgat.interieur.gov.mr/sites/default/files/2025-06/1-%20D%C3%A9cret%20n%C2%B0%201964.169%20du%2015%20decembre%201964-Consolid%C3%A9.pdf#page=9",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 252,
+    "code": "MS",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-252",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At hotels and guesthouses covered by Montserrat’s Hotels Tax Act, supply your permanent address and occupation or qualification and sign the guest register when checking in and immediately before checking out, unless unable to sign.",
+      "scope": "Hotel/guesthouse register under tax legislation; not a visit to police or a foreigner-specific immigration requirement.",
+      "type": "Scoped official guidance",
+      "authority": "Montserrat Hotels Tax Act Cap.17.13 section 6",
+      "url": "https://www.gov.ms/wp-content/uploads/2020/06/Hotels-Tax-Act.pdf#page=10",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 253,
+    "code": "PF",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-253",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When arriving at covered hotels, guesthouses, furnished tourist accommodation or campsites in French Polynesia, expect to complete and sign an individual police registration form for foreign guests as required by the accommodation operator.",
+      "scope": "Foreign guests in listed lodging types; unfurnished rentals excluded; provider administers the form, not separate personal registration with police.",
+      "type": "Scoped official guidance",
+      "authority": "French CESEDA Articles R814-1 to R814-4 and overseas application chapter; 1 October 2015 police-form order",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000042805028/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 267,
+    "code": "X-JEJ",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-267",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When staying in covered accommodation on Jeju during a qualifying infectious-disease or terrorism alert, short-stay foreign visitors must provide passport or other required travel-document information to their host. The operator reports it to immigration within 12 hours of check-in or alert issuance. Check the current alert and reporting status; this is not a blanket year-round tourist registration rule.",
+      "scope": "Short-stay foreign nationals at legally designated accommodations during qualifying alerts, Korea-wide law applies to Jeju; current alert status unverified.",
+      "type": "Scoped official guidance",
+      "authority": "Republic of Korea Immigration Act Article 81-3; Korea Immigration Service short-stay accommodation reporting notice",
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031822715",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 268,
+    "code": "X-SAB",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-268",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "For hotel or lodging-house check-in in Kota Kinabalu, Sabah, be ready to provide your travel document number, nationality and other particulars for the operator’s guest register. Check separately when staying elsewhere in Sabah or Sarawak.",
+      "scope": "Kota Kinabalu local lodging by-law; licensed operators keep records, not proof of unified Sabah/Sarawak or separate immigration registration.",
+      "type": "Scoped official guidance",
+      "authority": "Kota Kinabalu City Hall Hotel and Lodging Houses By-laws 1966 §9",
+      "url": "https://dbkk.sabah.gov.my/sites/default/files/uploads/downloads/2024-07/hotel_and_lodging_houses_by_law_1966.pdf#page=5",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 271,
+    "code": "BZ",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-271",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into regulated tourist accommodation in Belize, be ready to provide your name, home address, passport or ID number and signature for the establishment’s guest register.",
+      "scope": "Tourist accommodation operator register under hospitality rules; not separate police registration by foreign visitors.",
+      "type": "Scoped official guidance",
+      "authority": "Belize Hotels and Tourist Accommodation Act subsidiary regulations, regulation 41",
+      "url": "https://belizetourismboard.org/wp-content/uploads/2016/04/Chapter-285-Hotel-Tourist-Accommodation-Act-Subsidiary-Laws.pdf#page=27",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 274,
+    "code": "MV",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-274",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "At Maldivian tourist resorts, hotels, guesthouses or tourist vessels, expect the operator to maintain a guest register and guest registration card for Green Tax compliance. Provide accurate check-in information and ask your operator what documents it needs.",
+      "scope": "Guest records kept by covered businesses for tax administration; no personal immigration reporting obligation or universal passport-copy requirement established.",
+      "type": "Scoped official guidance",
+      "authority": "Maldives Inland Revenue Authority, Green Tax Regulation November 2026",
+      "url": "https://mira.gov.mv/Files/GetFile/81eaec4c-6844-4817-b28e-04092f9f0558#page=13",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 278,
+    "code": "X-GAL",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-278",
+      "phase": "during_visit",
+      "title": "Accommodation and local registration",
+      "text": "When checking into regulated tourist accommodation in the Galápagos, provide the requested information and identity documents for everyone entering. The accommodation provider maintains a daily register of guests and supplies data to competent authorities when required.",
+      "scope": "Guest check-in duty and operator daily accommodation register in Galápagos; separate from Transit Control Card or park-site registration.",
+      "type": "Scoped official guidance",
+      "authority": "Ecuador Ministry of Tourism, Galápagos Tourist Accommodation Regulation Articles 5 and 6",
+      "url": "https://www.turismo.gob.ec/wp-content/uploads/2017/09/2.REGLAMENTO-ALOJAMIENTO-TURISTICO-GALAPAGOS.pdf#page=3",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 284,
+    "code": "MP",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-284",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "When traveling with children on Saipan, plan around the statutory minor loitering curfew: under 16, 9 p.m.–5 a.m.; ages 16–17, 10 p.m.–5 a.m. Exceptions include accompaniment by a parent, guardian or adult with lawful custody, qualifying supervised activities and direct travel to or from them, and lawful employment/direct travel. Confirm current local enforcement.",
+      "scope": "Saipan only; under-18 public-place loitering, not a general adult curfew or all-CNMI movement ban.",
+      "type": "Scoped official guidance",
+      "authority": "CNMI Saipan Local Laws 8-3 and 11-4; 10 CMC §§3311–3319",
+      "url": "https://cnmilaw.gov/commonwealth-code/8144",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 290,
+    "code": "EE",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-290",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Official indexed State Borders Act text indicates police permission is required to be on the Narva River, reservoir, lakes Vaniku, Pattina, Kriiva and Pabra or their islets from half an hour after sunset until half an hour before sunrise. Confirm current restrictions with the Estonian Police and Border Guard Board before going.",
+      "scope": "Named Estonian border waters and small islands only; State Borders Act §9⁶(3), not a nationwide curfew.",
+      "type": "Scoped official advisory",
+      "authority": "Riigi Teataja, State Borders Act §9⁶(3)",
+      "url": "https://www.riigiteataja.ee/en/akt/514112013026?leiaKehtiv=",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 298,
+    "code": "ML",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f06-298",
+      "phase": "during_visit",
+      "title": "Curfews, movement and security restrictions",
+      "text": "Australia advises against all travel to Mali. If already there, confirm any current local curfew and movement restrictions before leaving your accommodation, carry identification and follow official instructions. Curfews can change at short notice.",
+      "scope": "Mali; current state-of-emergency advisory, not a single nationwide timed order. Dioïla December order is temporary.",
+      "type": "Scoped official advisory",
+      "authority": "Australian DFAT Smartraveller; AMAP regional order reporting",
+      "url": "https://www.smartraveller.gov.au/destinations/africa/mali",
+      "checked": "2026-12-26"
+    }
+  }
+]
