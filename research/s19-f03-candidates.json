@@ -1,0 +1,194 @@
+[
+  {
+    "rank": 103,
+    "code": "CU",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-103",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Leave electronic cigarettes and personal vaporizers at home when traveling to Cuba. Canada’s current travel advice warns that these devices are not allowed into Cuba and will be seized on arrival. Do not pack cannabis-containing or cannabis-related vaping products. Ask Cuban Customs before bringing refill-only products.",
+      "scope": "Ordinary visitor luggage and e-cigarette/personal vaporizer devices; Canada consular advice, not an assertion that the Cuban law prohibits every nicotine refill in isolation.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice; Cuba Ministry of Public Health Resolution 23/2020",
+      "url": "https://travel.gc.ca/destinations/cuba",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 106,
+    "code": "GG",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-106",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check Guernsey Customs before traveling with vaping liquid: the States approved a new excise-duty regime effective November 9, 2026, at £2.20 per 10 mL. A separate resolution directed a 50 mL personal duty-free relief, but confirm that relief and how to declare any excess before relying on it.",
+      "scope": "Guernsey arrival, consumer-ready/intended vaping liquids; recognizes duty, not device import permission. No inference for Sark or another Crown Dependency.",
+      "type": "Scoped official advisory",
+      "authority": "Guernsey States of Deliberation, Excise Duties (Budget) Ordinance 2026 and November 6 resolutions 10 and 13",
+      "url": "https://parliament.gg/parliamentary-business/assets/resolutions/resolution-xviii-2026-2026-11-06#page=4",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 107,
+    "code": "IL",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f03-107",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "For adult tourists entering Israel, Customs’ conditional personal-effects tax exemption covers through January 15, 2027, up to 10 mL of e-cigarette liquid, including liquid in cartridges or devices, and at most five filled non-refillable e-cigarettes. Under the published amendment, from January 16, 2027 through May 31, 2028 those limits reduce to 5 mL and three filled disposables. Check current Customs rules for your arrival date, especially from June 1, 2028, and declare goods outside the applicable exemption.",
+      "scope": "Ordinary tourist age 18 or older, accompanied conditional tax exemption only; quantities are joint restrictions, not cumulative extra liquid. Do not infer item admissibility beyond tax exemption, crew allowance, or Palestinian crossing treatment.",
+      "type": "Scoped official guidance",
+      "authority": "Israel Tax Authority Customs Tariff rules, item 0071010000/9; Customs Tariff Amendment 9 of 2025",
+      "url": "https://shaarolami-query.customs.mof.gov.il/CustomspilotWeb/he/CustomsBook/Import/Rules?customsItemId=16026",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 113,
+    "code": "PS",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-113",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the responsible crossing authority before packing vaping devices or liquids for Palestine. WHO’s 2025 country profile, reporting 2024 policy, records a general import ban for nicotine and nicotine-free electronic delivery systems in the occupied Palestinian territory. Do not assume a personal-baggage exception or that a rule for entry into Israel applies at a Palestinian crossing.",
+      "scope": "WHO 2024 reported policy, not a verified passenger-specific statute. Crossing authority, geographical implementation and possible personal exceptions unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "World Health Organization, 2025 global tobacco epidemic country profile",
+      "url": "https://cdn.who.int/media/docs/default-source/country-profiles/tobacco/gtrc-2025/tobacco-2025-pse.pdf?download=true#page=7",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 116,
+    "code": "SV",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-116",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing nicotine-containing vape liquids for El Salvador, ask the Ministry of Health and Customs whether a personal-consumption import authorization is required for your status. The published authorization procedure includes electronic-device liquids and asks foreign applicants for a resident card. Do not assume the ordinary passenger cigarette allowance covers vape liquid.",
+      "scope": "Personal-consumption tobacco or derivative product authorization; ordinary nonresident tourist treatment not established; not a statement that all vape devices are banned or permitted.",
+      "type": "Scoped official advisory",
+      "authority": "El Salvador Diario Oficial, Tobacco Control Regulation Art. 13-A and Legislative Assembly traveler baggage law",
+      "url": "https://www.diariooficial.gob.sv/seleccion/30159#page=48",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 120,
+    "code": "X-ABK",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-120",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "If considering lawful travel to Abkhazia, do not pack electronic cigarettes or vaping liquids without specific confirmation of admissibility. The de facto customs authority identifies these products as prohibited imports and reports seizures at its customs post and local shops. Check the Georgian authorities separately about the legality of the planned route.",
+      "scope": "De facto customs import enforcement; no permission to use any particular crossing, no confirmed individual traveler exemption, and no claim that all personal-use quantities have been adjudicated.",
+      "type": "Scoped official advisory",
+      "authority": "Abkhazia de facto State Customs Committee",
+      "url": "https://customsra.com/nikotinosoderzhashhaja-produkcija-izjata-na-t-p-psou/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 123,
+    "code": "X-NCY",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-123",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping products into northern Cyprus, consult the local customs authorities and leave affected items at home unless they confirm a valid exception. The Turkish Cypriot administration’s import rules list refillable liquid cigarettes, electronic hookahs, cartridges with or without nicotine, associated devices and refill liquids among prohibited imports.",
+      "scope": "Turkish Cypriot-administered area import regulation, not Republic of Cyprus or mainland Turkey baggage rules; traveler-specific exemptions, disposable models and Green Line crossing details remain unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Turkish Cypriot administration, Central Legislation Department, Import and Export Regulation Schedule 10 item 6",
+      "url": "https://mevzuat.gov.ct.tr/Portals/48/Ithalat%20ve%20Ihracat%20%28Duzenleme%20ve%20Denetim%29%20Tuzugu%2025_11_26_1.pdf#page=43",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 130,
+    "code": "AX",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-130",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Check the applicable product and route rules with Finnish Customs before travelling to Åland with e-cigarettes or nicotine liquid. Official Nordic cooperation guidance explicitly lists both among goods subject to special import rules; do not rely on the general traveller value allowance or ferry tax-free sales alone.",
+      "scope": "Arrival in Åland, including travel across its special fiscal border; no specific permitted volume, strength, route exemption or guaranteed admissibility established.",
+      "type": "Scoped official advisory",
+      "authority": "Nordic Council of Ministers, Info Norden",
+      "url": "https://www.norden.org/sv/info-norden/tullbestammelser-pa-aland",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 137,
+    "code": "MW",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f03-137",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before bringing vaping devices or refills into Malawi, ask Customs whether they must be declared and which duties or baggage exemptions apply. The gazetted 2025 tariff amendment raised import and excise duties on electronic cigarettes; the ordinary passenger cigarette allowance does not specify vaping goods.",
+      "scope": "Passenger baggage, including temporarily imported personal devices; tariff measures verified as enacted in 2025, not a verified current product-specific passenger rate, allowance or import prohibition.",
+      "type": "Scoped official advisory",
+      "authority": "Malawi Government Gazette, GN 25 (4 April 2025); Malawi Trade Portal",
+      "url": "https://portal.trade.gov.mw/en-gb/site/display/113",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 138,
+    "code": "X-KUR",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-138",
+      "phase": "before_go",
+      "title": "Vaping devices, tobacco and alcohol",
+      "text": "Before packing a vape for the Kurdistan Region, seek confirmation from the regional customs authority; consider leaving it at home if the rule cannot be confirmed. Erbil Governorate reported confiscations and closure of businesses trading in vaping devices in June 2025. Do not assume a federal Iraqi import policy also establishes permission at a regional crossing.",
+      "scope": "Erbil official commercial enforcement evidence only; current personal-use passenger possession or entry scope in the Kurdistan Region remains unverified.",
+      "type": "Scoped official advisory",
+      "authority": "Erbil Governorate, 2 June 2025",
+      "url": "https://www.erbil.gov.krd/app/node/11112",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 139,
+    "code": "GQ",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-139",
+      "phase": "before_go",
+      "title": "Air travel: power banks and spare batteries",
+      "text": "If flying on Ethiopian Airlines, pack power banks in cabin baggage, protect them from damage and short circuits, keep them with you or under the seat, and do not use or recharge them in flight. The airline’s main baggage page specifies no more than two and an aggregate rating of 100 Wh; confirm the exact capacity limit with the operating airline before departure because some regional pages display conflicting limits.",
+      "scope": "Ethiopian Airlines operated flights only; other carriers and Equatorial Guinea national airport requirements not established.",
+      "type": "Scoped official advisory",
+      "authority": "Ethiopian Airlines",
+      "url": "https://www.ethiopianairlines.com/information/baggage-information/restricted-items",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 148,
+    "code": "GF",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f03-148",
+      "phase": "before_go",
+      "title": "Air travel: power banks and spare batteries",
+      "text": "Before flying from French Guiana, check the permitted power-bank capacity and packing with every operating airline, including connecting flights. French civil aviation guidance specifically warns that airlines may impose different carriage restrictions; removable lithium power banks must meet cabin-carriage conditions.",
+      "scope": "French civil aviation guidance; airline-specific restrictions, quantities and approvals may differ. Not a blanket airline policy.",
+      "type": "Scoped official advisory",
+      "authority": "French Directorate-General for Civil Aviation (DGAC)",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/articles-reglementes-interdits-avion-helicoptere",
+      "checked": "2026-12-26"
+    }
+  }
+]
