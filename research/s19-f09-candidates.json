@@ -1,0 +1,162 @@
+[
+  {
+    "rank": 401,
+    "code": "CK",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-401",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "In the Cook Islands, do not deliberately interfere with religious services or disturb people conducting or attending them without lawful justification. The Crimes Act provides a specific offence for disrupting public worship.",
+      "scope": "Religious service or lawful religious meeting, not ordinary discussion, all religion or proselytism.",
+      "type": "Scoped official guidance",
+      "authority": "Cook Islands Crimes Act 1969 section 100, revised laws",
+      "url": "https://faolex.fao.org/docs/pdf/cok247128.pdf#page=3",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 404,
+    "code": "IO",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-404",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "For any authorized visit to BIOT, do not damage sacred objects or places of worship with intent to insult religion, disturb lawful worship, or deliberately use words, sounds or gestures to wound another person’s religious feelings.",
+      "scope": "BIOT Penal Code specific offenses; exceptional permitted visitors only. Not a general travel authorization or ban on private faith.",
+      "type": "Scoped official guidance",
+      "authority": "BIOT Penal Code 1981, revised edition, sections 114–117",
+      "url": "https://www.biot.gov.io/wp-content/uploads/The-Penal-Code-1981-C.2-1.pdf#page=52",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 408,
+    "code": "UM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-408",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "If specifically authorized to visit Midway Atoll National Wildlife Refuge, avoid threatening behavior, abusive language directed at others, and unreasonable noise or offensive gestures when intended to cause public alarm, inconvenience or annoyance or recklessly risking that result.",
+      "scope": "Midway Atoll only; authorized access only; statutory breach-of-peace conditions, not a general religious speech prohibition or other outlying islands.",
+      "type": "Scoped official guidance",
+      "authority": "US Code of Federal Regulations 50 CFR Part 38 §38.9",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xhtml/CFR-2025-title50-vol9-part38.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 416,
+    "code": "BI",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-416",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "In Burundi, do not publicly preach atheism or proclaim yourself to be God. The 2022 law governing religious confessions explicitly prohibits these acts even when done in an individual capacity.",
+      "scope": "The specific acts identified in Article 2; not a prohibition on personal nonbelief, ordinary private religious practice or all foreign preaching.",
+      "type": "Scoped official guidance",
+      "authority": "Burundi Law No.1/30 of 16 Sept 2022, Article 2",
+      "url": "https://primature.gov.bi/wp-content/uploads/2026/08/loi_confessions_religieuses.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 418,
+    "code": "ZM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-418",
+      "phase": "during_visit",
+      "title": "Religious and speech restrictions",
+      "text": "Before organizing a public meeting, procession or demonstration in Zambia, check with local police about current advance-notice rules. The published Public Order Act requires at least seven days’ notice from organizers; written religious-organization exemptions can apply. A 2026 replacement bill has been proposed, so verify which law is operative before relying on the timing.",
+      "scope": "Organizer of public meeting/procession/demonstration, not ordinary attendance or private worship; commencement of replacement not verified.",
+      "type": "Scoped official guidance",
+      "authority": "Zambia Public Order Act sections 5 and 8; proposed Public Gathering Bill 2026",
+      "url": "https://www.parliament.gov.zm/sites/default/files/documents/acts/Public%20Order%20Act.pdf#page=5",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 430,
+    "code": "BF",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-430",
+      "phase": "during_visit",
+      "title": "Payments, currency and local transactions",
+      "text": "Plan to make ordinary purchases in Burkina Faso with CFA francs, preferably small denominations. Canada’s travel advisory says most transactions are cash-based and change may be difficult to obtain. ATMs are available in major cities; verify access and merchant acceptance in advance.",
+      "scope": "Ordinary short visitor retail payments; not authorization for establishing commercial enterprise or conducting work.",
+      "type": "Scoped official advisory",
+      "authority": "Government of Canada travel advice; BCEAO legal tender communiqué",
+      "url": "https://voyage.gc.ca/destinations/burkina-faso",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 437,
+    "code": "X-KUR",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-437",
+      "phase": "during_visit",
+      "title": "Telecom, GPS and communications regulations",
+      "text": "In the Kurdistan Region of Iraq, be particularly cautious about messages and posts on phones, social media and email. A September 2026 UK government country report identifies regional laws criminalizing alleged misuse of communications, including threats, slander, insults, disclosure of private conversations and content deemed contrary to public morals, with broadly interpreted terms.",
+      "scope": "Regional communications-use risk, not a device import/registration prohibition or all speech ban.",
+      "type": "Scoped official advisory",
+      "authority": "UK Home Office country policy and information note, Kurdistan Region of Iraq, September 2026",
+      "url": "https://www.gov.uk/government/publications/iraq-country-policy-and-information-notes/country-policy-and-information-note-opposition-to-the-government-in-the-kurdistan-region-of-iraq-kri-iraq-july-2023-accessible",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 440,
+    "code": "EG",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-440",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "For Egypt’s protected areas, check the official reserve directory for the specific location before departure. Some sites need special permits; where online booking is offered, book one reserve per order, keep an individual visitor ticket and present it at the gate. Check campsite and overnight arrangements separately.",
+      "scope": "Site-specific bookings via Ministry trial portal where available; not universal booking or permission for all reserves.",
+      "type": "Scoped official advisory",
+      "authority": "Egypt Ministry of Environment Protected Areas terms and policies",
+      "url": "https://parks.moenv.gov.eg/reserves/en/information/policies/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 448,
+    "code": "SR",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-448",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Before entering a nature reserve in Suriname, including the Central Suriname Nature Reserve around Tafelberg, check whether the Forest Service has closed all or part of your intended destination. Entry to a closed reserve area requires written permission from the head of the Forest Service and compliance with its conditions.",
+      "scope": "Closed portions of reserves under Nature Protection Act, not claim that all reserves are closed or every tourist requires an entry permit.",
+      "type": "Scoped official guidance",
+      "authority": "Suriname Forest Service guidance on Nature Protection Act Article 4",
+      "url": "https://gov.sr/wp-content/uploads/2022/10/Tafelberg-de-enige-Roraima-zandsteenberg-in-Suriname.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 449,
+    "code": "SY",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f09-449",
+      "phase": "during_visit",
+      "title": "Protected zones and special access permits",
+      "text": "Do not plan a visit to the Halabiye and Zalabiye archaeological sites in Syria. The local tourism director told the state news agency that neither site was receiving visitors because war remnants remain to be cleared. Recheck official safety and access information; travel advisories against travel to Syria remain separate.",
+      "scope": "Two named archaeological sites only; temporary access situation, not all Syria reserves or permanent closure.",
+      "type": "Scoped official advisory",
+      "authority": "Syrian Arab News Agency, statement of Deir Ezzor Tourism Director",
+      "url": "https://sana.sy/en/tour-syria/2360607/",
+      "checked": "2026-12-26"
+    }
+  }
+]

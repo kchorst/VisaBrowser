@@ -357,11 +357,11 @@
     "decision": "hold",
     "source_urls": [
       "https://unece.org/sites/default/files/2025-10/ECE_TRADE_TM_2025_2R.pdf#page=78",
-      "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20komunalnim%20djelatnostima/Osnovni%20tekst%20zakona%20sa%20izmjenama/000%2030-04%20Zakon%20o%20komunalnim%20djelatnostima.pdf#page=42"
+      "https://belarus.un.org/en/49505-single-use-plastic-plates-cutlery-and-food-packaging-will-be-banned-belarus-january-2021"
     ],
-    "summary": "No Brčko District-specific passenger plastics requirement established.",
-    "condition": "Brčko local jurisdiction and personal baggage.",
-    "reason": "UNECE document previously inaccessible; district communal activities statute does not establish personal plastic restrictions. Do not extend broad Bosnia packaging policies to passenger scope.",
+    "summary": "No Brest/Grodno-specific personal plastics requirement established.",
+    "condition": "Belarus Brest/Grodno travel and ordinary personal baggage; business food-service measures do not establish passenger restrictions.",
+    "reason": "Correction: prior supplementary Brčko source mismatched destination X-BRG. UNECE lead concerns Belarus; direct UN Belarus describes Council of Ministers Resolution 7 of 13 January 2020 and food-service/retailer packaging measures, not Brest/Grodno passenger import or personal-use restrictions. Preserve original and residual hold.",
     "apps": "none",
     "evidence_kind": "hold",
     "residual_hold": true,

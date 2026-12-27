@@ -1,0 +1,98 @@
+[
+  {
+    "rank": 503,
+    "code": "HM",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f11-503",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying protected wildlife products from Heard Island and McDonald Islands to another country, confirm the CITES permit or applicable personal-effects exception with Australia's wildlife-trade authority. The EPBC Act includes exports from external territories but excludes movements to mainland Australia or another Australian external territory from this definition. Separate local collection and destination restrictions still apply.",
+      "scope": "HIMI international wildlife export from territory; domestic Australian legs excluded only under EPBC Part 13A definition, not a collection or carriage exemption. Species, personal-effects exceptions and specific port formalities unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation, EPBC Act Part 13A ss303BC, 303CC",
+      "url": "https://www.legislation.gov.au/C2004A00485/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_2/document_2.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 506,
+    "code": "TO",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f11-506",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before buying coral or giant-clam shell souvenirs in Tonga for export, check current CITES permit availability with the Ministry of Fisheries. Its coastal fisheries management plan addresses international trade in giant-clam shell souvenirs, and its FY2023–24 report describes unresolved negative non-detriment findings involving coral, giant clams and sharks. Do not assume souvenirs sold locally or a particular shell count are exportable.",
+      "scope": "Tonga listed marine specimens for international souvenir export. Management plan 2023–26 and historic ministry report; current permit issuance, specimen eligibility and personal allowances unresolved.",
+      "type": "Scoped official advisory",
+      "authority": "Tonga Ministry of Fisheries",
+      "url": "https://tongafish.gov.to/images/Fisheries/National-Coastal-Fisheries-Management-and-Development-Plan-2023---2026.pdf#page=19",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 507,
+    "code": "VI",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f11-507",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "For an international trip from the U.S. Virgin Islands with wildlife souvenirs, confirm CITES requirements with U.S. Fish and Wildlife Service and the destination country. U.S. wildlife regulations include the USVI and recognize only conditional personal-effects exceptions; a purchase receipt by itself is not proof of permission. A direct domestic U.S. journey and international transit are different, and agricultural/other wildlife restrictions still apply.",
+      "scope": "USVI foreign-bound wildlife specimens; CITES personal-effects eligibility, actual designated port or inspection process, and any other domestic carriage restrictions unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "U.S. Fish and Wildlife Service, 50 CFR §§10.12, 23.15",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol1/xhtml/CFR-2025-title50-vol1-chapI-subchapB.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 510,
+    "code": "X-ASH",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f11-510",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying protected wildlife specimens from Ashmore or Cartier Islands to a foreign country, confirm the CITES permit or applicable personal-effects exemption with Australia's wildlife-trade authority. The EPBC Act includes external-territory exports but excludes direct movements to mainland Australia or another Australian external territory from this definition. Marine park collecting restrictions and destination rules remain separate.",
+      "scope": "Ashmore/Cartier foreign-bound wildlife specimen movements, not domestic direct Australian leg or collection authorization. Species, any exceptions and actual port/landing procedures unresolved.",
+      "type": "Scoped official guidance",
+      "authority": "Australian Federal Register of Legislation, EPBC Act Part 13A ss303BC, 303CC",
+      "url": "https://www.legislation.gov.au/C2004A00485/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_2/document_2.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 521,
+    "code": "EH",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f11-521",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "If planning to take a dog or cat into Western Sahara through a Moroccan-administered crossing, contact ONSSA before booking. Its published veterinary import-post order lists the Dakhla and Laayoune airports and ports and the Guerguarate land crossing; its dog/cat page provides origin-specific health certificate forms. Verify that your exact crossing handles accompanied pets and what documents and checks apply.",
+      "scope": "Moroccan-administered routes named by ONSSA only; not other parts of Western Sahara, no endorsement of sovereignty, no uniform pet eligibility, current crossing operation or clearance guarantee.",
+      "type": "Scoped official advisory",
+      "authority": "Moroccan ONSSA, Joint Order 1726-96 and dog/cat import guidance",
+      "url": "https://www.onssa.gov.ma/wp-content/uploads/2026/01/ARR.1726-96.ENG_.c1.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 527,
+    "code": "TK",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f11-527",
+      "phase": "before_go",
+      "title": "Pets and animal importation",
+      "text": "Before taking a pet to Tokelau, ask the Tokelau Biosecurity Service and your destination village whether the animal can enter and be kept there. The published Biosecurity Rules provide an animal import-permit framework; obtain any required approval before booking travel. Do not assume dog or cat admission is available.",
+      "scope": "Tokelau animal import and destination village keeping rules; published 2003 rules, current operative updates/conditions and dog/cat eligibility not confirmed; separate Samoan transit.",
+      "type": "Scoped official advisory",
+      "authority": "FAOLEX reproduction of Tokelau Biosecurity Rules 2003",
+      "url": "https://faolex.fao.org/docs/pdf/tok51787.pdf#page=6",
+      "checked": "2026-12-26"
+    }
+  }
+]

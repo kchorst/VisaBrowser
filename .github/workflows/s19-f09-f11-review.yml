@@ -1,0 +1,96 @@
+name: S19 F09-F11 cumulative additive follow-up review
+on:
+  push:
+    branches: [s19-f09-f11-review-20261226]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: s19-passport-refresh-review-only
+          path: review-artifact
+          run-id: 51397214436
+          github-token: ${{ github.token }}
+      - name: Verify exact captured passport candidate
+        run: |
+          echo 'a423a2a6ba3ae893efdb367126f7978b4297a8a54f87f6a3fe395f81b6fd5f8e  review-artifact/site/data/index.json' | sha256sum -c
+          echo '30ae7cfc08d27921f1ccc26ebbe5b229daf409b0f48a03996fb80386d9a1ce3d  review-artifact/site/data/offline-manifest.json' | sha256sum -c
+          rm -rf site/data
+          cp -a review-artifact/site/data site/data
+          pip install -r scripts/requirements.txt
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 88a0eec446ceeec62ab981214fcb65667817524b
+          path: travel-prep
+          persist-credentials: false
+      - name: Apply and verify additive candidates
+        run: |
+          python scripts/stage-f01.py
+          python scripts/stage-f02.py
+          python scripts/stage-f03.py
+          python scripts/stage-f04-f05.py f04
+          python scripts/stage-f04-f05.py f05
+          python scripts/stage-f06-f08.py f06
+          python scripts/stage-f06-f08.py f07
+          python scripts/stage-f06-f08.py f08
+          python scripts/stage-f09-f14.py f09
+          python scripts/stage-f09-f14.py f10
+          python scripts/stage-f09-f14.py f11
+          node scripts/verify-f11-topic-labels.mjs
+          python scripts/validate.py
+          npm test
+          python -m unittest discover -s tests -p 'test_*.py'
+          git diff -- site/travel-restrictions-update.js > evidence/f11-cumulative-vb.patch
+          git -C travel-prep diff -- travel-restrictions-update.js > evidence/f11-cumulative-tp.patch
+      - name: Build and verify Travel-Prep
+        working-directory: travel-prep
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/prepare-pages-artifact.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          cp research/s10-coverage.csv ../evidence/f11-coverage-before.csv
+          cp research/s10-review.csv ../evidence/f11-review-before.csv
+          node scripts/test-coverage.mjs --report
+          node scripts/test-coverage.mjs
+          python ../scripts/verify-f11-coverage.py
+          python scripts/test-first-scan-alerts.py
+          git diff -- research/s10-coverage.csv research/s10-review.csv > ../evidence/f11-coverage.patch
+      - name: Browser candidate and regression checks
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install chromium
+          python -u tests/browser-f11.py
+          python -u tests/browser_acceptance.py
+          cd travel-prep
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          python -m http.server 8611 --bind 127.0.0.1 --directory dist &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/ python -u scripts/test-pages.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s19-f09-f11-review-results
+          path: evidence/
+          if-no-files-found: warn
+          retention-days: 90

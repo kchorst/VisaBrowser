@@ -1,0 +1,114 @@
+[
+  {
+    "rank": 471,
+    "code": "AZ",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f10-471",
+      "phase": "during_visit",
+      "title": "Shells, sand, rocks, coral and souvenirs",
+      "text": "Do not collect plant or mushroom species listed in Azerbaijan's Red Book. Before gathering any permitted wild berries, mushrooms, medicinal plants or other forest products for personal use, check the specific forest, park or reserve's restrictions.",
+      "scope": "Azerbaijan Forest Code art. 53; personal gathering in forests, with restrictions or prohibitions possible in national parks, reserves and other protected areas.",
+      "type": "Scoped official guidance",
+      "authority": "Azerbaijan official e-Qanun, Forest Code art. 53",
+      "url": "https://frameworks.e-qanun.az/46/f_46941.html",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 474,
+    "code": "ME",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f10-474",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If carrying cash or covered payment instruments worth €10,000 or more into or out of Montenegro, use the border Customs declaration form. At exactly €10,000, Customs' traveler guidance explicitly calls for declaration despite its separate wording about sums up to that amount; confirm any clarification before departure.",
+      "scope": "Montenegro accompanied cross-border cash/payment instruments; cautious action at exact equality.",
+      "type": "Scoped official advisory",
+      "authority": "Montenegro Customs Administration traveler information",
+      "url": "https://info.carina.co.me/index.php/informacije-za-putnike",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 482,
+    "code": "GU",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f10-482",
+      "phase": "during_visit",
+      "title": "Export, departure and customs rules",
+      "text": "If you are an eligible returning U.S. resident arriving from Guam in the U.S. customs territory, check the conditional US$1,600 personal/household goods duty exemption; no more than US$800 may have been obtained outside the eligible insular possessions. Declare your acquisitions and confirm eligibility and separate product limits with CBP before travel.",
+      "scope": "Returning resident only; eligible personal/household goods acquired during journey; direct or indirect arrival from Guam; not resale/commission goods, and other eligibility conditions apply.",
+      "type": "Scoped official guidance",
+      "authority": "US Customs regulations, 19 CFR 148.33(a)(3)",
+      "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-148/subpart-D/section-148.33",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 486,
+    "code": "SS",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f10-486",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "When carrying US$10,000 or more (or equivalent) in physical cash into or out of South Sudan, the Bank of South Sudan's August 2025 circular directs travelers to use the written Cross-Border Currency Declaration Form and provide evidence of source and intended use. Confirm current declaration and prior written authorization requirements with the Bank before departure.",
+      "scope": "Individuals entering or exiting with physical cash; August 2025 declaration threshold only. September directive adds separate prior written authorization at Bank-set thresholds not numerically identified.",
+      "type": "Scoped official guidance",
+      "authority": "Bank of South Sudan Circular 02/2025 and September 2025 directive",
+      "url": "https://boss.gov.ss/wp-content/uploads/2025/08/Circular-No.2_0001.pdf#page=2",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 487,
+    "code": "GW",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f10-487",
+      "phase": "during_visit",
+      "title": "Departure paperwork and export controls",
+      "text": "If bringing noncommercial personal-use clothing or objects into Guinea-Bissau under the traveler duty exemption, plan to take the covered nonconsumed items back out at the end of the visit; do not sell or transfer them locally without first checking Customs clearance.",
+      "scope": "Qualifying personally used noncommercial goods admitted under the traveler exemption; not goods subsequently bought locally as souvenirs.",
+      "type": "Scoped official guidance",
+      "authority": "Guinea-Bissau Customs traveler entry guide",
+      "url": "https://alfandegas.mef.gw/guia-do-viajante/guia-do-viajante-entrada/",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 498,
+    "code": "MG",
+    "apps": "TP+VB",
+    "record": {
+      "id": "s19-f10-498",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before carrying any protected wildlife specimen or souvenir out of Madagascar, ask the CITES management authority and Customs to identify its listing and applicable documentation. Law 2005-018 specifies export permits for Annex I–III specimens and exit authorization for Annex IV; certain dead-specimen personal or household effects under Annex II–IV have a limited statutory exception. Do not assume the exception applies to your item.",
+      "scope": "Listed wildlife specimens, parts or derivatives; local Annex IV separate; art. 23 exception limited to dead items/personal effects and chapter 3. Other bans, implementing rules and destination requirements may apply.",
+      "type": "Scoped official guidance",
+      "authority": "Madagascar Law 2005-018 arts. 10, 23, official trade information portal",
+      "url": "https://www.pic.commerce.mg/sites/default/files/2023-02/L2005-018-VF.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  {
+    "rank": 500,
+    "code": "CI",
+    "apps": "TP",
+    "record": {
+      "id": "s19-f10-500",
+      "phase": "during_visit",
+      "title": "Protected wildlife products and souvenirs",
+      "text": "Before exporting a CITES-listed specimen or souvenir from Côte d’Ivoire, check the management authority's requirements: the 2024 CITES law calls for export permits for Annex 1–2, and an export permit or certificate of origin for Annex 3. Confirm whether any specific dead-specimen personal or household effect exemption applies before purchase or departure.",
+      "scope": "Listed specimens; Law 2024-366 arts. 15 and 22; exceptions for certain dead-specimen personal/household effects depend on implementing decree.",
+      "type": "Scoped official guidance",
+      "authority": "Côte d’Ivoire Journal officiel, Law 2024-366 arts. 15, 22",
+      "url": "https://agp.africanlii.org/fr/akn/ci/act/2024/359/fra%402024-06-19/source.pdf#page=38",
+      "checked": "2026-12-26"
+    }
+  }
+]
