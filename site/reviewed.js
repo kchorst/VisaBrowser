@@ -603,8 +603,8 @@ export function reviewedRule(passenger, destination, base, data) {
     notes: ['Brazil lists a special consular category for Kosovo. Ask the Brazilian consulate which document to present and confirm the permitted stay.']
   });
   if (destination === 'AW' && nationality === 'BR') return rule('free', official.brAruba, {
-    flags: ['Complete Aruba’s ED Card'], notes: ['Check proof of yellow fever vaccination and other arrival requirements before travel.'],
-    routes: [{ title: 'Aruba ED Card and sustainability levy', url: 'https://www.aruba.com/br/planeje-sua-visita/como-chegar-em-aruba/ed-card-online' }]
+    flags: ['Check current Aruba pre-travel authorization before departure'], notes: ['Check proof of yellow fever vaccination and other arrival requirements before travel.'],
+    routes: [{ title: 'TRIP Aruba registration and ED Card transition', url: 'https://www.aruba.com/us/news/aruba-introduces-trip-aruba-new-travel-authorization-system-replaces-ed-card' }]
   });
   if (destination === 'IL' && nationality === 'BR') return rule('free', official.brIsrael, {
     stay: 'Up to 3 months', flags: ['Obtain ETA-IL before travel'],
