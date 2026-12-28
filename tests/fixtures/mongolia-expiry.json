@@ -1,0 +1,606 @@
+[
+  {
+    "code": "AT",
+    "sha": "7d040b9a38402bf6985c6d8fe28963efe577af71",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "BE",
+    "sha": "a1a19d6104d36e5b1c331d507040122d659320db",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "HU",
+    "sha": "efeb8e1af5b7fb77235bff15cdbdb12f461872a8",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "GR",
+    "sha": "ae035be5f76357c43aa40c4af7d9aa57a33b2083",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "DK",
+    "sha": "6846748db20fbc6c5ddfd59808c1c25fc5dd17de",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "ES",
+    "sha": "4202de991c87bba4a602b320e43877ca724786d9",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "IT",
+    "sha": "efda3516a388ed5541a2aff1811878e3e6c0a832",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa-free until January 1, 2027."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "LV",
+    "sha": "ff289baacad45896cf99c42f16785629a3f898e1",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa may be obtained on arrival only at Ulaanbaatar Airport.",
+        "The consular department of the Ministry Of Foreign Affairs of Mongolia advises for visa to be applied for prior to arrival."
+      ],
+      "stay": "30 days",
+      "condition": "Visa may be obtained on arrival only at Ulaanbaatar Airport.",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "LT",
+    "sha": "e4cd2ff7624af91501604f4562484a610c495970",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "LI",
+    "sha": "eb6afc70746dd16fcd6cd9193d93ee4432ead281",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "LU",
+    "sha": "8a8629328249386cc16dedba1298bdebb10e94f9",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "MT",
+    "sha": "ac11e682d4c56e8fe8b6bdaafbe97d58a1aa2351",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa-free from 4 January 2023 to 31 December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "NL",
+    "sha": "bf4a4180ddc0b76a65a3d349d5fcdf90ce511984",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "PL",
+    "sha": "b59659f443fc88d4a3d15af4d12f6c1b9c7c9636",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "PT",
+    "sha": "0afea026292645ea83044029e6f0bce9308651e2",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "SK",
+    "sha": "26667e5302d14458bc40ce1efdc45647fe535f4f",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "SI",
+    "sha": "1b312f669ef739c62a2c38155cb2dc3b5fda6687",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "FI",
+    "sha": "0f20f2ab43e36c51e7a54668e8eb883352dfb6f9",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "FR",
+    "sha": "e89e57f9ec89a29f928b534c8f5156c45d50d928",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "HR",
+    "sha": "4a60bb3df9465a6278631e5eab2788f5a26e0e92",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "CZ",
+    "sha": "d280a47e13c03ee81bc56789dea9229f26ad6677",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "SE",
+    "sha": "5dd22d430bb11e85763bc886d02e25b4b37239e5",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "EE",
+    "sha": "44ea37f564446c92378ce493bcf312f059618513",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "NO",
+    "sha": "1d0b58ceb0b13c83451b73d0503370afc2124b25",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "IS",
+    "sha": "4b152e5f482f264346598975b67a458a39c80b8a",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "CH",
+    "sha": "f3229a9f7b288e038b16a01fe6fb5f9288db3de5",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "BG",
+    "sha": "e61e86870659f2a5885cca94262c105c0487fe3d",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "IE",
+    "sha": "f5c61f04f457850d0815cf29392a99135559f93f",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "CY",
+    "sha": "4b2724ff7b902b77d431968e478685938bc238ea",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa not required for tourism purposes until the end of 2026.",
+        "Visa may be obtained on arrival only at Ulaanbaatar Airport."
+      ],
+      "stay": "30 days",
+      "condition": "Visa may be obtained on arrival only at Ulaanbaatar Airport.",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "RO",
+    "sha": "8a4c1b0868670c7f00628c6deb999f618d363f1a",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "MC",
+    "sha": "8085b66f6010733327077d10d99e562a8edb2758",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "GB",
+    "sha": "9f73fba8be86cb48975b5a28d237e6c8c5cbcc32",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "AU",
+    "sha": "0cd8e224d3c2a8edfaee48cf1065c8baa409dc3f",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "NZ",
+    "sha": "e97dd5456c1e4f2dbed77d39f4e630a13752490c",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "US",
+    "sha": "3848b102f79d37f7c87e83bfa06693c61b08b272",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Registration required after 30 days."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "DE",
+    "sha": "b9e74e0c95b92c9b5b881081e52eaa0a34177cfd",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "KR",
+    "sha": "b7750109c9bc05c14d75f1a365abc246ba479add",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa waiver is valid until 31 December, 2026."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "JP",
+    "sha": "2ab1dc172b587967cb226b70ee0914724ad83564",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  },
+  {
+    "code": "RU",
+    "sha": "f2227b6847baea0fc18f98a1865f0b20700e445d",
+    "rule": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "lastSuccess": "2026-11-17T17:17:05+00:00",
+    "error": false
+  }
+]

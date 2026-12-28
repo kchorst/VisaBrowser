@@ -1,6 +1,10 @@
-# VisaBrowser v0.4.47 — User Guide
+# VisaBrowser v0.4.48 — User Guide
 
 Aruba travelers should review the dated TRIP Aruba transition and distinguish registration from the air-arrival fee. The passport comparison is unchanged.
+
+Mongolia’s temporary 30-day tourist visa exemptions for 34 nationalities have a verified December 31, 2026 end date. Confirm any extension or other valid route for 2027 travel. South Korea’s separate 90-day exemption is reported extended through 2027, but direct official confirmation remains pending. Lesotho’s Ministry of Home Affairs reports the electronic visa application portal suspended and provides an application email; confirm the process if a visa is needed.
+
+In VisaBrowser, the affected comparisons show pending verification after the local-time cutoff, without suppressing existing non-free routes or classifying advance visa as mandatory.
 
 Under **Preliminary passport and visa checks**, reviewed notices describe the specific scope, source and check date; they are not personalized or confirmed passport rules.
 
