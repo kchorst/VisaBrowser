@@ -27,13 +27,16 @@ test('Brazil and U.S. visitors have different visa routes in each direction', ()
 
 test('Brazil traveler results expose authorizations, applicable stay limits, and the Japan passport exception', () => {
   const brazilian = person('BR');
-  for (const [place, flag] of [['NZ', /NZeTA/], ['IL', /ETA-IL/], ['KN', /eTA/], ['AW', /ED Card/]]) {
+  for (const [place, flag] of [['NZ', /NZeTA/], ['IL', /ETA-IL/], ['KN', /eTA/], ['AW', /Check current Aruba pre-travel authorization before departure/]]) {
     const current = row(brazilian, place);
     assert.deepEqual(current.options, ['free']);
     assert.match(current.flags.join(' '), flag);
     assert(current.official);
     assert(current.routes.length);
   }
+  const aruba = row(brazilian, 'AW');
+  assert.equal(aruba.routes[0].title, 'TRIP Aruba registration and ED Card transition');
+  assert.equal(aruba.routes[0].url, 'https://www.aruba.com/us/news/aruba-introduces-trip-aruba-new-travel-authorization-system-replaces-ed-card');
   assert.match(row(brazilian, 'NZ').stay, /3 months.*6 months in any 12 months/);
   assert.equal(status(person('BR', {}, [doc('AU', { type: 'permit', qualifications: { NZ: true } })]), 'NZ'), 'residentArrival');
   assert.equal(status(person('BR', {}, [doc('AU', { type: 'permit' })]), 'NZ'), 'free');

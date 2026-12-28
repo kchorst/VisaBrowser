@@ -1,4 +1,6 @@
-# VisaBrowser v0.4.46 — User Guide
+# VisaBrowser v0.4.47 — User Guide
+
+Aruba travelers should review the dated TRIP Aruba transition and distinguish registration from the air-arrival fee. The passport comparison is unchanged.
 
 Under **Preliminary passport and visa checks**, reviewed notices describe the specific scope, source and check date; they are not personalized or confirmed passport rules.
 

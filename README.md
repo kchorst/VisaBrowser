@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.46
+# VisaBrowser v0.4.47
 - **Problem:** Travelers with different passports need to compare entry requirements and identify rules requiring confirmation.
 - **Architecture:** A mobile-first browser app compares passport-specific data and can save a data pack for offline use.
 - **Verified scope:** The November 2026 [P2 closeout](docs/verification/P2-CLOSEOUT-2026-11-21.md) screened 5,871 flagged passport–destination pairs; this is not complete verification of all rules.
@@ -6,6 +6,10 @@
 **[Launch VisaBrowser on your phone or computer](https://kchorst.github.io/VisaBrowser/)**
 
 VisaBrowser is a mobile-first browser app for comparing tourist entry requirements for one traveler or a group with different passports. **The hosted browser link is the primary product**; no download, account, or installation is required. A secondary, optional Windows local-server package is available for people who prefer to run a copy on their own machine.
+
+## What's new in v0.4.47
+
+Corrects the superseded Aruba arrival-authorization notice for the December 2026–January 2027 TRIP Aruba transition. Registration exemptions and the air-arrival-only sustainability fee are distinct. Existing valid ED Cards remain accepted through January 7, 2027; confirm the current procedure and visa rules separately. One preliminary advisory is added; the Brazilian-passport arrival-form action/link is corrected without changing visa eligibility. See [release notes](docs/Release-Notes-v0.4.47.md).
 
 ## What's new in v0.4.46
 
