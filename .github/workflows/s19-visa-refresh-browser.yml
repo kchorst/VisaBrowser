@@ -1,7 +1,7 @@
-name: S19 complete passport refresh and cross-app review
+name: S21E isolated five-passport review gate
 on:
   push:
-    branches: [s19-passport-refresh-browser-20261223]
+    branches: [s21e-passport-five-review-20261227]
 permissions:
   contents: read
   actions: read
@@ -19,6 +19,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify pinned capture identity and digest (review only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/kchorst/VisaBrowser/actions/artifacts/17689748481 > pinned-artifact.json
+          python - <<'PY'
+          import json
+          a=json.load(open('pinned-artifact.json'))
+          assert a['id']==17689748481 and not a['expired']
+          assert a['name']=='s19-passport-refresh-review-only'
+          assert a['workflow_run']['id']==51397214436
+          assert a['digest']=='sha256:6ae02514d25577a9cadf57e57801c03c689fa90617b42845139175c1c361f3ee'
+          PY
       - uses: actions/download-artifact@v4
         with:
           name: s19-passport-refresh-review-only
@@ -56,8 +69,24 @@ jobs:
           ref: 8208fa17182e03b0ee64c8f3fa778963ef391f10
           path: previous-raw-stage
           persist-credentials: false
-      - name: Final 41 exact scope comparison
-        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-final-41.json 41
+      - uses: actions/checkout@v6
+        with:
+          ref: d5def2951ddc81d0c0844749d87ebf3a3fe8db47
+          path: previous-five-stage
+          persist-credentials: false
+      - name: Historical final 41 scope comparison (pinned stage)
+        run: node previous-five-stage/tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-final-41.json 41
+      - name: Five exact reviewed scope and protected routes
+        run: |
+          node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-five-stage/site evidence s21e-five-exact.json 5
+          python - <<'PY'
+          import json
+          a=json.load(open('evidence/s21e-five-exact-outcomes.json'))
+          assert a['counts']['classified']==5 and a['counts']['pending']==0
+          assert a['counts']['changed']==5 and a['counts']['protected']==0
+          assert a['counts']['compared']==56925
+          assert {(x['passport'],x['destination']):x['uiOptions'] for x in a['rows']} == {('JP','PG'):['evisa'],('IQ','EG'):['evisa'],('MV','GI'):['advance'],('NR','GI'):['advance'],('PG','GI'):['advance']}
+          PY
       - name: Node regression tests
         run: npm test
       - name: Python source and verification tests
@@ -114,7 +143,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: s19-final-passport-results
+          name: s21e-five-passport-review-only-results
           path: |
             browser-audit-results.json
             travel-prep/release-evidence/*.png
@@ -122,6 +151,8 @@ jobs:
             evidence/group-stage-outcomes.json
             evidence/s19-raw-priority-434-outcomes.json
             evidence/s19-raw-final-41-outcomes.json
+            evidence/s21e-five-exact-outcomes.json
+            pinned-artifact.json
           if-no-files-found: warn
           retention-days: 90
       - name: Preserve failed source-test gate

@@ -2697,19 +2697,26 @@ const rawPriorityInitialEvidence = [
     },
     "result": {
       "options": [
-        "pending"
+        "advance"
       ],
       "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
-      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "condition": "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member.",
       "notes": [
-        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+        "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member."
       ],
       "viaDocument": false,
-      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
       "routes": [
         {
+          "title": "Gibraltar technical notice",
+          "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+        },
+        {
+          "title": "EU–UK Gibraltar treaty, Article 47",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1766278843967&uri=CELEX%3A22026A01562"
+        },
+        {
           "title": "EU visa nationality regulation",
-          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/"
         }
       ]
     },
@@ -2730,23 +2737,30 @@ const rawPriorityInitialEvidence = [
     },
     "result": {
       "options": [
-        "pending"
+        "advance"
       ],
       "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
-      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The EU waiver agreement for Nauru has not entered into force. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "condition": "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member. Nauru is listed in Annex II but its EU waiver has not entered into force; the December 2026 Commission working document confirms visa required.",
       "notes": [
-        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The EU waiver agreement for Nauru has not entered into force. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+        "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member. Nauru is listed in Annex II but its EU waiver has not entered into force; the December 2026 Commission working document confirms visa required."
       ],
       "viaDocument": false,
-      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
       "routes": [
         {
-          "title": "EU visa nationality regulation",
-          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+          "title": "Gibraltar technical notice",
+          "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
         },
         {
-          "title": "EU Council December 2026 report",
-          "url": "https://data.consilium.europa.eu/doc/document/ST-17567-2026-ADD-1/en/pdf"
+          "title": "EU–UK Gibraltar treaty, Article 47",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1766278843967&uri=CELEX%3A22026A01562"
+        },
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/"
+        },
+        {
+          "title": "December 2026 Commission working document",
+          "url": "https://home-affairs.ec.europa.eu/document/download/4f897a8f-7986-4f37-81c3-809398404892_en?filename=SWD+Ninth+Report+under+the+Visa+Suspension+Mechanism.pdf#page=51"
         }
       ]
     },
@@ -2768,19 +2782,26 @@ const rawPriorityInitialEvidence = [
     },
     "result": {
       "options": [
-        "pending"
+        "advance"
       ],
       "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
-      "condition": "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone.",
+      "condition": "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member.",
       "notes": [
-        "Gibraltar applies new Schengen-aligned short-stay visa arrangements from 15 July 2026. Check current Gibraltar implementation and travel-document conditions. The local nationality appendix could not be independently read; do not rely on the proposed classification alone."
+        "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member."
       ],
       "viaDocument": false,
-      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
       "routes": [
         {
+          "title": "Gibraltar technical notice",
+          "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+        },
+        {
+          "title": "EU–UK Gibraltar treaty, Article 47",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1766278843967&uri=CELEX%3A22026A01562"
+        },
+        {
           "title": "EU visa nationality regulation",
-          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-02-03/eng"
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/"
         }
       ]
     },
@@ -3164,19 +3185,18 @@ const rawPriorityInitialEvidence = [
     },
     "result": {
       "options": [
-        "pending"
+        "evisa"
       ],
       "official": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
-      "condition": "Iraq is not on the retrieved Egyptian eVisa list; a November 2026 easing was announced but current implementation and arrival conditions are unclear. Confirm with Egyptian consular authorities.",
+      "condition": "The official Egypt eVisa portal lists Iraq. Apply and obtain a granted tourist eVisa before travel. Carry the printout, six-month passport validity, itinerary and accommodation evidence; ask Egyptian consular authorities about additional screening if applicable. Do not rely on announced visa-free or arrival arrangements until implemented.",
       "notes": [
-        "Iraq is not on the retrieved Egyptian eVisa list; a November 2026 easing was announced but current implementation and arrival conditions are unclear. Confirm with Egyptian consular authorities."
+        "The official Egypt eVisa portal lists Iraq. Apply and obtain a granted tourist eVisa before travel. Carry the printout, six-month passport validity, itinerary and accommodation evidence; ask Egyptian consular authorities about additional screening if applicable. Do not rely on announced visa-free or arrival arrangements until implemented."
       ],
       "viaDocument": false,
-      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
       "routes": [
         {
-          "title": "Published report on visa easing",
-          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/iraq-and-egypt-agree-to-ease-visa-requirements.pdf"
+          "title": "Egypt official eVisa portal",
+          "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ"
         }
       ]
     },
@@ -3229,23 +3249,22 @@ const rawPriorityInitialEvidence = [
     },
     "result": {
       "options": [
-        "pending"
+        "evisa"
       ],
-      "official": "https://icsa.gov.pg/travel/visa-on-arrival",
-      "condition": "The immigration authority previously explicitly permitted Japanese passports to obtain visas on arrival at Jacksons International Airport; current authority page needs passport-specific confirmation before removing that route.",
+      "official": "https://pngembassy.org/migration.html",
+      "condition": "Ordinary Japanese passport tourism: obtain a granted PNG visitor eVisa before departure. Use the immigration application portal and follow the issued visa terms, passport validity and arrival-document rules. The diplomatic, official and service passport VOA route does not cover ordinary Japanese passports.",
       "notes": [
-        "The immigration authority previously explicitly permitted Japanese passports to obtain visas on arrival at Jacksons International Airport; current authority page needs passport-specific confirmation before removing that route."
+        "Ordinary Japanese passport tourism: obtain a granted PNG visitor eVisa before departure. Use the immigration application portal and follow the issued visa terms, passport validity and arrival-document rules. The diplomatic, official and service passport VOA route does not cover ordinary Japanese passports."
       ],
       "viaDocument": false,
-      "reason": "Confirm the current passport-specific tourist entry route with the official authority before booking.",
       "routes": [
         {
-          "title": "PNG official 2023 announcement",
-          "url": "https://ica.gov.pg/press-releases/2023/papua-new-guinea-opens-visa-on-arrival-voa-with-selected-countries-on-reciprocal-basis"
+          "title": "PNG Immigration visitor visa",
+          "url": "https://icsa.gov.pg/explore-visa/visit/visitor"
         },
         {
-          "title": "PNG embassy in Japan",
-          "url": "https://en.png.or.jp/visa-requirements/"
+          "title": "PNG Immigration visa-on-arrival scope",
+          "url": "https://icsa.gov.pg/travel/visa-on-arrival"
         }
       ]
     },
