@@ -45,6 +45,7 @@ function reportText(placeId, summary, when = checkedDate()) {
     ...(firstScanNotes.length ? ['Preliminary passport and visa checks (not personalized or confirmed):',
       ...firstScanNotes.map(note => [note.format === 'generic_research_prompt' ? 'Research prompt only' : 'Preliminary check',
         note.category, note.text, note.scope, note.url,
+        ...(firstScanEntryAlerts.supportingSources?.[note.id] ?? []).map(s => s.url),
         note.checked ? `Source checked ${note.checked}` : 'Source check date not recorded'].join(' · '))] : []),
     'Travel-Prep: ' + travelPrep + '#country=' + encodeURIComponent(placeId),
     'VisaBrowser: https://kchorst.github.io/VisaBrowser/', '',
@@ -924,7 +925,9 @@ function preliminaryEntryNotes(placeId) {
         note.status === 'conflicting_authority_guidance' ? 'Conflicting guidance' : 'Preliminary check';
       return el('li', {}, el('strong', {}, note.category), el('p', {}, note.text),
         muted(`${label} · ${note.scope}`),
-        el('p', {}, link(note.authority, note.url), note.checked ? ` · Checked ${note.checked}` : ' · Check date not recorded'));
+        el('p', {}, link(note.authority, note.url), note.checked ? ` · Checked ${note.checked}` : ' · Check date not recorded'),
+        ...(firstScanEntryAlerts.supportingSources?.[note.id] ?? []).filter(s => /^https:\/\//i.test(s.url))
+          .map(s => el('p', {}, link(s.label, s.url))));
     })) : muted('No passport or visa alert recorded in this scan; check the existing comparison and official sources.'));
 }
 
