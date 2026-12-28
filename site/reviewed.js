@@ -441,6 +441,30 @@ export function reviewedRule(passenger, destination, base, data) {
   const nationality = passenger.passport;
   const p2 = reviewedP2Rule(passenger, destination, base);
   if (p2) return p2;
+  // Published temporary Mongolia tourism exemptions need a local-date review.
+  // Existing independent reviewed routes take precedence. Preserve other options.
+  if (destination === 'MN' && Date.now() >= Date.parse('2027-01-01T00:00:00+08:00') &&
+      base?.options?.includes('free')) {
+    const thirtyDay = codes('AT BE HU GR DK ES IT LV LT LI LU MT NL PL PT SK SI FI FR HR CZ SE EE NO IS CH BG IE CY RO MC GB AU NZ');
+    const korean = nationality === 'KR';
+    if (thirtyDay.has(nationality) || korean) {
+      const source = korean
+        ? 'https://immigration.gov.mn/media/filer_public/36/9b/369b5395-bc53-40e8-903d-a9c51faa1e78/gihg-httsh_2026_i_uliral.pdf#page=8'
+        : 'https://immigration.gov.mn/en/articles/537/';
+      const routes = [{ title: 'Mongolia Immigration visa permissions', url: 'https://immigration.gov.mn/en/vizijn-zvshrl/' }];
+      if (korean) routes.push(
+        { title: 'Korean Embassy: latest directly verified notice (2026)', url: 'https://overseas.mofa.go.kr/mn-ko/brd/m_373/view.do?page=1&seq=1339476' },
+        { title: 'December 22 report citing the Korean Embassy (not independently verified)', url: 'https://ikon.mn/n/3sh9' });
+      const reason = korean
+        ? 'A December 22 report citing the Korean Embassy says the separate 90-day tourist exemption was extended through 2027. The latest official text we could verify states December 31, 2026. Confirm the current rule; this does not mean an advance visa is necessarily required.'
+        : 'The last verified temporary tourist visa exemption states an end date of December 31, 2026. Confirm the current route before relying on visa-free entry; this does not mean an advance visa is necessarily required.';
+      return unknown(reason, source, 'Mongolia official visitor visa eligibility and current tourist visa exemptions', [], {
+          options: [...new Set(['pending', ...base.options.filter(option => option !== 'free')])],
+          notes: ['Check for a later extension or an independently valid admission route.'],
+          routes
+        });
+    }
+  }
   if (destination === 'GB') {
     if (nationality === 'BNO') return rule('free', official.ukBno, {
       stay: 'Up to six months per visit',
