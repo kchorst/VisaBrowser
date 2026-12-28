@@ -1,0 +1,2343 @@
+[
+  {
+    "passport": "DE",
+    "destination": "AG",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "180 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Passengers must complete the digital arrival form within 72 hours before arrival."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "180 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://immigration.gov.ag/visa-services/countries-exempt-from-visa/",
+      "condition": "Visa-exempt ordinary tourists may be admitted for up to six months at immigration discretion. The EU treaty provides 90 days in any 180-day period; check any longer local permission. Air travelers can complete ArriveAntigua within 72 hours before the flight; assistance is available on arrival.",
+      "notes": [
+        "Visa-exempt ordinary tourists may be admitted for up to six months at immigration discretion. The EU treaty provides 90 days in any 180-day period; check any longer local permission. Air travelers can complete ArriveAntigua within 72 hours before the flight; assistance is available on arrival."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 6 months, as authorized on arrival",
+      "flags": [
+        "Complete or check digital arrival declaration"
+      ],
+      "routes": [
+        {
+          "title": "Immigration entry requirements",
+          "url": "https://immigration.gov.ag/general-services/entry-requirements/"
+        },
+        {
+          "title": "Airport arrival declaration",
+          "url": "https://vcbia.com/customs-and-immigration/"
+        },
+        {
+          "title": "EU visa waiver treaty",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A22019A0121%2801%29"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "AG",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "180 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Passengers must complete the digital arrival form within 72 hours before arrival."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "180 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://immigration.gov.ag/visa-services/countries-exempt-from-visa/",
+      "condition": "Visa-exempt ordinary tourists may be admitted for up to six months at immigration discretion. The EU treaty provides 90 days in any 180-day period; check any longer local permission. Air travelers can complete ArriveAntigua within 72 hours before the flight; assistance is available on arrival.",
+      "notes": [
+        "Visa-exempt ordinary tourists may be admitted for up to six months at immigration discretion. The EU treaty provides 90 days in any 180-day period; check any longer local permission. Air travelers can complete ArriveAntigua within 72 hours before the flight; assistance is available on arrival."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 6 months, as authorized on arrival",
+      "flags": [
+        "Complete or check digital arrival declaration"
+      ],
+      "routes": [
+        {
+          "title": "Immigration entry requirements",
+          "url": "https://immigration.gov.ag/general-services/entry-requirements/"
+        },
+        {
+          "title": "Airport arrival declaration",
+          "url": "https://vcbia.com/customs-and-immigration/"
+        },
+        {
+          "title": "EU visa waiver treaty",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A22019A0121%2801%29"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "DE",
+    "destination": "BB",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Passengers may complete the Immigration/Customs Form within 72 hours before arrival."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+      "condition": "Complete the immigration and customs declaration online within 72 hours before travel. Carry a valid passport, return/onward ticket and accommodation or support information.",
+      "notes": [
+        "Complete the immigration and customs declaration online within 72 hours before travel. Carry a valid passport, return/onward ticket and accommodation or support information."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 3 months in any 6 months",
+      "flags": [
+        "Complete online immigration/customs declaration"
+      ],
+      "routes": [
+        {
+          "title": "Barbados visitor requirements",
+          "url": "https://immigration.gov.bb/pages/visitor.aspx"
+        },
+        {
+          "title": "Visa waiver announcement",
+          "url": "https://www.foreign.gov.bb/43-countries-granted-temporary-visa-waivers/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "BB",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Passengers may complete the Immigration/Customs Form within 72 hours before arrival."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+      "condition": "Complete the immigration and customs declaration online within 72 hours before travel. Carry a valid passport, return/onward ticket and accommodation or support information.",
+      "notes": [
+        "Complete the immigration and customs declaration online within 72 hours before travel. Carry a valid passport, return/onward ticket and accommodation or support information."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 3 months in any 6 months",
+      "flags": [
+        "Complete online immigration/customs declaration"
+      ],
+      "routes": [
+        {
+          "title": "Barbados visitor requirements",
+          "url": "https://immigration.gov.bb/pages/visitor.aspx"
+        },
+        {
+          "title": "Visa waiver announcement",
+          "url": "https://www.foreign.gov.bb/43-countries-granted-temporary-visa-waivers/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MK",
+    "destination": "BB",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "style=\"background:#9EFF9E;color:black;vertical-align:middle;text-align:center;\" class=\"table-yes skin-invert\"|✓"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+      "condition": "Complete the immigration and customs declaration online within 72 hours before travel. Carry a valid passport, return/onward ticket and accommodation or support information.",
+      "notes": [
+        "Complete the immigration and customs declaration online within 72 hours before travel. Carry a valid passport, return/onward ticket and accommodation or support information."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days",
+      "flags": [
+        "Complete online immigration/customs declaration"
+      ],
+      "routes": [
+        {
+          "title": "Barbados visitor requirements",
+          "url": "https://immigration.gov.bb/pages/visitor.aspx"
+        },
+        {
+          "title": "Visa waiver announcement",
+          "url": "https://www.foreign.gov.bb/43-countries-granted-temporary-visa-waivers/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "DE",
+    "destination": "BZ",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Passengers can complete the Immigration Form online before arrival."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://immigration.gov.bz/visa/visa-who-qualify/",
+      "condition": "Ordinary passport visa exemption; entry permission is determined by immigration. Apply for a visitor permit extension if needed beyond the initial period. Electronic embarkation form available; confirm current procedure.",
+      "notes": [
+        "Ordinary passport visa exemption; entry permission is determined by immigration. Apply for a visitor permit extension if needed beyond the initial period. Electronic embarkation form available; confirm current procedure."
+      ],
+      "viaDocument": false,
+      "stay": "Initial admission normally up to 30 days",
+      "routes": [
+        {
+          "title": "Belize immigration and online forms",
+          "url": "https://immigration.gov.bz/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "BZ",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Passengers can complete the Immigration Form online before arrival."
+      ],
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://immigration.gov.bz/visa/visa-who-qualify/",
+      "condition": "Ordinary passport visa exemption; entry permission is determined by immigration. Apply for a visitor permit extension if needed beyond the initial period. Electronic embarkation form available; confirm current procedure.",
+      "notes": [
+        "Ordinary passport visa exemption; entry permission is determined by immigration. Apply for a visitor permit extension if needed beyond the initial period. Electronic embarkation form available; confirm current procedure."
+      ],
+      "viaDocument": false,
+      "stay": "Initial admission normally up to 30 days",
+      "routes": [
+        {
+          "title": "Belize immigration and online forms",
+          "url": "https://immigration.gov.bz/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PH",
+    "destination": "CR",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "30 days upon arrival, can extend for total of 90 days."
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Philippines is in Group 2 (visa exemption up to 30 days); passport must be valid for at least 90 days."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.imprentanacional.go.cr/pub/2025/11/17/ALCA148_17_11_2025.pdf#page=93",
+      "condition": "Group 2 visa exemption; passport valid at least 90 days. Extension up to a total of 90 days is subject to immigration approval.",
+      "notes": [
+        "Group 2 visa exemption; passport valid at least 90 days. Extension up to a total of 90 days is subject to immigration approval."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days"
+    }
+  },
+  {
+    "passport": "KM",
+    "destination": "CR",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Area]], Canada, or the United States may enter Cost Rica without a visa for maximum stay of 30 day"
+      ],
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "US"
+          ],
+          "note": "Area]], Canada, or the United States may enter Cost Rica without a visa for maximum stay of 30 day"
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.imprentanacional.go.cr/pub/2025/11/17/ALCA148_17_11_2025.pdf#page=93",
+      "condition": "Ordinary passport requires consular visa; passport valid at least 180 days. Use the visa within 60 working days of issuance; a stay extension is subject to immigration approval.",
+      "notes": [
+        "Ordinary passport requires consular visa; passport valid at least 180 days. Use the visa within 60 working days of issuance; a stay extension is subject to immigration approval."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days; extension up to a total of 90 days",
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "CN",
+    "destination": "BR",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa-exemption up to 30 days in 12 months until 31 Dec 2026.",
+        "As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes."
+      ],
+      "cumulative": true,
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa-exemption up to 30 days in 12 months until 31 Dec 2028.",
+        "As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes."
+      ],
+      "cumulative": true,
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": "2029-01-01T00:00:00-03:00",
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://concordia.itamaraty.gov.br/ApiConcordia/Documento/download/57077#page=1",
+      "condition": "The ordinary tourist passport waiver is extended through December 31, 2028. The extension does not expressly remove the existing cumulative restriction; observe the 30-day total per immigration year and confirm repeat visits with the visa centre.",
+      "notes": [
+        "The ordinary tourist passport waiver is extended through December 31, 2028. The extension does not expressly remove the existing cumulative restriction; observe the 30-day total per immigration year and confirm repeat visits with the visa centre."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days total in 12 months from first entry; no extension",
+      "routes": [
+        {
+          "title": "Brazil-China joint announcement",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/extensao-da-isencao-reciproca-de-vistos-entre-brasil-e-china-nota-conjunta-mtur-mre"
+        },
+        {
+          "title": "Visa centre repeat visit guidance",
+          "url": "https://visa.vfsglobal.com/chn/en/bra/news/chinese-citizens"
+        }
+      ],
+      "cumulative": true
+    },
+    "supersedesBrazilWaiver": true
+  },
+  {
+    "passport": "KW",
+    "destination": "US",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "*May not apply for an Immigrant visa https://www.financialexpress.com/business/investing-abroad-us-border-crackdown-39-countries-face-travel-entry-ban-38-need-visa-bonds-4107113/"
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "May not apply for an Immigrant visa https://www.financialexpress.com/business/investing-abroad-us-border-crackdown-39-countries-face-travel-entry-ban-38-need-visa-bonds-4107113/"
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Kuwait.html",
+      "condition": "Obtain a visitor visa before travel. The standard B1/B2 visa may be valid for 120 months and multiple entries; CBP determines each permitted stay. Immigrant visa issuance restrictions do not by themselves restrict tourist visa applications.",
+      "notes": [
+        "Obtain a visitor visa before travel. The standard B1/B2 visa may be valid for 120 months and multiple entries; CBP determines each permitted stay. Immigrant visa issuance restrictions do not by themselves restrict tourist visa applications."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Immigrant visa processing FAQ",
+          "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "ML",
+    "destination": "US",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “Visa restricted”. The tourist entry status needs review.",
+      "notes": [
+        "Effective June 9, 2025, U.S. visas will no longer be issued to citizens of 12 countries, with certain exemptions."
+      ],
+      "sourceText": "Visa restricted"
+    },
+    "new": {
+      "reason": "Wikipedia lists “Visa restricted”. The tourist entry status needs review.",
+      "notes": [
+        "Effective 9 June 2025, U.S. visas will no longer be issued to citizens of 12 countries, with certain exemptions."
+      ],
+      "sourceText": "Visa restricted"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Were you outside the United States on January 1, 2026, without a valid US visa covering this trip on that date, and do none of the official exceptions apply?",
+    "result": {
+      "options": [
+        "denied"
+      ],
+      "official": "https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+      "condition": "New tourist visa issuance and entry are suspended under the January 1, 2026 proclamation for Mali nationals and persons traveling on Palestinian Authority-issued or endorsed documents. Existing visas valid on the effective date and qualifying exceptions may be treated separately.",
+      "notes": [
+        "New tourist visa issuance and entry are suspended under the January 1, 2026 proclamation for Mali nationals and persons traveling on Palestinian Authority-issued or endorsed documents. Existing visas valid on the effective date and qualifying exceptions may be treated separately."
+      ],
+      "viaDocument": false
+    },
+    "verifyReason": "Confirm effective-date visa status and exceptions before applying the tourist entry restriction."
+  },
+  {
+    "passport": "PS",
+    "destination": "US",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Multiple Entry visa is given for a duration of 5 years.",
+        "May apply online",
+        "As of Sep 1st, 2025, holders of Palestinian Passports for Non Immigrant Visa applications will be rejected"
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Multiple Entry visa is given for a duration of 5 years.",
+        "May apply online",
+        "As of 1 September 2025, holders of Palestinian Passports for Non Immigrant Visa applications will be rejected"
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Were you outside the United States on January 1, 2026, without a valid US visa covering this trip on that date, and do none of the official exceptions apply?",
+    "result": {
+      "options": [
+        "denied"
+      ],
+      "official": "https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html",
+      "condition": "New tourist visa issuance and entry are suspended under the January 1, 2026 proclamation for Mali nationals and persons traveling on Palestinian Authority-issued or endorsed documents. Existing visas valid on the effective date and qualifying exceptions may be treated separately.",
+      "notes": [
+        "New tourist visa issuance and entry are suspended under the January 1, 2026 proclamation for Mali nationals and persons traveling on Palestinian Authority-issued or endorsed documents. Existing visas valid on the effective date and qualifying exceptions may be treated separately."
+      ],
+      "viaDocument": false
+    },
+    "verifyReason": "Confirm effective-date visa status and exceptions before applying the tourist entry restriction."
+  },
+  {
+    "passport": "RO",
+    "destination": "ID",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia lists “e-VOA / Visa on arrival”. The tourist entry status needs review.",
+      "notes": [],
+      "sourceText": "e-VOA / Visa on arrival"
+    },
+    "new": {
+      "reason": "Wikipedia lists “e-VOA / Visa on arrival”. The tourist entry status needs review.",
+      "notes": [
+        "VoA fee of 500,000 IDR payable by card (Visa, Mastercard, JCB) only.",
+        "Extendable for 30 days."
+      ],
+      "sourceText": "e-VOA / Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "official": "https://jakartapusat.imigrasi.go.id/faqs",
+      "condition": "Eligible for B1 tourist visa on arrival or electronic visa on arrival before departure. Use a designated port, passport validity at least six months and return/onward ticket. Complete the required electronic arrival form.",
+      "notes": [
+        "Eligible for B1 tourist visa on arrival or electronic visa on arrival before departure. Use a designated port, passport validity at least six months and return/onward ticket. Complete the required electronic arrival form."
+      ],
+      "viaDocument": false,
+      "stay": "30 days; one extension up to 60 days total",
+      "fee": "IDR 500,000",
+      "flags": [
+        "Complete All Indonesia arrival declaration"
+      ],
+      "routes": [
+        {
+          "title": "B1 visa conditions",
+          "url": "https://jakartapusat.imigrasi.go.id/layanan/warga-negara-asing-wna/visa-republik-indonesia/b1-visa-saat-kedatangan-wisata"
+        },
+        {
+          "title": "Official eVisa",
+          "url": "https://evisa.imigrasi.go.id/"
+        },
+        {
+          "title": "All Indonesia",
+          "url": "https://allindonesia.imigrasi.go.id/"
+        }
+      ],
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "IN",
+    "destination": "MY",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Until 31 December 2026, visa-exempt for Indians for 30 days for tourist purposes only.",
+        "Submission of the Malaysia Digital Arrival Card (MDAC) within 3 days is mandatory. The online MDAC form is available- https://imigresen-online.imi.gov.my/mdac/main?registerMain"
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa required prior to travelling from 1 Jan 2027.",
+        "Until 31 December 2026, visa-exempt for Indians for 30 days for tourist purposes only.",
+        "Submission of the Malaysia Digital Arrival Card (MDAC) within 3 days is mandatory. The online MDAC form is available- https://imigresen-online.imi.gov.my/mdac/main?registerMain"
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": "2027-01-01T00:00:00+08:00",
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.kln.gov.my/web/ind_new-delhi/post/-9",
+      "condition": "Visa exemption for tourism ends December 31, 2026; a valid visa is required from January 1, 2027. Carry passport valid six months, return ticket, accommodation details and complete MDAC within three days.",
+      "notes": [
+        "Visa exemption for tourism ends December 31, 2026; a valid visa is required from January 1, 2027. Carry passport valid six months, return ticket, accommodation details and complete MDAC within three days."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days",
+      "flags": [
+        "Complete Malaysia Digital Arrival Card"
+      ],
+      "routes": [
+        {
+          "title": "Visa requirements",
+          "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/"
+        },
+        {
+          "title": "Apply for visits from January 1, 2027",
+          "url": "https://malaysiavisa.imi.gov.my/"
+        },
+        {
+          "title": "MDAC",
+          "url": "https://imigresen-online.imi.gov.my/mdac/main"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CA",
+    "destination": "SG",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Submitting the SG Arrival Card (SGAC) before arrival is must via the mobile application or the website."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Submitting the SG Arrival Card (SGAC) before arrival is a must via the mobile application or the website."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines",
+      "condition": "Short visit visa exemption. The actual authorized period is shown on the electronic Visit Pass; complete the SG Arrival Card within three days including arrival.",
+      "notes": [
+        "Short visit visa exemption. The actual authorized period is shown on the electronic Visit Pass; complete the SG Arrival Card within three days including arrival."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days, subject to the e-Pass",
+      "flags": [
+        "Complete SG Arrival Card"
+      ],
+      "routes": [
+        {
+          "title": "Singapore ICA visitor advice",
+          "url": "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/visiting-singapore"
+        },
+        {
+          "title": "Canadian government travel guidance",
+          "url": "https://travel.gc.ca/destinations/singapore"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CO",
+    "destination": "BT",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.",
+        "The Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023 to August 31, 2027, the SDF is 100 USD."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.",
+        "The Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from 1 September 2023 to 31 August 2027, the SDF is 100 USD."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://bhutan.travel/visa",
+      "condition": "Apply for approved visa before departure, directly or through an authorized operator or hotel. The approved itinerary determines the stay. Sustainable Development Fee is currently USD 100 per adult per night; check current fees before booking.",
+      "notes": [
+        "Apply for approved visa before departure, directly or through an authorized operator or hotel. The approved itinerary determines the stay. Sustainable Development Fee is currently USD 100 per adult per night; check current fees before booking."
+      ],
+      "viaDocument": false,
+      "fee": "USD 40 visa fee plus applicable Sustainable Development Fee"
+    }
+  },
+  {
+    "passport": "DE",
+    "destination": "MM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+        "e-Visa available for both tourism (allowed stay is 28 days) or business (allowed stay is 70 days) purposes."
+      ],
+      "stay": "28 days",
+      "condition": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+        "e-Visa available for both tourism or business purposes."
+      ],
+      "stay": "28 days",
+      "condition": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://tourism.gov.mm/en/e-visa",
+      "condition": "Obtain tourist eVisa approval before departure; use Yangon, Mandalay or Nay Pyi Taw airport or Kawthaung land checkpoint. Passport valid at least six months; return ticket and accommodation or itinerary required. Check whether border operations permit the trip.",
+      "notes": [
+        "Obtain tourist eVisa approval before departure; use Yangon, Mandalay or Nay Pyi Taw airport or Kawthaung land checkpoint. Passport valid at least six months; return ticket and accommodation or itinerary required. Check whether border operations permit the trip."
+      ],
+      "viaDocument": false,
+      "stay": "28 days; approval valid for 90 days",
+      "routes": [],
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "MM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "eVisa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+        "eVisa available for both tourism (allowed stay is 28 days) or business (allowed stay is 70 days) purposes."
+      ],
+      "stay": "28 days",
+      "condition": "eVisa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+        "e-Visa available for both tourism or business purposes."
+      ],
+      "stay": "28 days",
+      "condition": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://tourism.gov.mm/en/e-visa",
+      "condition": "Obtain tourist eVisa approval before departure; use Yangon, Mandalay or Nay Pyi Taw airport or Kawthaung land checkpoint. Passport valid at least six months; return ticket and accommodation or itinerary required. Check whether border operations permit the trip.",
+      "notes": [
+        "Obtain tourist eVisa approval before departure; use Yangon, Mandalay or Nay Pyi Taw airport or Kawthaung land checkpoint. Passport valid at least six months; return ticket and accommodation or itinerary required. Check whether border operations permit the trip."
+      ],
+      "viaDocument": false,
+      "stay": "28 days; approval valid for 90 days",
+      "routes": [],
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "KR",
+    "destination": "MM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Visa on arrival - from October 21, 2025 for 1 year.",
+        "Must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung.",
+        "As of 1 May 2024, due to safety concerns, the South Korean government bans its citizens from visiting Rakhine State."
+      ],
+      "stay": "28 days / 30 days",
+      "condition": "Must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung.",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Visa on arrival - from October 21, 2026 for 1 year.",
+        "Must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung.",
+        "As of 1 May 2024, due to safety concerns, the South Korean government bans its citizens from visiting Rakhine State."
+      ],
+      "stay": "28 days / 30 days",
+      "condition": "Must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung.",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://tourism.gov.mm/en/e-visa",
+      "condition": "Obtain tourist eVisa approval before departure; use Yangon, Mandalay or Nay Pyi Taw airport or Kawthaung land checkpoint. Passport valid at least six months; return ticket and accommodation or itinerary required. Check whether border operations permit the trip. Separate airport-only tourist visa on arrival trial through October 20, 2027 allows 30 days for USD 50, no extension; confirm this alternative before relying on it.",
+      "notes": [
+        "Obtain tourist eVisa approval before departure; use Yangon, Mandalay or Nay Pyi Taw airport or Kawthaung land checkpoint. Passport valid at least six months; return ticket and accommodation or itinerary required. Check whether border operations permit the trip. Separate airport-only tourist visa on arrival trial through October 20, 2027 allows 30 days for USD 50, no extension; confirm this alternative before relying on it."
+      ],
+      "viaDocument": false,
+      "stay": "28 days; approval valid for 90 days",
+      "routes": [
+        {
+          "title": "Visa on arrival extension notice",
+          "url": "https://www.myanmargeneva.org/announcement-3/"
+        }
+      ],
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "PH",
+    "destination": "TH",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Maximum 2 visits annually if not arriving by air."
+      ],
+      "stay": "60 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Visa-free stay reduced from 60 to 30 days from 15 September 2026.",
+        "Maximum 2 visits annually if not arriving by air."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://oslo.thaiembassy.org/en/page/visa-exemption?menu=60b77e3017c601673a27f782",
+      "condition": "Ordinary tourist visa exemption reduced to 30 days effective September 15, 2026. Confirm repeat entry limits, carry onward travel proof and submit the digital arrival card.",
+      "notes": [
+        "Ordinary tourist visa exemption reduced to 30 days effective September 15, 2026. Confirm repeat entry limits, carry onward travel proof and submit the digital arrival card."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days",
+      "flags": [
+        "Complete Thailand Digital Arrival Card"
+      ],
+      "routes": [
+        {
+          "title": "TDAC",
+          "url": "https://tdac.immigration.go.th/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "TR",
+    "destination": "TH",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "60 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://oslo.thaiembassy.org/en/page/visa-exemption?menu=60b77e3017c601673a27f782",
+      "condition": "Ordinary tourist visa exemption reduced to 30 days effective September 15, 2026. Confirm repeat entry limits, carry onward travel proof and submit the digital arrival card.",
+      "notes": [
+        "Ordinary tourist visa exemption reduced to 30 days effective September 15, 2026. Confirm repeat entry limits, carry onward travel proof and submit the digital arrival card."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days",
+      "flags": [
+        "Complete Thailand Digital Arrival Card"
+      ],
+      "routes": [
+        {
+          "title": "TDAC",
+          "url": "https://tdac.immigration.go.th/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "TH",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Thailand launched digital arrival card(TDAC) for visitors starting from May st 2025 that could be filled up to 3 days before the arrival date."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Thailand launched digital arrival card(TDAC) for visitors starting from 1 May 2025 that could be filled up to 3 days before the arrival date."
+      ],
+      "flags": [
+        "Tourist registration"
+      ],
+      "stay": "30 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://amman.thaiembassy.org/en/publicservice/tourist-visa-single-and-multiple-entry?cate=5ddbe42115e39c4768007d78",
+      "condition": "Obtain a tourist visa before travel. Confirm the competent Thai mission and passport-specific application process; the eVisa website is an application channel, not unconditional eligibility. Complete the Thailand Digital Arrival Card before arrival.",
+      "notes": [
+        "Obtain a tourist visa before travel. Confirm the competent Thai mission and passport-specific application process; the eVisa website is an application channel, not unconditional eligibility. Complete the Thailand Digital Arrival Card before arrival."
+      ],
+      "viaDocument": false,
+      "flags": [
+        "Complete Thailand Digital Arrival Card"
+      ],
+      "routes": [
+        {
+          "title": "Official Thai visa application",
+          "url": "https://www.thaievisa.go.th/"
+        },
+        {
+          "title": "TDAC",
+          "url": "https://tdac.immigration.go.th/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CN",
+    "destination": "PH",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).",
+        "Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a visa for stay up to 7 days for tourism purpose.",
+        "Trial visa-exemption up to 14 days from 16 Jan 2026 to 15 Jan 2027."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "cumulative": true,
+      "stay": "14 days",
+      "condition": "eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).",
+        "Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a visa for stay up to 7 days for tourism purpose.",
+        "Trial visa-exemption up to 14 days from 16 Jan 2026 to 15 Jan 2028. Must enter through Ninoy Aquino International Airport or Mactan-Cebu International Airport."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "cumulative": true,
+      "stay": "14 days",
+      "condition": "eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu). Trial visa-exemption up to 14 days from 16 Jan 2026 to 15 Jan 2028. Must enter through Ninoy Aquino International Airport or Mactan-Cebu International Airport.",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": "2027-01-16T00:00:00+08:00",
+    "verify": "Will you enter through NAIA or Mactan-Cebu, for a qualifying short visit with the required passport, hotel and onward ticket, and meet the immigration eligibility conditions?",
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://immigration.gov.ph/wp-content/uploads/2026/01/OPERATIONS-ORDER-No.-2026-%E2%80%93-001.pdf",
+      "condition": "Trial exemption for ordinary Chinese passport tourist or business visitors entering via NAIA Manila or Mactan-Cebu only. Nonextendable and nonconvertible. Passport valid six months beyond stay, confirmed hotel, return/onward ticket and eTravel; no adverse immigration record. Separate existing-visa exceptions are not covered by this trial.",
+      "notes": [
+        "Trial exemption for ordinary Chinese passport tourist or business visitors entering via NAIA Manila or Mactan-Cebu only. Nonextendable and nonconvertible. Passport valid six months beyond stay, confirmed hotel, return/onward ticket and eTravel; no adverse immigration record. Separate existing-visa exceptions are not covered by this trial."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 14 days",
+      "routes": [
+        {
+          "title": "Official eTravel",
+          "url": "https://etravel.gov.ph/"
+        }
+      ]
+    },
+    "verifyReason": "Confirm the designated airport and all conditions of the temporary 14-day visa waiver."
+  },
+  {
+    "passport": "DE",
+    "destination": "AF",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "e-Visa : Visitors must arrive at Kabul International (KBL)."
+      ],
+      "stay": "30 days",
+      "condition": "e-Visa : Visitors must arrive at Kabul International (KBL).",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "A visa is not required for individuals born in Afghanistan or for those who can provide proof that one of their parents is an Afghan national or was born in Afghanistan.",
+        "e-Visa : Visitors must arrive at Kabul International (KBL)."
+      ],
+      "stay": "30 days",
+      "condition": "e-Visa : Visitors must arrive at Kabul International (KBL).",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has an Afghan consular authority confirmed this passport is eligible for an electronic tourist visa and the intended entry route?",
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://embassy.mfa.gov.af/en/visa/",
+      "condition": "Tourist visa must be obtained before travel. The official consular portal permits electronic applications if eligible; other applications require an embassy or consulate appointment. Confirm passport recognition, approved visa, and eligible port. Separate Afghan-origin exemptions require documented eligibility.",
+      "notes": [
+        "Tourist visa must be obtained before travel. The official consular portal permits electronic applications if eligible; other applications require an embassy or consulate appointment. Confirm passport recognition, approved visa, and eligible port. Separate Afghan-origin exemptions require documented eligibility."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days",
+      "routes": [
+        {
+          "title": "Afghan tourist visa requirements",
+          "url": "https://mfa.gov.af/en/page/38999"
+        },
+        {
+          "title": "Official visa application",
+          "url": "https://econsulate.mfa.gov.af/InfoVisa.aspx"
+        },
+        {
+          "title": "Afghan origin entry rules",
+          "url": "https://mfa.gov.af/en/page/38993"
+        }
+      ]
+    },
+    "verifyReason": "Electronic tourist visa availability is confirmed, but individual passport and route eligibility must be established."
+  },
+  {
+    "passport": "PS",
+    "destination": "AF",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.",
+        "e-Visa : Visitors must arrive at Kabul International (KBL)."
+      ],
+      "stay": "30 days",
+      "condition": "e-Visa : Visitors must arrive at Kabul International (KBL).",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.",
+        "e-Visa: Visitors must arrive at Kabul International (KBL)."
+      ],
+      "stay": "30 days",
+      "condition": "e-Visa: Visitors must arrive at Kabul International (KBL).",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has an Afghan consular authority confirmed this passport is eligible for an electronic tourist visa and the intended entry route?",
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://embassy.mfa.gov.af/en/visa/",
+      "condition": "Tourist visa must be obtained before travel. The official consular portal permits electronic applications if eligible; other applications require an embassy or consulate appointment. Confirm passport recognition, approved visa, and eligible port. Separate Afghan-origin exemptions require documented eligibility.",
+      "notes": [
+        "Tourist visa must be obtained before travel. The official consular portal permits electronic applications if eligible; other applications require an embassy or consulate appointment. Confirm passport recognition, approved visa, and eligible port. Separate Afghan-origin exemptions require documented eligibility."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days",
+      "routes": [
+        {
+          "title": "Afghan tourist visa requirements",
+          "url": "https://mfa.gov.af/en/page/38999"
+        },
+        {
+          "title": "Official visa application",
+          "url": "https://econsulate.mfa.gov.af/InfoVisa.aspx"
+        },
+        {
+          "title": "Afghan origin entry rules",
+          "url": "https://mfa.gov.af/en/page/38993"
+        }
+      ]
+    },
+    "verifyReason": "Electronic tourist visa availability is confirmed, but individual passport and route eligibility must be established."
+  },
+  {
+    "passport": "RO",
+    "destination": "JO",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Conditions apply.",
+        "Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)"
+      ],
+      "stay": "30 days",
+      "condition": "Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Visa on arrival for 40 JOD obtainable at most ports of entry, including land border crossings (except King Hussein/Allenby Bridge).",
+        "Visa is free of charge if entering and leaving through the Aqaba Special Economic Zone (ASEZA)."
+      ],
+      "stay": "30 days",
+      "condition": "Visa on arrival for 40 JOD obtainable at most ports of entry, including land border crossings (except King Hussein/Allenby Bridge).",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "arrival"
+      ],
+      "official": "https://moi.gov.jo/en/pages/restricted_and_non_restricted_countries_nationalities",
+      "condition": "Ordinary Romanian passport is not listed as restricted; visa on arrival at most ports including Queen Alia Airport. Do not rely on visa on arrival at King Hussein/Allenby Bridge; confirm current crossing conditions.",
+      "notes": [
+        "Ordinary Romanian passport is not listed as restricted; visa on arrival at most ports including Queen Alia Airport. Do not rely on visa on arrival at King Hussein/Allenby Bridge; confirm current crossing conditions."
+      ],
+      "viaDocument": false,
+      "stay": "Up to one month",
+      "fee": "JOD 40 standard single-entry airport visa",
+      "routes": [
+        {
+          "title": "Jordan visa fees",
+          "url": "https://www.mota.gov.jo/EN/Pages/Visa_information"
+        },
+        {
+          "title": "Border procedures",
+          "url": "https://international.visitjordan.com/page/16/just-the-acts/"
+        }
+      ],
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "KW",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Online visa available (eVisa)."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "official": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions",
+      "condition": "Romania is expressly eligible for tourist eVisa or visa on arrival at Kuwait International Airport. Passport valid six months, confirmed ticket and hotel reservation; visa valid for use within one month.",
+      "notes": [
+        "Romania is expressly eligible for tourist eVisa or visa on arrival at Kuwait International Airport. Passport valid six months, confirmed ticket and hotel reservation; visa valid for use within one month."
+      ],
+      "viaDocument": false,
+      "stay": "Up to three months",
+      "fee": "KWD 3 standard; nationality variation possible",
+      "entry": "Single entry"
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "SA",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Non-Muslim residents are prohibited from visiting Mecca and its holy sites. Other religious places may also be restricted to Non-Muslim people."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Non-Muslim residents are prohibited from visiting Mecca and its holy sites. Other religious places may also be restricted to Non-Muslim people.",
+        "Due to security concerns, the Australian government advises its citizens not to visit Saudi Arabia."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://visa.visitsaudi.com/Home/TermsConditions",
+      "condition": "Australian ordinary passports are eligible for a tourist eVisa. One-year multiple-entry visa; maximum three months of stay under the visa. Tourist visa excludes Hajj; check applicable religious access restrictions and current travel advisories.",
+      "notes": [
+        "Australian ordinary passports are eligible for a tourist eVisa. One-year multiple-entry visa; maximum three months of stay under the visa. Tourist visa excludes Hajj; check applicable religious access restrictions and current travel advisories."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days under the visa",
+      "routes": [
+        {
+          "title": "Official tourist eVisa portal",
+          "url": "https://visa.visitsaudi.com/"
+        }
+      ],
+      "entry": "Multiple entry, valid one year"
+    }
+  },
+  {
+    "passport": "BY",
+    "destination": "OM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "14 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "A total of 90 days is granted within a 1 calendar year period."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://www.fm.gov.om/en/39389/",
+      "condition": "Mutual ordinary passport waiver effective March 17, 2026. Passport valid at least six months; no paid work or business activities under this waiver. Carry appropriate health insurance.",
+      "notes": [
+        "Mutual ordinary passport waiver effective March 17, 2026. Passport valid at least six months; no paid work or business activities under this waiver. Carry appropriate health insurance."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days per visit; 90 days in a calendar year",
+      "routes": [
+        {
+          "title": "Royal Oman Police visa exemption",
+          "url": "https://www.rop.gov.om/english/VisaExempt.aspx"
+        },
+        {
+          "title": "Ratification of mutual waiver",
+          "url": "https://www.fm.gov.om/en/10076/"
+        }
+      ],
+      "cumulative": true
+    }
+  },
+  {
+    "passport": "LT",
+    "destination": "PK",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Issued free of charge."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://mofa.gov.pk/warsaw-visa-to-pakistan",
+      "condition": "Lithuanian passport holders may use the Pakistan online visa system. Obtain the approved Visa Grant Notice before travel; verify eligibility for the particular tourist category, route and stay as granted.",
+      "notes": [
+        "Lithuanian passport holders may use the Pakistan online visa system. Obtain the approved Visa Grant Notice before travel; verify eligibility for the particular tourist category, route and stay as granted."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Pakistan online visa system",
+          "url": "https://visa.nadra.gov.pk"
+        },
+        {
+          "title": "Tourist visa requirements",
+          "url": "https://mofa.gov.pk/minsk-visa"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RU",
+    "destination": "AL",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa-free entry for up to 90 days for valid USA, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa-free entry for up to 90 days for valid USA, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa-free entry for up to 90 days for valid United States, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
+      ],
+      "stay": "90 days",
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa-free entry for up to 90 days for valid United States, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/",
+      "condition": "Ordinary Russian passport requires a visa for tourism; apply through the official electronic visa system. Separate exemptions may apply for qualifying previously used multiple-entry Schengen visas, other qualifying visas or residence permits; check exact document terms.",
+      "notes": [
+        "Ordinary Russian passport requires a visa for tourism; apply through the official electronic visa system. Separate exemptions may apply for qualifying previously used multiple-entry Schengen visas, other qualifying visas or residence permits; check exact document terms."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days in any 180 as granted",
+      "routes": [
+        {
+          "title": "Official nationality visa table",
+          "url": "https://punetejashtme.gov.al/wp-content/uploads/2024/09/2-REGJIMI-I-VIZAVE-PER-TE-HUAJT-18.09.2024.pdf"
+        },
+        {
+          "title": "Official application",
+          "url": "https://e-visa.al/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "IQ",
+    "destination": "AM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Eligible for an eVisa if holding the following mandatory documents:",
+        "Travel (Medical) Insurance",
+        "A valid residence permit or valid visa issued by the EU and Schengen member states, the USA, Australia, New Zealand, the Republic of Korea, the UK, Canada, the Russian Federation, or Japan, or a valid residence permit issued by the GCC member states."
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Eligible for an eVisa if holding the following mandatory documents:",
+        "Travel (Medical) Insurance",
+        "A valid residence permit or valid visa issued by the EU and Schengen member states, the USA, Australia, New Zealand, the Republic of Korea, the UK, Canada, the Russian Federation, or Japan, or a valid residence permit issued by the GCC member states.",
+        "Temporary Visa Exemption for 180 days to Iraqi citizes holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement starting from July1st ,2026 till July1st, 2027."
+      ],
+      "cumulative": true,
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Temporary Visa Exemption for 180 days to Iraqi citizes holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement starting from July1st ,2026 till July1st, 2027."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.arlis.am/en/acts/231881",
+      "condition": "The previous requirement for specific supporting visa/residence and insurance documentation was repealed effective October 9, 2026. Ordinary tourist eVisa application available. Check visa grant duration and other required documents. A separate temporary qualifying foreign residence permit waiver may apply; do not infer eligibility from nationality alone. A separate temporary exemption until July 1, 2027 applies to eligible US/EU/Schengen/GCC residence permits valid at least six months on entry, subject to the official 111-country list and 180-day calendar-year cap. Both Iraqi and Palestinian ordinary passports are listed; the residence permit must qualify.",
+      "notes": [
+        "The previous requirement for specific supporting visa/residence and insurance documentation was repealed effective October 9, 2026. Ordinary tourist eVisa application available. Check visa grant duration and other required documents. A separate temporary qualifying foreign residence permit waiver may apply; do not infer eligibility from nationality alone. A separate temporary exemption until July 1, 2027 applies to eligible US/EU/Schengen/GCC residence permits valid at least six months on entry, subject to the official 111-country list and 180-day calendar-year cap. Both Iraqi and Palestinian ordinary passports are listed; the residence permit must qualify."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official Armenian visa portal",
+          "url": "https://evisa.mfa.am/"
+        },
+        {
+          "title": "Armenian MFA visa rules",
+          "url": "https://www.mfa.am/en/visa"
+        },
+        {
+          "title": "Temporary residence permit waiver nationality list",
+          "url": "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "AM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Palestinians with ordinary passports are required to hold a visa when travelling to Armenia.",
+        "The visa must be obtained in advance at the Embassies (Consulates) of Armenia by invitation only.",
+        "Invitations can be submitted to the Ministry of Foreign Affairs by:",
+        "a legal entity registered in Armenia,",
+        "authorities of Armenia and foreign diplomatic representations, international organizations or their representatives accredited in Armenia.",
+        "Individuals must submit an invitation to the Migration and Citizenship Service of the Ministry of Internal Affairs of Armenia.",
+        "The invitation must be submitted by a person or legal entity interested in the applicant’s visit to Armenia.",
+        "Temporary Visa Exemption for 180 days to Palestinians holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement starting from July1st ,2026 till July1st, 2027."
+      ],
+      "cumulative": true,
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Temporary Visa Exemption for 180 days to Palestinians holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement starting from July1st ,2026 till July1st, 2027."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Palestinians with ordinary passports are required to hold a visa when travelling to Armenia.",
+        "The visa must be obtained in advance at the Embassies (Consulates) of Armenia by invitation only.",
+        "Invitations can be submitted to the Ministry of Foreign Affairs by:",
+        "a legal entity registered in Armenia,",
+        "authorities of Armenia and foreign diplomatic representations, international organizations or their representatives accredited in Armenia.",
+        "Individuals must submit an invitation to the Migration and Citizenship Service of the Ministry of Internal Affairs of Armenia.",
+        "The invitation must be submitted by a person or legal entity interested in the applicant’s visit to Armenia.",
+        "Temporary Visa Exemption for 180 days to Palestinians holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement from 1 July 2026 till 1 July 2027."
+      ],
+      "cumulative": true,
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Temporary Visa Exemption for 180 days to Palestinians holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement from 1 July 2026 till 1 July 2027."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.mfa.am/en/invitation_only/",
+      "condition": "Ordinary Palestinian passport requires prior visa issued on the basis of an approved invitation by an Armenian diplomatic or consular mission. Check exact document recognition and any qualifying residence permit exception. A separate temporary exemption until July 1, 2027 applies to eligible US/EU/Schengen/GCC residence permits valid at least six months on entry, subject to the official 111-country list and 180-day calendar-year cap. Both Iraqi and Palestinian ordinary passports are listed; the residence permit must qualify.",
+      "notes": [
+        "Ordinary Palestinian passport requires prior visa issued on the basis of an approved invitation by an Armenian diplomatic or consular mission. Check exact document recognition and any qualifying residence permit exception. A separate temporary exemption until July 1, 2027 applies to eligible US/EU/Schengen/GCC residence permits valid at least six months on entry, subject to the official 111-country list and 180-day calendar-year cap. Both Iraqi and Palestinian ordinary passports are listed; the residence permit must qualify."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Armenian MFA visa rules",
+          "url": "https://www.mfa.am/en/visa"
+        },
+        {
+          "title": "Temporary residence permit waiver nationality list",
+          "url": "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "KR",
+    "destination": "AZ",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Upon arrival at the any international airport, visitors can obtain visa through a kiosk.",
+        "As of 15 April 2023, due to safety concerns, the South Korean government bans its citizens from visiting within 5km from the Armenian border.",
+        "As of 1 July 2026 to 30 June 2027, temporary visa free for Rep. of Korean and Japanese."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "As of 1 July 2026 to 30 June 2027, temporary visa-free for South Korean and Japanese.",
+        "As of 15 April 2023, due to safety concerns, the South Korean government bans its citizens from visiting within 5km from the Armenian border.",
+        "Upon arrival at the any international airport, visitors can obtain visa through a kiosk."
+      ],
+      "stay": "30 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": "2027-07-01T00:00:00+04:00",
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+      "condition": "Temporary ordinary passport waiver from July 1, 2026 to July 1, 2027; up to three entries, not exceeding 30 days each. Confirm current border operations and permitted visit.",
+      "notes": [
+        "Temporary ordinary passport waiver from July 1, 2026 to July 1, 2027; up to three entries, not exceeding 30 days each. Confirm current border operations and permitted visit."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 30 days per entry; maximum 3 entries"
+    }
+  },
+  {
+    "passport": "RU",
+    "destination": "CZ",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "denied"
+      ],
+      "notes": [
+        "From 19 September 2022, Russian citizens are banned from entering Czech Republic for tourism, business, sports or culture"
+      ],
+      "sourceText": "Admission refused"
+    },
+    "new": {
+      "options": [
+        "denied"
+      ],
+      "notes": [
+        "From 25 October 2022, Russian citizens are banned from entering Czech Republic for tourism, sports or culture"
+      ],
+      "sourceText": "Admission refused"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "denied"
+      ],
+      "official": "https://mzv.gov.cz/tashkent/ru/consular/x2022_10_17.html",
+      "condition": "Ordinary tourist entry for Russian nationals is restricted, including entry with Schengen visas issued for tourism, sporting or cultural purposes. Other purposes or qualifying existing status may have separate exceptions; verify with the Czech authority.",
+      "notes": [
+        "Ordinary tourist entry for Russian nationals is restricted, including entry with Schengen visas issued for tourism, sporting or cultural purposes. Other purposes or qualifying existing status may have separate exceptions; verify with the Czech authority."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Czech embassy notice",
+          "url": "https://mzv.gov.cz/moscow/ru/vizy_i_konsulskaja/novosti/x2022_10_17%241325.html?action=setMonth&day=1&month=9&year=2026"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CN",
+    "destination": "IE",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "National visa may be substituted with a valid C visa or visas endorsed with BIVS issued by the United Kingdom until October 2021. Entry is permitted only if a first point of entry to the Common Travel Area was in the UK."
+      ],
+      "condition": "National visa may be substituted with a valid C visa or visas endorsed with BIVS issued by the United Kingdom until October 2021. Entry is permitted only if a first point of entry to the Common Travel Area was in the UK.",
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "National visa may be substituted with a valid C visa (until December 2026) or visas endorsed with BIVS issued by the United Kingdom. Entry is permitted only if a first point of entry to the Common Travel Area was in the UK."
+      ],
+      "condition": "National visa may be substituted with a valid C visa (until December 2026) or visas endorsed with BIVS issued by the United Kingdom. Entry is permitted only if a first point of entry to the Common Travel Area was in the UK.",
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/",
+      "condition": "Ordinary Chinese passport requires an Irish visa unless a qualifying UK short-stay visa waiver or BIVS route applies after lawful entry into the UK. UK ETA does not qualify; duration and eligibility depend on visa and UK permission. Check current waiver validity and specific documents.",
+      "notes": [
+        "Ordinary Chinese passport requires an Irish visa unless a qualifying UK short-stay visa waiver or BIVS route applies after lawful entry into the UK. UK ETA does not qualify; duration and eligibility depend on visa and UK permission. Check current waiver validity and specific documents."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "British Irish Visa Scheme",
+          "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/british-irish-visa-scheme/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "VA",
+    "destination": "IT",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "90 days within any 180 day period in the Schengen Area"
+      ],
+      "cumulative": true,
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "Under bilateral agreements, visa is not required in any case."
+      ],
+      "stay": "90 days",
+      "sourceText": "Freedom of movement"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://conssanfrancisco.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/instructions-for-visas/",
+      "condition": "Ordinary passport visa-exempt for short tourist stays. Separate bilateral residence and movement arrangements are outside this tourist classification.",
+      "notes": [
+        "Ordinary passport visa-exempt for short tourist stays. Separate bilateral residence and movement arrangements are outside this tourist classification."
+      ],
+      "viaDocument": false,
+      "stay": "Up to 90 days in any 180-day period"
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "MD",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "visa not required if holding a valid visa /residence permit that is issued by a European Union member state or Schengen Area, Canada, Ireland, UK, US"
+      ],
+      "cumulative": true,
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "GB",
+            "IE",
+            "US",
+            "X-SCH"
+          ],
+          "note": "visa not required if holding a valid visa /residence permit that is issued by a European Union member state or Schengen Area, Canada, Ireland, UK, US"
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa not required if holding a valid visa /residence permit that is issued by a European Union member state or Schengen Area, Canada, Ireland, UK, or US."
+      ],
+      "cumulative": true,
+      "sourceText": "eVisa",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "GB",
+            "IE",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa not required if holding a valid visa /residence permit that is issued by a European Union member state or Schengen Area, Canada, Ireland, UK, or US."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://mfa.gov.md/en/content/visa-regime-foreigners",
+      "condition": "Ordinary Palestinian passport requires a visa and an approved invitation. Apply via the type C visa portal; confirm accepted passport and sponsorship documents. Invitation exemptions are not necessarily visa exemptions.",
+      "notes": [
+        "Ordinary Palestinian passport requires a visa and an approved invitation. Apply via the type C visa portal; confirm accepted passport and sponsorship documents. Invitation exemptions are not necessarily visa exemptions."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Moldova eVisa rules",
+          "url": "https://evisa.gov.md/Info/ThingsYouShouldKnow?c=en-US"
+        },
+        {
+          "title": "Official invitation instructions",
+          "url": "https://igm.gov.md/en/services/invitation-for-foreigners"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RU",
+    "destination": "MK",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa-free entry for up to 15 days for valid USA, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders."
+      ],
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa-free entry for up to 15 days for valid USA, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa-free entry for up to 15 days for valid United States, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders."
+      ],
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa-free entry for up to 15 days for valid United States, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.kdmid.ru/docs/macedonia/information-about-the-country/",
+      "condition": "Ordinary passport requires a visa. Separate qualifying EU or Schengen residence permits and multiple-entry Schengen visas can allow up to 15 days per visit, within the overall 90/180 limit. The qualifying multiple-entry US/UK/Canada visa sticker exception is published through December 31, 2026; check renewal and document validity at least five days beyond stay.",
+      "notes": [
+        "Ordinary passport requires a visa. Separate qualifying EU or Schengen residence permits and multiple-entry Schengen visas can allow up to 15 days per visit, within the overall 90/180 limit. The qualifying multiple-entry US/UK/Canada visa sticker exception is published through December 31, 2026; check renewal and document validity at least five days beyond stay."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "North Macedonia entry requirements",
+          "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MW",
+    "destination": "MK",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa is not required for stays upto 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "cumulative": true,
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa is not required for stays upto 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa is not required for stays up to 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state."
+      ],
+      "entry": "See the source notes for the entry window or single- and multiple-entry terms.",
+      "cumulative": true,
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "CA",
+            "GB",
+            "US",
+            "X-SCH"
+          ],
+          "note": "Visa is not required for stays up to 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://mfa.gov.mk/en-GB/konzularni-uslugi/dali-ti-e-potrebna-viza?region=africa",
+      "condition": "Ordinary passport requires a visa. Separate qualifying EU or Schengen residence permits and multiple-entry Schengen visas can allow up to 15 days per visit, within the overall 90/180 limit. The qualifying multiple-entry US/UK/Canada visa sticker exception is published through December 31, 2026; check renewal and document validity at least five days beyond stay.",
+      "notes": [
+        "Ordinary passport requires a visa. Separate qualifying EU or Schengen residence permits and multiple-entry Schengen visas can allow up to 15 days per visit, within the overall 90/180 limit. The qualifying multiple-entry US/UK/Canada visa sticker exception is published through December 31, 2026; check renewal and document validity at least five days beyond stay."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Current official country checker",
+          "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/dali-ti-e-potrebna-viza?region=africa"
+        },
+        {
+          "title": "North Macedonia entry requirements",
+          "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PS",
+    "destination": "RO",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa is not required for holders of a valid Schengen Member State Visa.",
+        "May Apply Online."
+      ],
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "X-SCH"
+          ],
+          "note": "Visa is not required for holders of a valid Schengen Member State Visa."
+        }
+      ]
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Visa is not required for holders of a valid Schengen Member State Visa.",
+        "May apply pnline."
+      ],
+      "sourceText": "Visa required",
+      "unreviewedExceptions": [
+        {
+          "issuers": [
+            "X-SCH"
+          ],
+          "note": "Visa is not required for holders of a valid Schengen Member State Visa."
+        }
+      ]
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "classify",
+    "expires": null,
+    "verify": null,
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://eviza.mae.ro/ShortStayVisa",
+      "condition": "Ordinary Palestinian passport requires a short-stay visa before travel; apply through the official Romanian eVisa application portal and confirm any invitation approval requirement. Separate qualifying Schengen visas may permit entry under their terms.",
+      "notes": [
+        "Ordinary Palestinian passport requires a short-stay visa before travel; apply through the official Romanian eVisa application portal and confirm any invitation approval requirement. Separate qualifying Schengen visas may permit entry under their terms."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Romanian visa portal",
+          "url": "https://eviza.mae.ro/"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "KW",
+    "destination": "RS",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "90 days visa free if holders of valid visa or residents of the Cyprus, Ireland, Schengen Area member states, United Kingdom or the United States"
+      ],
+      "cumulative": true,
+      "stay": "90 days",
+      "sourceText": "Visa not required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has the Serbian visa portal or consulate confirmed that your passport qualifies for a digital tourist visa?",
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuvajt",
+      "condition": "Ordinary passport requires a visa before travel; Serbia introduced digital visa applications in April 2025. Confirm passport-specific eligibility for the electronic application or use a consular route. Separate qualifying Schengen/UK/EU/US visas or eligible residence permits may permit entry within document validity and stay limits.",
+      "notes": [
+        "Ordinary passport requires a visa before travel; Serbia introduced digital visa applications in April 2025. Confirm passport-specific eligibility for the electronic application or use a consular route. Separate qualifying Schengen/UK/EU/US visas or eligible residence permits may permit entry within document validity and stay limits."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Serbia visa requirements",
+          "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements"
+        }
+      ]
+    },
+    "verifyReason": "Visa requirement confirmed; the digital application route must be confirmed for this passport."
+  },
+  {
+    "passport": "PS",
+    "destination": "RS",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa isn't required for holders of a valid visa issued by Switzerland, United Kingdom, USA or an EEA Member State or a residence permit issued by Switzerland, USA or an EEA Member State for a maximum of 90 days ."
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Visa isn't required for holders of a valid visa issued by Switzerland, United Kingdom, USA or an EEA Member State or a residence permit issued by Switzerland, USA or an EEA Member State for a maximum of 90 days."
+      ],
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "expires": null,
+    "verify": "Has the Serbian visa portal or consulate confirmed that your passport qualifies for a digital tourist visa?",
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/palestina",
+      "condition": "Ordinary passport requires a visa before travel; Serbia introduced digital visa applications in April 2025. Confirm passport-specific eligibility for the electronic application or use a consular route. Separate qualifying Schengen/UK/EU/US visas or eligible residence permits may permit entry within document validity and stay limits.",
+      "notes": [
+        "Ordinary passport requires a visa before travel; Serbia introduced digital visa applications in April 2025. Confirm passport-specific eligibility for the electronic application or use a consular route. Separate qualifying Schengen/UK/EU/US visas or eligible residence permits may permit entry within document validity and stay limits."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Serbia visa requirements",
+          "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements"
+        }
+      ]
+    },
+    "verifyReason": "Visa requirement confirmed; the digital application route must be confirmed for this passport."
+  }
+]

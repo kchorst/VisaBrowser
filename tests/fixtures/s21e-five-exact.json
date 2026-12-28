@@ -1,0 +1,259 @@
+[
+  {
+    "passport": "MV",
+    "destination": "GI",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "6 months"
+      ],
+      "stay": "6 months",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "De facto part of Schengen, effective July 15, 2026"
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member.",
+      "notes": [
+        "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Gibraltar technical notice",
+          "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+        },
+        {
+          "title": "EU–UK Gibraltar treaty, Article 47",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1766278843967&uri=CELEX%3A22026A01562"
+        },
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "passport": "NR",
+    "destination": "GI",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "De facto part of Schengen as of July 15, 2026."
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member. Nauru is listed in Annex II but its EU waiver has not entered into force; the December 2026 Commission working document confirms visa required.",
+      "notes": [
+        "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member. Nauru is listed in Annex II but its EU waiver has not entered into force; the December 2026 Commission working document confirms visa required."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Gibraltar technical notice",
+          "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+        },
+        {
+          "title": "EU–UK Gibraltar treaty, Article 47",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1766278843967&uri=CELEX%3A22026A01562"
+        },
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/"
+        },
+        {
+          "title": "December 2026 Commission working document",
+          "url": "https://home-affairs.ec.europa.eu/document/download/4f897a8f-7986-4f37-81c3-809398404892_en?filename=SWD+Ninth+Report+under+the+Visa+Suspension+Mechanism.pdf#page=51"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "passport": "PG",
+    "destination": "GI",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "free"
+      ],
+      "notes": [
+        "6 months"
+      ],
+      "stay": "6 months",
+      "sourceText": "Visa not required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "De facto part of the Schengen Area as of July 15, 2026."
+      ],
+      "cumulative": true,
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "advance"
+      ],
+      "official": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+      "condition": "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member.",
+      "notes": [
+        "Ordinary passport short tourist visit: obtain the appropriate Schengen short-stay visa for Gibraltar under the arrangements effective 15 July 2026. Spain is the competent consular authority where Gibraltar is the main destination. Confirm current admission, permitted stay and document exceptions. This does not mean Gibraltar is a Schengen member."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Gibraltar technical notice",
+          "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+        },
+        {
+          "title": "EU–UK Gibraltar treaty, Article 47",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1766278843967&uri=CELEX%3A22026A01562"
+        },
+        {
+          "title": "EU visa nationality regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "passport": "IQ",
+    "destination": "EG",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Iraqi citizens with visa or residence cards from Europe or the United States, Canada, Britain and Australia can visit Egypt without a visa."
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "Note: The Iraqi Prime Minister announced visa-free travel between Iraq and Egypt on November 23, 2026."
+      ],
+      "sourceText": "Visa required"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://www.visa2egypt.gov.eg/eVisa/FAQ",
+      "condition": "The official Egypt eVisa portal lists Iraq. Apply and obtain a granted tourist eVisa before travel. Carry the printout, six-month passport validity, itinerary and accommodation evidence; ask Egyptian consular authorities about additional screening if applicable. Do not rely on announced visa-free or arrival arrangements until implemented.",
+      "notes": [
+        "The official Egypt eVisa portal lists Iraq. Apply and obtain a granted tourist eVisa before travel. Carry the printout, six-month passport validity, itinerary and accommodation evidence; ask Egyptian consular authorities about additional screening if applicable. Do not rely on announced visa-free or arrival arrangements until implemented."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Egypt official eVisa portal",
+          "url": "https://www.visa2egypt.gov.eg/eVisa/FAQ"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-27"
+  },
+  {
+    "passport": "JP",
+    "destination": "PG",
+    "category": "classification_changed",
+    "old": {
+      "options": [
+        "evisa",
+        "arrival"
+      ],
+      "notes": [
+        "Available at Gurney Airport (Alotau), Mount Hagen Airport, Port Moresby Airport and Tokua Airport (Rabaul)."
+      ],
+      "stay": "60 days",
+      "condition": "Available at Gurney Airport (Alotau), Mount Hagen Airport, Port Moresby Airport and Tokua Airport (Rabaul).",
+      "sourceText": "eVisa / Visa on arrival"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "Available at Gurney Airport (Alotau), Mount Hagen Airport, Port Moresby Airport and Tokua Airport (Rabaul)."
+      ],
+      "stay": "60 days",
+      "condition": "Available at Gurney Airport (Alotau), Mount Hagen Airport, Port Moresby Airport and Tokua Airport (Rabaul).",
+      "sourceText": "eVisa"
+    },
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://pngembassy.org/migration.html",
+      "condition": "Ordinary Japanese passport tourism: obtain a granted PNG visitor eVisa before departure. Use the immigration application portal and follow the issued visa terms, passport validity and arrival-document rules. The diplomatic, official and service passport VOA route does not cover ordinary Japanese passports.",
+      "notes": [
+        "Ordinary Japanese passport tourism: obtain a granted PNG visitor eVisa before departure. Use the immigration application portal and follow the issued visa terms, passport validity and arrival-document rules. The diplomatic, official and service passport VOA route does not cover ordinary Japanese passports."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "PNG Immigration visitor visa",
+          "url": "https://icsa.gov.pg/explore-visa/visit/visitor"
+        },
+        {
+          "title": "PNG Immigration visa-on-arrival scope",
+          "url": "https://icsa.gov.pg/travel/visa-on-arrival"
+        }
+      ]
+    },
+    "expires": null,
+    "verify": null,
+    "disposition": "classify",
+    "reviewed": "2026-12-27"
+  }
+]

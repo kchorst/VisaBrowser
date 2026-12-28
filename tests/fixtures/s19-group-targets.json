@@ -1,0 +1,3249 @@
+{
+  "stats": {
+    "known_to_known": 159,
+    "known_to_pending": 648,
+    "pending_to_pending": 28
+  },
+  "pairs": [
+    {
+      "passport": "AD",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AD",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AD",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AD",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "AE",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AE",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AE",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AE",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "AF",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AG",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "AG",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AL",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AL",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AL",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AL",
+      "destination": "LK",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AO",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "AO",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AO",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AR",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "AR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AR",
+      "destination": "KN",
+      "label": "ETA"
+    },
+    {
+      "passport": "AR",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AR",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "AT",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "AT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AT",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AT",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "AT",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "AU",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AU",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "AU",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AU",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "AU",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "AU",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "AU",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "AZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BA",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "BB",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "BB",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BB",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BB",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BB",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BD",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BD",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BE",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BE",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "BE",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "BF",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BG",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "BG",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BG",
+      "destination": "KN",
+      "label": "ETA"
+    },
+    {
+      "passport": "BG",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "BH",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BH",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BH",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BH",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "BI",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "BN",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BN",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BN",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "BN",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "BNO",
+      "destination": "AU",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "BNO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BNO",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "BO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BO",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BOC",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BOTC",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "BOTC",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BR",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BS",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "BS",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "BS",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "BS",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BW",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BW",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "BW",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BY",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BY",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BY",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "BZ",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "BZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CA",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CA",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CA",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CA",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "CD",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "CF",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "CF",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CF",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CG",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "CG",
+      "destination": "MA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CH",
+      "destination": "CX",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "CH",
+      "destination": "GU",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CH",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CH",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CH",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CH",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CH",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "CH",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "CI",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CL",
+      "destination": "GU",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CL",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CL",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CL",
+      "destination": "MP",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CL",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "CL",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CL",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CM",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "CN",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CN",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CN",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CO",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CO",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CO",
+      "destination": "ZA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CR",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CR",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CR",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "CR",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CU",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CU",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CY",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "CY",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CY",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "CY",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "CZ",
+      "destination": "GG",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CZ",
+      "destination": "GU",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CZ",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "CZ",
+      "destination": "IM",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CZ",
+      "destination": "JE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CZ",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "CZ",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "CZ",
+      "destination": "MP",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CZ",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "CZ",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "CZ",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "DE",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "DE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "DE",
+      "destination": "KN",
+      "label": "ETA"
+    },
+    {
+      "passport": "DE",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "DE",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "DE",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "DE",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "DE",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "DJ",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "DJ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "DK",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "DK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "DK",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "DK",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "DK",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "DM",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "DM",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "DM",
+      "destination": "KR",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "DO",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "DO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "DO",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "DZ",
+      "destination": "GH",
+      "label": "ETA (Electronic travel authorization)"
+    },
+    {
+      "passport": "DZ",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "EC",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "EC",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "EC",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "EE",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "EE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "EE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "EE",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "EG",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "EG",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ER",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "ES",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "ES",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ES",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ES",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "ES",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "ET",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "FI",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "FI",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "FI",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "FI",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "FI",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "FJ",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "FJ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "FJ",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "FM",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "FM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "FR",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "FR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "FR",
+      "destination": "KN",
+      "label": "ETA"
+    },
+    {
+      "passport": "FR",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "FR",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "GA",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "GA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GB",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GB",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GB",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GB",
+      "destination": "LK",
+      "label": "ETA"
+    },
+    {
+      "passport": "GB",
+      "destination": "MZ",
+      "label": "ETA / Visa not required"
+    },
+    {
+      "passport": "GB",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "GB",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "GB",
+      "destination": "SA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GB",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "GD",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "GD",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GD",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GD",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "GE",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "GE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GH",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GH",
+      "destination": "MA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GH",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GM",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GN",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GN",
+      "destination": "MA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GQ",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "GQ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GR",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "GR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GR",
+      "destination": "KN",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GR",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "GR",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "GT",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "GY",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "GY",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "GY",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "HK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "HN",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "HR",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "HR",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "HR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "HR",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "HR",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "HR",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "HR",
+      "destination": "SC",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "HT",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "HT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "HT",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "HU",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "HU",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "HU",
+      "destination": "KN",
+      "label": "ETA"
+    },
+    {
+      "passport": "HU",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "HU",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "ID",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "ID",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ID",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IE",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IE",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IL",
+      "destination": "CA",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "IL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IL",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IL",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IL",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IL",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "IL",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "IN",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IN",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IQ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IR",
+      "destination": "LK",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IR",
+      "destination": "SC",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IS",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IS",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IS",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IS",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "IT",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "IT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "IT",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "IT",
+      "destination": "NF",
+      "label": "eVisitor"
+    },
+    {
+      "passport": "IT",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "IT",
+      "destination": "SC",
+      "label": "eTA"
+    },
+    {
+      "passport": "JM",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "JM",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "JM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "JM",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "JO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "JO",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "JP",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "JP",
+      "destination": "CC",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "JP",
+      "destination": "CX",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "JP",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "JP",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "JP",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "JP",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "JP",
+      "destination": "NF",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "JP",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "JP",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "JP",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "KE",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "KE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KG",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KH",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KI",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KM",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "KM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KN",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "KN",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KN",
+      "destination": "KR",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KN",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KP",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KR",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KR",
+      "destination": "CC",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "KR",
+      "destination": "CX",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "KR",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KR",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KR",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KR",
+      "destination": "NF",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "KR",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "KR",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "KR",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "KW",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KW",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KW",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "KW",
+      "destination": "SO",
+      "label": "Electronic travel Authorisation"
+    },
+    {
+      "passport": "KZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "KZ",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "LA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LB",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LC",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "LC",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "LC",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LC",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LC",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LI",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LI",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LI",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LI",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "LK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LK",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LS",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "LS",
+      "destination": "IL",
+      "label": "Electronic travel authorization"
+    },
+    {
+      "passport": "LS",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LT",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LT",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "LU",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LU",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LU",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LU",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LU",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "LV",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "LV",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LV",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LV",
+      "destination": "KR",
+      "label": "Electronic travel authorization"
+    },
+    {
+      "passport": "LV",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "LY",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "LY",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MC",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MC",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MC",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MC",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "MC",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MD",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MD",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MD",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MD",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "ME",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "ME",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ME",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ME",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "MG",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "MH",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MH",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MH",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MK",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "MK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MK",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ML",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ML",
+      "destination": "MA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MN",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MN",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MO",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "MO",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "MR",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "MR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MT",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MT",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MT",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "MT",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "MU",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "MU",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MU",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MU",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "MV",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MV",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MW",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "MW",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MW",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MW",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MX",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MX",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MX",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MX",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "MY",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "MY",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "MY",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "MZ",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "NA",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "NI",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NI",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "NL",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "NL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NL",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "NO",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "NO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NO",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NO",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "NO",
+      "destination": "NF",
+      "label": "eVisitor"
+    },
+    {
+      "passport": "NO",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "NP",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NR",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "NR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NR",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NZ",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "NZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NZ",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NZ",
+      "destination": "KR",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "NZ",
+      "destination": "LK",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "NZ",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "NZ",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "OM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "OM",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "OM",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "PA",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PE",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PE",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PG",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PG",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PG",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PG",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PH",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PH",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PL",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "PL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PL",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PL",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "PL",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "PS",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PS",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PS",
+      "destination": "SY",
+      "label": "Visa reqiured"
+    },
+    {
+      "passport": "PT",
+      "destination": "CA",
+      "label": "eTA"
+    },
+    {
+      "passport": "PT",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "PT",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PT",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PT",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "PT",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "PW",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PW",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PW",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "PY",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "PY",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PY",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "PY",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "QA",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "QA",
+      "destination": "GU",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "QA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "QA",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "QA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "QA",
+      "destination": "MP",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "QA",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "QA",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "QA",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "RO",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "RO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "RO",
+      "destination": "KN",
+      "label": "ETA"
+    },
+    {
+      "passport": "RO",
+      "destination": "LK",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "RO",
+      "destination": "NZ",
+      "label": "NZeTA"
+    },
+    {
+      "passport": "RO",
+      "destination": "SC",
+      "label": "ETA"
+    },
+    {
+      "passport": "RS",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "RS",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "RS",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "RS",
+      "destination": "ZA",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "RU",
+      "destination": "CF",
+      "label": "Visa required / eVisa (conditional)"
+    },
+    {
+      "passport": "RU",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "RU",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "RU",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "RU",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "RU",
+      "destination": "LS",
+      "label": "Visa required / Online Visa"
+    },
+    {
+      "passport": "RU",
+      "destination": "ML",
+      "label": "Visa required / Online visa"
+    },
+    {
+      "passport": "RU",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "RU",
+      "destination": "YE",
+      "label": "Visa required / eVisa (conditional)"
+    },
+    {
+      "passport": "RW",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "RW",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SA",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SA",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SB",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SB",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SB",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SB",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SB",
+      "destination": "KR",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SC",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "SC",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SC",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SD",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "SE",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SE",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "SE",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SG",
+      "destination": "CA",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SG",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "SG",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SG",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SG",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SG",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SG",
+      "destination": "PR",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "SG",
+      "destination": "VI",
+      "label": "Electronic System for Travel Authorization"
+    },
+    {
+      "passport": "SI",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SI",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SI",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SI",
+      "destination": "LK",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SI",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SK",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SK",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SK",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SM",
+      "destination": "CA",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SM",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SM",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SM",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "SO",
+      "destination": "AU",
+      "label": "Admission restricted"
+    },
+    {
+      "passport": "SO",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "SR",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "SR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SR",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "SS",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "ST",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SV",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SV",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SV",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "SY",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SZ",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "SZ",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "SZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "SZ",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "TD",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "TD",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TG",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TH",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TH",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "TJ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TL",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TM",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TN",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "TN",
+      "destination": "KR",
+      "label": "Electronical Travel Authorization"
+    },
+    {
+      "passport": "TO",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TO",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TO",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TO",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TR",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TR",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TR",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TT",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "TT",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TT",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TT",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TT",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TV",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TV",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TW",
+      "destination": "AS",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TW",
+      "destination": "CA",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "TW",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TW",
+      "destination": "KE",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "TW",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "TW",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TW",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "TZ",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "TZ",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "TZ",
+      "destination": "PK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UA",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UA",
+      "destination": "KN",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UA",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UA",
+      "destination": "MX",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UA",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UG",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "UG",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "UG",
+      "destination": "LK",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "US",
+      "destination": "CC",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "US",
+      "destination": "CX",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "US",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "US",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "US",
+      "destination": "MZ",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "US",
+      "destination": "NF",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "UY",
+      "destination": "IL",
+      "label": "ETA-IL"
+    },
+    {
+      "passport": "UY",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "UY",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "UY",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "UZ",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VA",
+      "destination": "AU",
+      "label": "eVisitor"
+    },
+    {
+      "passport": "VA",
+      "destination": "IL",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VA",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VA",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VA",
+      "destination": "NZ",
+      "label": "Electronic Travel Authority"
+    },
+    {
+      "passport": "VC",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "VC",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "VC",
+      "destination": "KR",
+      "label": "K-ETA"
+    },
+    {
+      "passport": "VE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VE",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VE",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "VN",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VU",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "VU",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "VU",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "WS",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "XK",
+      "destination": "IL",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "XK",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "YE",
+      "destination": "KE",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "YE",
+      "destination": "SC",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ZA",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "ZA",
+      "destination": "IL",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "ZA",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ZA",
+      "destination": "KR",
+      "label": "Electronic Travel Authorization"
+    },
+    {
+      "passport": "ZM",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "ZM",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    },
+    {
+      "passport": "ZW",
+      "destination": "GH",
+      "label": "Electronic Travel Authorisation (ETA)"
+    },
+    {
+      "passport": "ZW",
+      "destination": "KN",
+      "label": "Electronic Travel Authorisation"
+    }
+  ]
+}

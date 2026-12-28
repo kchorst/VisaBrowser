@@ -1,0 +1,153 @@
+name: S21F current-main passport captured-data review gate
+on:
+  push:
+    branches: [s21f-passport-main-review-20261227]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  browser-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify pinned capture identity and digest (review only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/kchorst/VisaBrowser/actions/artifacts/17689748481 > pinned-artifact.json
+          python - <<'PY'
+          import json
+          a=json.load(open('pinned-artifact.json'))
+          assert a['id']==17689748481 and not a['expired']
+          assert a['name']=='s19-passport-refresh-review-only'
+          assert a['workflow_run']['id']==51397214436
+          assert a['digest']=='sha256:6ae02514d25577a9cadf57e57801c03c689fa90617b42845139175c1c361f3ee'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: s19-passport-refresh-review-only
+          path: review-artifact
+          run-id: 51397214436
+          github-token: ${{ github.token }}
+      - name: Verify and use exact captured snapshot
+        run: |
+          echo 'a423a2a6ba3ae893efdb367126f7978b4297a8a54f87f6a3fe395f81b6fd5f8e  review-artifact/site/data/index.json' | sha256sum -c
+          echo '30ae7cfc08d27921f1ccc26ebbe5b229daf409b0f48a03996fb80386d9a1ce3d  review-artifact/site/data/offline-manifest.json' | sha256sum -c
+          rm -rf site/data
+          cp -a review-artifact/site/data site/data
+          pip install -r scripts/requirements.txt
+          python scripts/validate.py
+      - uses: actions/checkout@v6
+        with:
+          ref: dd7eec47f48db2281db1ea30dd67a50ec3317dd7
+          path: previous-baseline
+          persist-credentials: false
+      - name: Reviewed-rule regression comparison
+        run: |
+          mkdir -p evidence
+          node tests/compare-remediation.mjs previous-baseline/site/data site/data evidence
+      - name: Grouped rule user-visible outcome comparison
+        run: node tests/compare-group-stage.mjs previous-baseline/site/data site/data tests/fixtures/s19-group-targets.json evidence
+      - uses: actions/checkout@v6
+        with:
+          ref: 05ef5c24592977d606fff9d6269c6c5afc132b3b
+          path: previous-stage
+          persist-credentials: false
+      - name: Exact raw priority scope and regression audit
+        run: node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-stage/site evidence s19-raw-priority-434.json 434
+      - uses: actions/checkout@v6
+        with:
+          ref: 8208fa17182e03b0ee64c8f3fa778963ef391f10
+          path: previous-raw-stage
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: d5def2951ddc81d0c0844749d87ebf3a3fe8db47
+          path: previous-five-stage
+          persist-credentials: false
+      - name: Historical final 41 scope comparison (pinned stage)
+        run: node previous-five-stage/tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-raw-stage/site evidence s19-raw-final-41.json 41
+      - name: Five exact reviewed scope and protected routes
+        run: |
+          node tests/compare-raw-priority.mjs previous-baseline/site/data site/data previous-five-stage/site evidence s21e-five-exact.json 5
+          python - <<'PY'
+          import json
+          a=json.load(open('evidence/s21e-five-exact-outcomes.json'))
+          assert a['counts']['classified']==5 and a['counts']['pending']==0
+          assert a['counts']['changed']==5 and a['counts']['protected']==0
+          assert a['counts']['compared']==56925
+          assert {(x['passport'],x['destination']):x['uiOptions'] for x in a['rows']} == {('JP','PG'):['evisa'],('IQ','EG'):['evisa'],('MV','GI'):['advance'],('NR','GI'):['advance'],('PG','GI'):['advance']}
+          PY
+      - name: Node regression tests
+        run: npm test
+      - name: Python source and verification tests
+        id: source-tests
+        continue-on-error: true
+        run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Independent browser and offline journeys
+        run: |
+          pip install playwright==1.62.0
+          python -m playwright install chromium
+          python -u tests/browser_candidate_audit.py
+      - uses: actions/checkout@v6
+        with:
+          repository: kchorst/Travel-Prep
+          ref: 64275be8d712b6ded8284acc689b6592d470b557
+          path: travel-prep
+          persist-credentials: false
+      - name: Build and verify exact current Travel-Prep main
+        working-directory: travel-prep
+        run: |
+          npm ci
+          npm run build:css
+          node scripts/build-data-shards.mjs
+          node scripts/validate-data-shards.mjs
+          node scripts/prepare-pages-artifact.mjs
+          node scripts/test-destination-index.mjs
+          node scripts/test-travel-topics.mjs
+          node scripts/test-priority.mjs
+          node scripts/test-coverage.mjs
+          python scripts/test-first-scan-alerts.py
+          git diff --exit-code -- data/index.json research/s10-coverage.csv research/s10-review.csv
+      - name: Current Travel-Prep browser and offline with candidate VB served at sibling path
+        working-directory: travel-prep
+        run: |
+          PREVIEW_ROOT=dist python -u scripts/test-destination-selection.py
+          mkdir -p /tmp/s21f-preview/Travel-Prep /tmp/s21f-preview/VisaBrowser
+          cp -a dist/. /tmp/s21f-preview/Travel-Prep/
+          cp -a "$GITHUB_WORKSPACE/site/." /tmp/s21f-preview/VisaBrowser/
+          python -m http.server 8611 --bind 127.0.0.1 --directory /tmp/s21f-preview &
+          server=$!
+          trap 'kill "$server"' EXIT
+          PREVIEW_URL=http://127.0.0.1:8611/Travel-Prep/ python -u scripts/test-pages.py
+      - name: Full VisaBrowser acceptance against exact captured candidate
+        run: python -u tests/browser_acceptance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: s21f-current-main-passport-review-only-results
+          path: |
+            browser-audit-results.json
+            travel-prep/release-evidence/*.png
+            evidence/reviewed-output-diff.json
+            evidence/group-stage-outcomes.json
+            evidence/s19-raw-priority-434-outcomes.json
+            evidence/s19-raw-final-41-outcomes.json
+            evidence/s21e-five-exact-outcomes.json
+            pinned-artifact.json
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Preserve failed source-test gate
+        if: ${{ always() && steps.source-tests.outcome == 'failure' }}
+        run: |
+          echo "::error::Captured candidate did not pass Python source and verification tests."
+          exit 1

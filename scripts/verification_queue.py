@@ -90,8 +90,11 @@ def classify_rule(passport: str, dest: str, source: dict, rule: dict):
 
     if "reason" in rule or not options:
         flag("unclassified-baseline", 75)
-    if options and ("free" in options) and ETA_LABEL.fullmatch(source_label.strip()):
-        flag("free-electronic-authority-label", 78)
+    if ETA_LABEL.fullmatch(source_label.strip()):
+        if "free" in options:
+            flag("free-electronic-authority-label", 78)
+        elif not options or "pending" in options:
+            flag("unclassified-electronic-authority-label", 78)
     if "free" in options and (condition or flags):
         flag("free-with-entry-steps", 68)
     if "free" in options and any(re.search(r"visa required|visa on arrival|evisa", x, re.I)

@@ -1,4 +1,5 @@
 import sys
+import json
 import unittest
 from pathlib import Path
 
@@ -12,8 +13,15 @@ class VerificationQueueTests(unittest.TestCase):
         rows, missing, stats = build()
         self.assertEqual(stats["passport_profiles"], 207)
         self.assertEqual(stats["source_files_loaded"], 202)
-        self.assertEqual(stats["unique_rule_pairs"], 46929)
-        self.assertEqual(len(rows), 46929)
+        # Independently enumerate the snapshot instead of pinning a historical count.
+        data = ROOT / "site" / "data"
+        index = json.loads((data / "index.json").read_text())
+        expected = {(passport, dest) for passport in index["passports"]
+                    if index["sources"][passport].get("lastSuccess")
+                    for dest in json.loads((data / "passports" / f"{passport}.json").read_text())["rules"]}
+        self.assertGreaterEqual(len(expected), 46929)  # current published coverage floor
+        self.assertEqual(stats["unique_rule_pairs"], len(expected))
+        self.assertEqual({(r["passport"], r["destination"]) for r in rows}, expected)
         self.assertEqual(len(missing), 5)
         self.assertEqual(len({(r["passport"], r["destination"]) for r in rows}), len(rows))
         self.assertEqual(sum(stats["priority_counts"].values()), len(rows))
@@ -25,8 +33,11 @@ class VerificationQueueTests(unittest.TestCase):
             self.assertIn(pair, by_id)
             self.assertEqual(by_id[pair]["priority"], "P0")
             self.assertIn("official-evidence", by_id[pair]["reason_codes"])
-        self.assertIn("free-electronic-authority-label",
-                      by_id[("US", "GB")]["reason_codes"])
+        uk = by_id[("US", "GB")]
+        risk = ("free-electronic-authority-label" if "free" in uk["source_options"].split(";")
+                else "unclassified-electronic-authority-label")
+        self.assertIn(risk, uk["reason_codes"])
+        self.assertIn("official-evidence:uk-eta-fee-and-eligibility", uk["reason_codes"])
         self.assertIn("free-with-entry-steps",
                       by_id[("US", "MX")]["reason_codes"])
 
@@ -43,6 +54,12 @@ class VerificationQueueTests(unittest.TestCase):
         self.assertEqual(len(flags), len(set(flags)))
         self.assertIn("fee-needs-current-verification", flags)
         self.assertIn("time-sensitive-description", flags)
+        self.assertIn("free-electronic-authority-label", flags)
+        priority, _, flags = classify_rule("ZZ", "YY", src, {
+            "reason": "Unclassified", "sourceText": "Electronic Travel Authorisation"})
+        self.assertEqual(priority, "P1")
+        self.assertIn("unclassified-electronic-authority-label", flags)
+        self.assertNotIn("free-electronic-authority-label", flags)
 
 
 if __name__ == "__main__":

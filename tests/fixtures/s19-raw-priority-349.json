@@ -1,0 +1,11 @@
+{
+  "include": [
+    "s19-raw-priority-128.json",
+    "s19-raw-final-status-23.json",
+    "s19-raw-new-39.json",
+    "s19-raw-china-73.json",
+    "s19-raw-turkmenistan-47.json",
+    "s19-raw-hainan-15.json",
+    "s19-raw-five-destinations-24.json"
+  ]
+}

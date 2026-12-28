@@ -1,0 +1,2512 @@
+[
+  {
+    "passport": "AE",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "AL",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: eVisa",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "eVisa / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "AM",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "AR",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "AT",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "AU",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "AZ",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "BG",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "BO",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "BR",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "BY",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CA",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Canadian citizens have the right to visa-free transit through the international transit area of Ashgabat International Airport."
+      ],
+      "sourceText": "eVisa"
+    },
+    "new": {
+      "options": [
+        "evisa"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Canadian citizens have the right to visa-free transit through the international transit area of Ashgabat International Airport."
+      ],
+      "sourceText": "eVisa"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CH",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CL",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "CY",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "DE",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "GB",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "GR",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "HR",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "HU",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "ID",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "IL",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "IN",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "KR",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: eVisa",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "eVisa / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: eVisa",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "eVisa / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "KZ",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "LB",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Special permits from the Ministry of Foreign Affairs are required prior to arrival if visiting Atamurat, Cheleken, Dashoguz, Serhas, and Serhetabat.",
+        "Departure tax applies."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Special permits from the Ministry of Foreign Affairs are required prior to arrival if visiting Atamurat, Cheleken, Dashoguz, Serhas, and Serhetabat.",
+        "Departure tax applies."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MG",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MT",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MV",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MX",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MY",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "MZ",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "NZ",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "OM",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PE",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PH",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PK",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "PW",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "QA",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RO",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "RS",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "new": {
+      "reason": "Wikipedia gives different rules for this destination.",
+      "notes": [
+        "Wikipedia row: Visa required",
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+        "Wikipedia row: Special permit required",
+        "A special permit, issued prior to arrival by Ministry of Foreign Affairs, is required if visiting the following places: Atamurat, Cheleken, Dashoguz, Serakhs and Serhetabat."
+      ],
+      "sourceText": "Visa required / Special permit required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "SA",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "TH",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "TN",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "TR",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "US",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  },
+  {
+    "passport": "ZA",
+    "destination": "TM",
+    "category": "details_changed",
+    "old": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "new": {
+      "options": [
+        "advance"
+      ],
+      "notes": [
+        "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+        "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+        "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+      ],
+      "sourceText": "Visa required"
+    },
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Has your authorized Turkmen tour sponsor confirmed that this passport qualifies for the tourist eVisa, and that it can arrange the required approval before departure?",
+    "verifyReason": "Confirm passport-specific electronic visa eligibility and the sponsor-arranged route; obtain approval before departure.",
+    "expires": null,
+    "supersedesTurkmenTourist": true,
+    "result": {
+      "options": [
+        "evisa"
+      ],
+      "official": "https://turkmenistaninfo.gov.tm/en/news/turkmenistan-zapusti-1",
+      "condition": "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor.",
+      "notes": [
+        "Turkmenistan introduced an electronic visa process in October 2026. For tourism, arrange an authorized local tour sponsor to confirm current eligibility for your passport, apply and obtain the approved electronic visa before travel. Do not assume a self-service application, unconditional visa on arrival, or a general independent-travel exemption. Check separate transit and restricted-area permits with your sponsor."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Sponsor and tourist eVisa procedure (UK government guidance)",
+          "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+        },
+        {
+          "title": "Turkmenistan State Migration Service eVisa requirements",
+          "url": "https://evisa.migration.gov.tm/web/visa-requirements"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "include": [
+    "s19-raw-priority-128.json",
+    "s19-raw-final-status-23.json",
+    "s19-raw-new-39.json"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "source": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+  "policy": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm",
+  "effective": "2026-12-18",
+  "other_expansion_passports": [
+    "BO",
+    "CK",
+    "FM",
+    "GY",
+    "KI",
+    "LA",
+    "MD",
+    "NI",
+    "NP",
+    "NR",
+    "NU",
+    "PG",
+    "TL",
+    "TN",
+    "TZ",
+    "VU",
+    "ZM"
+  ],
+  "next_check": "Cook Islands and Niue not distinct supported passport codes in captured index; do not create new passport records without a verified issuer/document model. Guangzhou routing remains future-effective February 1, 2027; verify and implement date-aware route control separately.",
+  "supported_reviewed": [
+    "BO",
+    "FM",
+    "GY",
+    "KI",
+    "LA",
+    "MD",
+    "NI",
+    "NP",
+    "NR",
+    "PG",
+    "TL",
+    "TN",
+    "TZ",
+    "VU",
+    "ZM"
+  ],
+  "unsupported_passport_codes": [
+    "CK",
+    "NU"
+  ]
+}

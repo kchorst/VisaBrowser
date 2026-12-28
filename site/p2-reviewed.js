@@ -1,3 +1,12 @@
+// Only used inside already reviewed, nationality-specific rules.
+// A bare electronic-authorization label never establishes visa exemption.
+export function reviewedWaiverLabel(base, labels) {
+  if (base?.options?.length === 1 && base.options[0] === 'free' && !base.reason) return true;
+  return !base?.options?.length && labels.includes(base?.sourceText) &&
+    !(base.notes ?? []).some(note => /^(?:a |tourist )?(?:visa (?:is )?required|entry (?:is )?(?:refused|prohibited|restricted))[.!]?$/i.test(note.trim())) &&
+    base.reason === `Wikipedia lists “${base.sourceText}”. The tourist entry status needs review.`;
+}
+
 const codes = list => new Set(list.split(' '));
 const thailand = 'https://helsinki.thaiembassy.org/en/publicservice/new-visa-exemption-and-visa-on-arrival-voa-to-thailand';
 const mexico = 'https://consulmex.sre.gob.mx/houston/images/2026/guia_hhpaisano_ing.pdf';
@@ -44,7 +53,8 @@ function thailandRule(nationality) {
 }
 
 function canadaRule(nationality, facts, base) {
-  if (canadaVisaExempt.has(nationality) && (base?.options?.includes('free') || nationality === 'BNO')) {
+  const waiverLabel = reviewedWaiverLabel(base, ['eTA / Visa not required', 'Electronic Travel Authorization']);
+  if (canadaVisaExempt.has(nationality) && (waiverLabel || nationality === 'BNO')) {
     const condition = nationality === 'HK' ? 'The waiver applies to a passport issued by Hong Kong SAR. ' :
       nationality === 'GB' ? 'Check the conditions for your exact British passport type. ' : '';
     return result(['free'], canada, {
@@ -53,7 +63,7 @@ function canadaRule(nationality, facts, base) {
       stay: 'Normally up to six months, subject to the period granted'
     });
   }
-  if (['BOC', 'BOTC', 'RO'].includes(nationality) && base?.options?.includes('free')) {
+  if (['BOC', 'BOTC', 'RO'].includes(nationality) && waiverLabel) {
     const eligibility = {
       BOC: 'For British Overseas Citizens, Canada lists the exemption for travelers readmissible to the United Kingdom.',
       BOTC: 'Canada limits this exemption to qualifying citizenship connections to listed British overseas territories.',
@@ -149,7 +159,7 @@ export function reviewedP2Rule(passenger, destination, base) {
     notes: base.notes?.filter(note => !/holders must arrive via|^must arrive via/i.test(note)),
     routes: [routeLink('Ivorian eVisa pre-enrolment and fee', 'https://snedai.com/e-visa/')]
   };
-  if (destination === 'UG' && base?.options?.includes('evisa') && base.options.includes('arrival'))
+  if (destination === 'UG' && base?.options?.includes('evisa') && (base.options.includes('arrival') || nationality === 'LT'))
     return result(['evisa'], 'https://immigration.go.ug/index.php/services/tourist-visa', {
       condition: 'The standard tourist visa is applied for online. Confirm any exception before relying on visa issuance without prior approval.',
       fee: 'USD 50 for the standard single-entry tourist visa'

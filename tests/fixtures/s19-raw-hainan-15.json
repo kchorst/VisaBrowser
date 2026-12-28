@@ -1,0 +1,497 @@
+[
+  {
+    "passport": "BO",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "FM",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "GY",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "KI",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "LA",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "MD",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "NI",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "NP",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "NR",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "PG",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "TL",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "TN",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "TZ",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "VU",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  },
+  {
+    "passport": "ZM",
+    "destination": "X-HAINAN",
+    "category": "supplemental_policy_expansion",
+    "old": null,
+    "new": null,
+    "allowMissing": true,
+    "supersedesHainan": true,
+    "reviewed": "2026-12-26",
+    "disposition": "conditional",
+    "verify": "Will you arrive in Hainan from outside mainland China and stay in Hainan only?",
+    "verifyField": "china:hainan",
+    "verifyReason": "Hainan’s regional waiver requires a qualifying route and a stay within Hainan.",
+    "expires": null,
+    "result": {
+      "options": [
+        "free"
+      ],
+      "official": "https://en.nia.gov.cn/n147418/n147468/c243794/content.html",
+      "condition": "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now.",
+      "notes": [
+        "Use a valid ordinary passport, enter through a Hainan port open to international travel and remain within Hainan for a qualifying tourist stay of up to 30 days. The announced Guangzhou connection option takes effect February 1, 2027; confirm routing then, rather than using it now."
+      ],
+      "viaDocument": false,
+      "routes": [
+        {
+          "title": "Official policy expansion and implementation dates",
+          "url": "https://nl.china-embassy.gov.cn/eng/ls/202612/t20261222_12083870.htm"
+        }
+      ],
+      "stay": "Up to 30 days in Hainan"
+    }
+  }
+]
