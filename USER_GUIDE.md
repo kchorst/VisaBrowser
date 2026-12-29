@@ -1,4 +1,4 @@
-# VisaBrowser v0.4.50 — User Guide
+# VisaBrowser v0.4.51 — User Guide
 
 Aruba travelers should review the dated TRIP Aruba transition and distinguish registration from the air-arrival fee. The passport comparison is unchanged.
 

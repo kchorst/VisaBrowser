@@ -36,6 +36,7 @@ function reportText(placeId, summary, when = checkedDate()) {
   const firstScanNotes = firstScanEntryAlerts.notes[placeId] ?? [];
   return ['VisaBrowser · ' + destination, 'Checked: ' + when,
     aviation2027Text, aviation2027Url,
+    ...qatarMedicineReport(placeId),
     ...summary.rows.map(row => [row.passenger.name + ' (' + (places[row.passenger.passport] ?? row.passenger.passport) + ')',
       statuses(row), row.condition, row.reason, row.stay ? 'Stay: ' + row.stay : '',
       ...(row.flags ?? []),
@@ -925,12 +926,47 @@ function aviationReportQualifier(id) {
   return [aviationQualifierText, aviation2027Url, ...(specific ? [specific.text, ...specific.links.map(([,url]) => url)] : [])];
 }
 
+// Qatar MOPH Controlled Medicines System and guidelines, checked 2026-12-28.
+const qatarMedicineEntryTitle = "Qatar controlled medicines — current MOPH guidance";
+const qatarMedicineRefillTitle = "Qatar controlled medicines — refills during your stay";
+const qatarMedicineEntryText = "For personal use on arrival in Qatar, the Ministry of Public Health (MOPH) sets maximum supplies of 10 days for permitted narcotic medicines and 60 days for permitted psychotropic medicines, based on the prescribed treatment. Do not assume a general 30-day controlled-medicine allowance or automatic clearance. Medicines banned internationally or locally, or listed in sub-schedules A and B of schedule 1 of Law No. 9 of 1987, cannot be cleared. Check your exact active ingredients and eligibility with MOPH before travel.";
+const qatarMedicineDocuments = "Apply for prior approval through the MOPH Controlled Medicines System. MOPH advises submitting at least five working days before travel; if approved, print the permit and carry the original prescription and medical report. If prior approval was not obtained, declare the medicines when arriving and present both documents; clearance is not guaranteed. Both documents must be in Arabic or English, issued within the preceding six months, recognized or stamped by the healthcare facility and include the required clinical details and prescriber contact information. The medical report requires Ministry of Foreign Affairs attestation. Provide a copy of your passport or Qatar ID and a signed personal-use undertaking. See the official guide for the full document and eligibility requirements.";
+const qatarMedicineRefillText = "If your permitted supply runs out in Qatar, consult a licensed local doctor. If the doctor confirms a continuing need for treatment, the facility must open a medical file and prescribe the medicine for dispensing through local pharmacies if available. Injectable medicines require local healthcare-facility approval, supervision and registration in its records. Arrange continuity of care before travel; do not assume a refill will be available.";
+const qatarMedicineChecked = "MOPH sources checked 2026-12-28";
+const qatarMedicineGuide = "https://fli.moph.gov.qa/GuideEn.pdf";
+const qatarMedicinePortal = "https://fli.moph.gov.qa/?lang=en";
+const qatarMedicineUserGuide = "https://fli.moph.gov.qa/UserGuideEn.pdf";
+
+function qatarMedicinePanel(placeId) {
+  if (placeId !== "QA") return null;
+  return el('div', {},
+    el('div', {'data-qatar-medicine-current': 'entry'},
+      el('strong', {}, qatarMedicineEntryTitle),
+      el('p', {}, qatarMedicineEntryText),
+      el('p', {}, qatarMedicineDocuments),
+      el('p', {}, link('Current MOPH controlled-medicine guidelines', qatarMedicineGuide),
+        ' · ', link('MOPH prior approval portal', qatarMedicinePortal),
+        ' · ', link('MOPH permit user guide', qatarMedicineUserGuide), ' · ', qatarMedicineChecked)),
+    el('div', {'data-qatar-medicine-current': 'refill'},
+      el('strong', {}, qatarMedicineRefillTitle),
+      el('p', {}, qatarMedicineRefillText),
+      el('p', {}, link('Current MOPH controlled-medicine guidelines', qatarMedicineGuide),
+        ' · ', qatarMedicineChecked)));
+}
+function qatarMedicineReport(placeId) {
+  if (placeId !== "QA") return [];
+  return [qatarMedicineEntryTitle, qatarMedicineEntryText, qatarMedicineDocuments,
+    qatarMedicineGuide, qatarMedicinePortal, qatarMedicineUserGuide, qatarMedicineChecked,
+    qatarMedicineRefillTitle, qatarMedicineRefillText, qatarMedicineGuide, qatarMedicineChecked];
+}
+
 function borderPreparation(placeId) {
   const notes = travelRestrictions[placeId] ?? [];
   return el('details', { class: 'panel detail-notes' },
     el('summary', {}, notes.length ? 'Border and baggage rules' : 'Power-bank aviation guidance'),
     muted('Check how these selected rules apply to your route and what you are carrying.'),
     aviationGlobal(),
+    qatarMedicinePanel(placeId),
     el('ul', {}, notes.map(({ id, title, text, scope, type, authority, url, checked }) =>
       el('li', {}, el('strong', {}, title), aviationQualifier(id), el('p', {}, text),
         muted(`${type} · ${scope}`),
