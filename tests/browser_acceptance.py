@@ -195,9 +195,9 @@ def fixture(browser, base):
     # Travel-Prep is visible even while visa requirements are still collapsed.
     expect(first_card.get_by_role('link', name='Travel-Prep')).to_have_attribute(
         'href', 'https://kchorst.github.io/Travel-Prep/#country=A')
-    first_card.locator('.country-result summary').click()
+    first_card.locator('.country-result > summary.country-result-summary').click()
     expect(first_card.get_by_text('Hide visa requirements')).to_be_visible()
-    first_card.locator('.country-result summary').click()
+    first_card.locator('.country-result > summary.country-result-summary').click()
     expect(first_card.get_by_text('Show visa requirements')).to_be_visible()
     page.get_by_role('button', name='Copy Itinerary').click()
     report = page.evaluate('navigator.clipboard.readText()')
