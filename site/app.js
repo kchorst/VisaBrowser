@@ -928,7 +928,7 @@ function aviationReportQualifier(id) {
 function borderPreparation(placeId) {
   const notes = travelRestrictions[placeId] ?? [];
   return el('details', { class: 'panel detail-notes' },
-    el('summary', {}, 'Border and baggage rules'),
+    el('summary', {}, notes.length ? 'Border and baggage rules' : 'Power-bank aviation guidance'),
     muted('Check how these selected rules apply to your route and what you are carrying.'),
     aviationGlobal(),
     el('ul', {}, notes.map(({ id, title, text, scope, type, authority, url, checked }) =>
