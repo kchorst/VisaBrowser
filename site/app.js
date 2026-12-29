@@ -35,6 +35,7 @@ function reportText(placeId, summary, when = checkedDate()) {
   const destination = places[placeId] ?? placeId;
   const firstScanNotes = firstScanEntryAlerts.notes[placeId] ?? [];
   return ['VisaBrowser · ' + destination, 'Checked: ' + when,
+    aviation2027Text, aviation2027Url,
     ...summary.rows.map(row => [row.passenger.name + ' (' + (places[row.passenger.passport] ?? row.passenger.passport) + ')',
       statuses(row), row.condition, row.reason, row.stay ? 'Stay: ' + row.stay : '',
       ...(row.flags ?? []),
@@ -44,7 +45,7 @@ function reportText(placeId, summary, when = checkedDate()) {
           [heading, auditDate ? auditDateLabel(auditDate) : '', text, url, ...more].filter(Boolean).join(' · '))].filter(Boolean).join(' · ')),
     ...(firstScanNotes.length ? ['Preliminary passport and visa checks (not personalized or confirmed):',
       ...firstScanNotes.map(note => [note.format === 'generic_research_prompt' ? 'Research prompt only' : 'Preliminary check',
-        note.category, note.text, note.scope, note.url,
+        note.category, ...aviationReportQualifier(note.id), note.text, note.scope, note.url,
         ...(firstScanEntryAlerts.supportingSources?.[note.id] ?? []).map(s => s.url),
         note.checked ? `Source checked ${note.checked}` : 'Source check date not recorded'].join(' · '))] : []),
     'Travel-Prep: ' + travelPrep + '#country=' + encodeURIComponent(placeId),
@@ -898,14 +899,40 @@ function destinationTravelNotes(placeId) {
   return null;
 }
 
+const aviation2027Text = "From 1 January 2027, flights applying IATA's 68th-edition dangerous goods rules prohibit lithium-ion power banks above 100 Wh and limit each passenger to no more than two power banks. Carry them in cabin baggage, protect against short circuits, and follow the operating carrier's storage and use restrictions; airlines can be stricter. Other spare batteries follow separate rules. Check all operating carriers for the actual travel dates. This is not a blanket change to national law.";
+const aviation2027Url = "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf";
+const aviationQualifierText = "From 1 January 2027, flights applying the 2027 IATA rules prohibit power banks above 100 Wh, even if earlier guidance describes an approval route. Check each operating carrier and travel date; national rules and other spare batteries may differ.";
+const aviationQualifierIds = new Set(["de-lufthansa-power-banks", "gb-caa-powerbank-passenger-rating-GB", "it-ita-power-bank", "jp-mlit-april-2026-implementation-JP", "next-20261205-uz-before_go-power_bank_air", "review-20261211-r7-er-before_go-power_bank_air", "review-20261212-ra-kh-before_go-power_bank_air", "s2-20261128-c59-bt-before_go-power_bank_air", "stage-20261202-gp-before_go-power_bank_air", "stage-20261202-sg-before_go-power_bank_air", "stage-20261202-th-before_go-power_bank_air"]);
+const aviationSpecific = {"jp-mlit-april-2026-implementation-JP": {"text": "Japan Airlines prohibits power banks above 100 Wh on departures from 1 January 2027 (JST); ANA applies its 100 Wh limit to boarding from 1 January 2027. MLIT advises checking the actual airline.", "links": [["Japan Airlines", "https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice"], ["ANA", "https://www.ana.co.jp/en/ca/special-notice/001380.html?p1=top&p2=en&p3=global"], ["MLIT", "https://www.mlit.go.jp/koku/koku_fr2_000007.html"]]}, "s1as-mlit-2026-lithium-rule-JP": {"text": "Japan Airlines prohibits power banks above 100 Wh on departures from 1 January 2027 (JST); ANA applies its 100 Wh limit to boarding from 1 January 2027. MLIT advises checking the actual airline.", "links": [["Japan Airlines", "https://www.jal.co.jp/jp/en/info/2026/other/260330/?inbound=ar&m=important_notice"], ["ANA", "https://www.ana.co.jp/en/ca/special-notice/001380.html?p1=top&p2=en&p3=global"], ["MLIT", "https://www.mlit.go.jp/koku/koku_fr2_000007.html"]]}, "stage-20261202-sg-before_go-power_bank_air": {"text": "Singapore Airlines and Scoot prohibit power banks over 100 Wh from 1 January 2027; no more than two in cabin baggage. This is a carrier rule, not a blanket Singapore national-law change.", "links": [["Singapore Airlines / Scoot", "https://www.singaporeair.com/en_UK/ch/corporate/newsroom/newsalert-listing/advisory-on-the-carriage-of-power-banks-on-board-sia-flights-/"]]}, "sg-sia-power-SG": {"text": "Singapore Airlines and Scoot prohibit power banks over 100 Wh from 1 January 2027; no more than two in cabin baggage. This is a carrier rule, not a blanket Singapore national-law change.", "links": [["Singapore Airlines / Scoot", "https://www.singaporeair.com/en_UK/ch/corporate/newsroom/newsalert-listing/advisory-on-the-carriage-of-power-banks-on-board-sia-flights-/"]]}, "au-casa-power-AU": {"text": "For Qantas flights from 1 January 2027, power banks over 100 Wh are forbidden; up to two in cabin baggage. Confirm your actual carrier, including connecting flights.", "links": [["Qantas", "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks"]]}, "s19-prioritized-0421": {"text": "For Qantas flights from 1 January 2027, power banks over 100 Wh are forbidden; up to two in cabin baggage. Confirm your actual carrier, including connecting flights.", "links": [["Qantas", "https://www.qantas.com/en-au/baggage/dangerous-goods/spare-batteries-and-powerbanks"]]}, "et-ethiopian-air-power-banks-ET": {"text": "Ethiopian Airlines currently prohibits power banks above 100 Wh and states an aggregate 100 Wh capacity limit. Follow this stricter published carrier requirement, not the older approval wording.", "links": [["Ethiopian Airlines", "https://www.ethiopianairlines.com/information/baggage-information/restricted-items"]]}, "review-20261211-r7-er-before_go-power_bank_air": {"text": "Ethiopian Airlines currently prohibits power banks above 100 Wh and states an aggregate 100 Wh capacity limit. Follow this stricter published carrier requirement, not the older approval wording.", "links": [["Ethiopian Airlines", "https://www.ethiopianairlines.com/information/baggage-information/restricted-items"]]}};
+
+function aviationGlobal() {
+  return el('div', {'data-aviation-2027': 'global'},
+    el('strong', {}, 'Power banks — 2027 aviation update'), el('p', {}, aviation2027Text),
+    el('p', {}, link('IATA 68th-edition changes', aviation2027Url)));
+}
+function aviationQualifier(id) {
+  if (!aviationQualifierIds.has(id)) return null;
+  const specific = aviationSpecific[id];
+  return el('div', {'data-aviation-qualifier': id},
+    el('strong', {}, 'Earlier source guidance — check current carrier limits'),
+    el('p', {}, aviationQualifierText), el('p', {}, link('IATA 68th-edition changes', aviation2027Url)),
+    specific ? el('p', {}, specific.text) : null,
+    specific ? el('p', {}, specific.links.map(([label,url]) => link(label,url))) : null);
+}
+function aviationReportQualifier(id) {
+  if (!aviationQualifierIds.has(id)) return [];
+  const specific = aviationSpecific[id];
+  return [aviationQualifierText, aviation2027Url, ...(specific ? [specific.text, ...specific.links.map(([,url]) => url)] : [])];
+}
+
 function borderPreparation(placeId) {
-  const notes = travelRestrictions[placeId];
-  if (!notes?.length) return null;
+  const notes = travelRestrictions[placeId] ?? [];
   return el('details', { class: 'panel detail-notes' },
     el('summary', {}, 'Border and baggage rules'),
     muted('Check how these selected rules apply to your route and what you are carrying.'),
-    el('ul', {}, notes.map(({ title, text, scope, type, authority, url, checked }) =>
-      el('li', {}, el('strong', {}, title), el('p', {}, text),
+    aviationGlobal(),
+    el('ul', {}, notes.map(({ id, title, text, scope, type, authority, url, checked }) =>
+      el('li', {}, el('strong', {}, title), aviationQualifier(id), el('p', {}, text),
         muted(`${type} · ${scope}`),
         el('p', {}, link(authority, url), ` · Checked ${checked}`)))));
 }
@@ -923,7 +950,7 @@ function preliminaryEntryNotes(placeId) {
     notes.length ? el('ul', {}, notes.map(note => {
       const label = note.format === 'generic_research_prompt' ? 'Research prompt only' :
         note.status === 'conflicting_authority_guidance' ? 'Conflicting guidance' : 'Preliminary check';
-      return el('li', {}, el('strong', {}, note.category), el('p', {}, note.text),
+      return el('li', {}, el('strong', {}, note.category), aviationQualifier(note.id), el('p', {}, note.text),
         muted(`${label} · ${note.scope}`),
         el('p', {}, link(note.authority, note.url), note.checked ? ` · Checked ${note.checked}` : ' · Check date not recorded'),
         ...(firstScanEntryAlerts.supportingSources?.[note.id] ?? []).filter(s => /^https:\/\//i.test(s.url))
