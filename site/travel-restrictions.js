@@ -4970,12 +4970,12 @@ export const travelRestrictions = {
       "id": "s2-20261127-c52-cw-before_go-arrival_forms",
       "phase": "before_go",
       "title": "Entry declarations, onward travel, proof of funds",
-      "text": "Complete Curaçao’s online Digital Immigration Card before arriving by air using the government-linked application.",
+      "text": "Complete Curaçao’s Digital Immigration Card online before arriving by air. Keep the submitted form available to show at immigration on your phone or as a printout.",
       "scope": "Curaçao air visitors; sea, resident and transit procedures may differ.",
       "type": "Official guidance",
       "authority": "Curaçao Tourist Board, Digital Immigration Card FAQ",
-      "url": "https://www.curacao.com/en/questions/digital-immigration-card/what-is-the-digital-immigration-card",
-      "checked": "2026-11-27"
+      "url": "https://www.curacao.com/en/travel-to-curacao",
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261127-c52-cw-before_go-customs",
@@ -7832,12 +7832,12 @@ export const travelRestrictions = {
       "id": "s2-20261128-c63-aq-before_go-biosecurity",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Clean boots, clothes, bags and equipment before bringing them to Antarctica. Prevent transfers between sites by cleaning clothing and gear before moving on.",
+      "text": "Before bringing boots, clothing, luggage or equipment to Antarctica, remove soil, seeds and other material. Check pockets, seams, cuffs, fasteners and boot treads. Clean gear again between landings and follow your operator’s biosecurity checks.",
       "scope": "Antarctic Treaty area visitor biosecurity guidance.",
       "type": "Official guidance",
       "authority": "Antarctic Treaty Consultative Meeting, Resolution 2 (2024) annex",
       "url": "https://documents.ats.aq/recatt/att771_e.pdf",
-      "checked": "2026-11-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "stage-20261202-aq-before_go-arrival_forms",
@@ -8984,12 +8984,12 @@ export const travelRestrictions = {
       "id": "s2-20261128-c61-gf-before_go-medicine",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "French Customs limits carried medicine to personal-use quantities based on the prescription or, absent a prescription, normally up to three months of treatment. Controlled medicines have specific documentation and route rules.",
+      "text": "French Customs distinguishes ordinary non-narcotic, non-psychotropic medicines from controlled medicines. The ordinary personal-use quantity follows the prescribed treatment duration or, without a prescription, three months. Do not apply that benchmark to controlled medicines; check original-prescription, substance and route requirements with Customs for your territory before travel.",
       "scope": "French customs personal medication rules as applied to relevant French Guiana routes.",
       "type": "Official guidance",
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
-      "checked": "2026-11-28"
+      "checked": "2026-12-30"
     },
     {
       "id": "s2-20261128-c62-gf-before_go-driving_docs",
@@ -9096,34 +9096,34 @@ export const travelRestrictions = {
       "id": "s2-20261128-c61-gp-before_go-medicine",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "French Customs allows personal-use amounts of medicine. Limits usually follow the prescription or up to three months of treatment without a prescription; controlled substances are subject to separate requirements.",
+      "text": "French Customs distinguishes ordinary non-narcotic, non-psychotropic medicines from controlled medicines. The ordinary personal-use quantity follows the prescribed treatment duration or, without a prescription, three months. Do not apply that benchmark to controlled medicines; check original-prescription, substance and route requirements with Customs for your territory before travel.",
       "scope": "French customs personal medication rules as applied to relevant Guadeloupe routes.",
       "type": "Official guidance",
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
-      "checked": "2026-11-28"
+      "checked": "2026-12-30"
     },
     {
       "id": "s2-20261128-c62-gp-before_go-pets",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "French Customs describes documentation, identification, rabies vaccination and customs presentation for accompanied dogs, cats and ferrets arriving from third countries.",
-      "scope": "Pets arriving from third countries under applicable French rules.",
+      "text": "For noncommercial travel from mainland France to Guadeloupe with an accompanied dog, cat or ferret, DAAF requires a microchip and an age over eight weeks if the animal travels without its mother. For arrivals from outside the EU, check DAAF’s separate identification, rabies testing and certificate rules and present the animal and documents to Customs as applicable.",
+      "scope": "Guadeloupe arrivals with accompanied noncommercial dogs, cats and ferrets. DAAF lists separate requirements for EU and French Guiana origins.",
       "type": "Official guidance",
-      "authority": "French Customs, guidance hosted by Guadeloupe Prefecture",
-      "url": "https://www.guadeloupe.gouv.fr/content/download/9364/66794/file/voyagez-tranquille.pdf",
-      "checked": "2026-11-28"
+      "authority": "DAAF Guadeloupe",
+      "url": "https://daaf.guadeloupe.agriculture.gouv.fr/conditions-sanitaires-d-arrivee-et-de-depart-des-animaux-de-compagnie-en-a1383.html",
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261128-c62-gp-before_go-currency",
       "phase": "before_go",
       "title": "Cash, valuables and currency controls",
-      "text": "Declaring covered cash and equivalent instruments is mandatory for qualifying cross-border travel at an amount of EUR 10,000 or more. UK Guadeloupe advice directs travelers to French Customs for these declaration rules.",
+      "text": "For qualifying cross-border movements involving Guadeloupe, declare covered cash and monetary instruments totaling €10,000 or more. French Customs’ DALIA service accepts online declarations up to 30 days before travel. Check the territorial and route rules with Customs before leaving.",
       "scope": "International cross-border cash movement for relevant Guadeloupe itineraries.",
       "type": "Official guidance",
       "authority": "French Customs",
-      "url": "https://www.douane.gouv.fr/en/fiche/cash-reporting-obligation",
-      "checked": "2026-11-28"
+      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-avec-10-000-euros-ou-plus",
+      "checked": "2026-12-29"
     },
     {
       "id": "stage-20261202-gp-before_go-arrival_forms",
@@ -11246,12 +11246,12 @@ export const travelRestrictions = {
       "id": "s2-20261127-c57-nc-before_go-pets",
       "phase": "before_go",
       "title": "Pets and animal importation",
-      "text": "Obtain specific veterinary permission before importing live animals into New Caledonia.",
+      "text": "Obtain veterinary permission before importing live animals into New Caledonia. Dogs and cats must come from an eligible origin, have a New Caledonian import permit and the health certificate for their origin, and spend 10 days in public quarantine on arrival. Confirm any other species separately.",
       "scope": "Territorial live-animal imports.",
       "type": "Official guidance",
-      "authority": "France Directorate-General of Customs and Indirect Taxes",
-      "url": "https://www.douane.gouv.fr/fiche/vous-voyagez-en-nouvelle-caledonie",
-      "checked": "2026-11-27"
+      "authority": "New Caledonia DAVAR",
+      "url": "https://davar.gouv.nc/importations-exportations-importations-animaux-et-produits-animaux/les-chiens-et-chats",
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261128-c64-nc-before_go-health",
@@ -11382,12 +11382,12 @@ export const travelRestrictions = {
       "id": "s2-20261128-c64-pf-before_go-medicine",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "Carry a prescription when bringing medicine for personal treatment and check separate rules for controlled medicines. Sending medicine separately can require an import authorization.",
+      "text": "French Polynesia’s Article LP 5-1 allows eligible personally carried human medicines without an import authorization for treatment quantities up to three months or the duration on the prescription. Separate restrictions on controlled substances still apply. For personal medicines sent by another route, apply to ARASS for import authorization.",
       "scope": "Personal medicine carried by or sent to an individual in French Polynesia.",
       "type": "Official guidance",
       "authority": "French Polynesia Agency for Regulation of Health and Social Action",
       "url": "https://www.service-public.pf/arass/importation-des-medicaments/",
-      "checked": "2026-11-28"
+      "checked": "2026-12-30"
     },
     {
       "id": "pending-20261204-firstscan-20261123-PF-customs",
@@ -15242,12 +15242,12 @@ export const travelRestrictions = {
       "id": "s2-20261128-c65-re-before_go-medicine",
       "phase": "before_go",
       "title": "Medicine, controlled substances, prescriptions",
-      "text": "French Customs bases personal medicine quantities on the prescription or generally up to three months of treatment without a prescription. Controlled medicines have separate rules.",
+      "text": "French Customs distinguishes ordinary non-narcotic, non-psychotropic medicines from controlled medicines. The ordinary personal-use quantity follows the prescribed treatment duration or, without a prescription, three months. Do not apply that benchmark to controlled medicines; check original-prescription, substance and route requirements with Customs for your territory before travel.",
       "scope": "French customs passenger medication guidance for relevant Réunion itineraries.",
       "type": "Official guidance",
       "authority": "French Customs",
       "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments",
-      "checked": "2026-11-28"
+      "checked": "2026-12-30"
     },
     {
       "id": "stage-20261202-round4-re-during_visit-departure",
@@ -17027,23 +17027,23 @@ export const travelRestrictions = {
       "id": "s2-20261128-c65-fk-before_go-biosecurity",
       "phase": "before_go",
       "title": "Food, plants, animals, soil and outdoor gear",
-      "text": "Declare animal or plant products covered by Falkland Islands traveler biosecurity rules. Clean used fishing equipment before travel to remove contamination.",
+      "text": "Declare covered animal or plant products on arrival. Clean outdoor footwear, clothing, bags and equipment before travel, including used fishing gear. Present outdoor footwear and equipment for inspection on arrival as directed.",
       "scope": "Falkland Islands, traveler personal-use goods and used fishing equipment.",
       "type": "Official guidance",
       "authority": "Falkland Islands Department of Agriculture",
       "url": "https://www.gov.fk/agriculture/biosecurity/travelling-to-the-falkland-islands/",
-      "checked": "2026-11-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "s2-20261128-c65-fk-before_go-customs",
       "phase": "before_go",
       "title": "Import customs, declarations and restricted goods",
-      "text": "Declare goods that may be prohibited or subject to tax or duty.",
+      "text": "Complete the combined Biosecurity and Customs declaration before clearance when arriving in the Falkland Islands. Declare goods that may be prohibited, restricted or subject to tax or duty.",
       "scope": "Falkland Islands passenger baggage.",
       "type": "Official guidance",
-      "authority": "UK Foreign, Commonwealth & Development Office",
-      "url": "https://www.gov.uk/foreign-travel-advice/falkland-islands/entry-requirements",
-      "checked": "2026-11-28"
+      "authority": "Falkland Islands Government, Department of Agriculture",
+      "url": "https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/Import-protocol-Personal-Imports-and-Baggage.pdf#page=2",
+      "checked": "2026-12-29"
     },
     {
       "id": "stage-20261202-round4-fk-before_go-exit_export",
@@ -17512,12 +17512,12 @@ export const travelRestrictions = {
       "id": "s2-20261128-c65-gs-before_go-health",
       "phase": "before_go",
       "title": "Vaccinations, disease certificates, insurance",
-      "text": "The South Georgia visitor guide says operators are expected to plan for medical response and evacuation because medical facilities serving visitors are not available. Evidence of planning may be requested during the permit application.",
-      "scope": "Vessel and landing contingency planning under the government visitor guide.",
+      "text": "The 2026–27 South Georgia visitor handbook requires visitors to have valid insurance for medical evacuation to the nearest country where adequate treatment is available, including transport and medical care during transit, and repatriation of remains in the event of death. The island has no public medical or search-and-rescue service; operators must arrange their own contingency plans. Non-IAATO operators may be asked for insurance evidence.",
+      "scope": "Visitors and vessel operators during the 2026–27 visitor season (September 2026–August 2027)",
       "type": "Official guidance",
       "authority": "Government of South Georgia and the South Sandwich Islands",
-      "url": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf",
-      "checked": "2026-11-28"
+      "url": "https://gsgssivisits.powerappsportals.com/General-Information/visitor-handbook.pdf#page=4",
+      "checked": "2026-12-30"
     },
     {
       "id": "s2-20261128-c65-gs-before_go-medicine",
